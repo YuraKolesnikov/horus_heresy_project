@@ -307,4 +307,19 @@
 - [ ] 51. The Tranzia Rebellion
 - [ ] 52. Brethren
 - [ ] 53. At Slaughters End
-- [ ] 54. 
+- [ ] 54.
+- [ ] 55. Ahriman: Exodus
+- [ ] 56. War for the Armageddon - The Omnibus
+- [ ] 57. Priests of Mars
+- [ ] 58. Lords of Mars
+- [ ] 59. Gods of Mars
+- [ ] 60. Cypher: Lord of the Fallen
+- [ ] 61. Genefather
+- [ ] 62. Angron: The Red Angel
+- [ ] 63. Fulgrim: The Perfect Son
+- [ ] 64. Assassinorum
+- [ ] 65. Pilgrims of Fire
+- [ ] 66. Grim Repast
+- [ ] 67. Fire Caste
+- [ ] 68. Steel Blood
+- [ ] 69. Armour of Faith
