@@ -62,6 +62,10 @@
 - [ ] 7. Conquest of Armageddon
 - [ ] 8. The Eternal Crusader
 - [ ] 9. Angron's Monolith
+- [ ] 10. Season of Shadows
+- [ ] 11. Dante's Canyon
+- [ ] 12. Blood in the Machine
+- [ ] 13. War for the Armageddon - The Omnibus
 
 #### Tyranid Wars
 - [ ] 1. The Devastation of Baal
@@ -100,6 +104,7 @@
 - [ ] 14. Master of Rites
 - [ ] 15. Belisarius Cawl: The Great Work
 - [ ] 16. The Regent's Shadow
+- [ ] 17. Genefather
 
 #### Arks of Omen
 - [ ] 1. Arks of Omen: Abaddon
@@ -123,6 +128,26 @@
 - [ ] 7. Rynn's World
 - [ ] 8. The Purging of Kadillus
 - [ ] 9. Traitor's Gorge
+- [ ] 10. Crossed Swords
+- [ ] 11. Veil of Darkness
+- [ ] 12. The Tranzia Rebellion
+
+#### Forges of Mars
+- [ ] 1. Priests of Mars
+- [ ] 2. Lords of Mars
+- [ ] 3. Gods of Mars
+
+#### Astra Militarum
+- [ ] 1. Fire Caste
+
+#### Adepta Sororitas
+- [ ] 1. Pilgrims of Fire
+
+#### Officio Assassinorum
+- [ ] 1. Assassinorum
+
+#### Warhammer Crime
+- [ ] 1. Grim Repast
 
 ### Chapters and Warbands
 
@@ -131,7 +156,10 @@
 - [ ] 3. Holder of the Keys (Chapter)
 - [ ] 4. The Unforgiven (Chapter)
 - [ ] 5. Azrael (Chapter)
-
+- [ ] 6. The Eye of Ezekiel
+- [ ] 7. War of Secrets
+- [ ] 8. The Ascension of Balthasar
+- [ ] 9. Cypher: Lord of the Fallen
 
 #### 3. Emperor's Children
 - [ ] 2. Fabius Bile: The Omnibus (Warband)
@@ -139,6 +167,7 @@
 - [ ] 4. Lucius: The Faultless Blade (Warband)
 - [ ] 5. Lucius: Pride and Fall (Warband)
 - [ ] 6. Primacy (Warband)
+- [ ] 7. Fulgrim: The Perfect Son
 
 #### 4. Iron Warriors
 - [ ] 1. Echoes of the Long War (Warband)
@@ -146,6 +175,12 @@
 - [ ] 3. Iron Warriors: The Complete Honsou Omnibus (Warband)
 - [ ] 4. Slaughter at Giant's Coffin (Warband)
 - [ ] 5. The Last Wall (Warband)
+- [ ] 6. The Siege of Castellax
+- [ ] 7. Steel Blood
+
+#### 5. White Scars
+- [ ] 1. Stormseer
+- [ ] 2. Master of the Hunt
 
 #### 6. Space Wolves
 - [ ] 1. Ashes of Prospero (Chapter)
@@ -153,11 +188,15 @@
 - [ ] 3. The Emperor's Gift (Chapter + Grey Knights)
 - [ ] 4. The Wolftime (Chapter)
 - [ ] 5. Wolf's Honour (Chapter)
+- [ ] 6. Deathwolf
 
 #### 7. Imperial Fists
 - [ ] 2. Gauntlet Run (Chapter)
 - [ ] 3. The Beast Arises Series (Chapter)
 - [ ] 4. Throne of Light (Chapter)
+- [ ] 5. Legion of the Damned
+- [ ] 6. Malodrax
+- [ ] 7. Fist of the Imperium
 
 #### 8. Night Lords
 - [ ] 1. Night Lords Omnibus (Warband)
@@ -169,13 +208,16 @@
   - [ ] 1.6. The Core
 - [ ] 3. Lord of the Night (Warbands)
 
-#### 9. Iron Hands
+#### 9. Blood Angels
 - [ ] 1. Bloodline (Chapter)
 - [ ] 3. Flesh of Cretacia (Chapter)
 - [ ] 4. Hunger (Chapter)
 - [ ] 5. Red Fury (Chapter)
 - [ ] 6. Redeemed (Chapter)
 - [ ] 7. Wrath of the Lost (Chapter)
+- [ ] 8. Sons of Wrath
+- [ ] 9. Bloodspire
+- [ ] 10. At Slaughters End
 
 #### 10. Iron Hands
 - [ ] 1. Wrath of Iron (Chapter)
@@ -187,6 +229,7 @@
 - [ ] 3. Shroud of Night (Warband)
 - [ ] 4. The Weakness of Others (Warband)
 - [ ] 5. The Wrath of Kharn (Warband)
+- [ ] 6. Angron: The Red Angel
 
 #### 13. Ultramarines
 - [ ] 1. Dead Sky, Black Sun (Chapter)
@@ -197,6 +240,13 @@
 - [ ] 6. The Chapter's Due (Chapter)
 - [ ] 7. The World Engine (Chapter)
 - [ ] 8. Throne of Light (Chapter)
+- [ ] 9. Calgar's Siege
+- [ ] 10. Catechism of Hate
+- [ ] 11. Spear of Macragge
+- [ ] 12. Plague Harvest
+- [ ] 13. Engines of War
+- [ ] 14. Armour of Faith
+- [ ] 15. Brethren
 
 #### 14. Death Guard
 - [ ] 1. Dark Imperium (Warband)
@@ -221,6 +271,7 @@
   - [ ] 1.12. Gates of Ruin
   - [ ] 1.13. A Coin for the Carrion Thieves
   - [ ] 1.14. Key of Infinity
+  - [ ] 1.15. Ahriman: Exodus
 
 #### 16. Sons of Horus
 - [ ] 1. Black Legion Series (Black Legion)
@@ -244,9 +295,11 @@
 - [ ] 3. Prometheus Requiem (Chapter)
 - [ ] 4. Salamander (Chapter)
 - [ ] 5. Tome of Fire (Chapter)
+- [ ] 6. Forge Master
 
 #### 19. Raven Guard
 - [ ] 2. Alone (Unknown)
+- [ ] 3. Shadow Captain
 
 #### 20. Alpha Legion
 - [ ] 1. Shroud of Night (Warband)
@@ -255,71 +308,11 @@
 - [ ] 4. We Are One (Warband)
 - [ ] 5. Hunt for Voldorius
 
-#### Unsorted
-- [ ] 1. 
-- [ ] 2. 
-- [ ] 3. 
-- [ ] 4. 
-- [ ] 5. 
-- [ ] 6. Legion of the Damned
-- [ ] 7. Architect of Fate
-- [ ] 8. Wrath of Iron
-- [ ] 9. The Siege of Castellax
-- [ ] 10. The Death of Antagonis
-- [ ] 11. Death of Integrity
-- [ ] 12. 
-- [ ] 13. Malodrax
-- [ ] 14. 
-- [ ] 15. 
-- [ ] 17. Calgar's Siege
-- [ ] 18. Tyrant of the Hollow Worlds
-- [ ] 19. The Eye of Ezekiel
-- [ ] 20. 
-- [ ] 21. Catechism of Hate
-- [ ] 22. Kraken
-- [ ] 23. Flesh of Cretacia
-- [ ] 24. Blood and Fire
-- [ ] 25. 
-- [ ] 26. Spear of Macragge
-- [ ] 27. Stormseer
-- [ ] 28. Shadow Captain
-- [ ] 29. Forge Master
-- [ ] 30. Plague Harvest
-- [ ] 31. Engines of War
-- [ ] 32. 
-- [ ] 33. 
-- [ ] 34. Season of Shadows
-- [ ] 35. Dante's Canyon
-- [ ] 36. Sons of Wrath
-- [ ] 37. Crossed Swords
-- [ ] 38. 
-- [ ] 40. War of Secrets
-- [ ] 41. Of Honour and Iron
-- [ ] 42. Apocalypse
-- [ ] 43. Fist of the Imperium
-- [ ] 44. Bloodspire
-- [ ] 45. Deathwolf
-- [ ] 46. The Ascension of Balthasar
-- [ ] 47. Blood in the Machine
-- [ ] 48. Veil of Darkness
-- [ ] 49. Master of the Hunt
-- [ ] 50. 
-- [ ] 51. The Tranzia Rebellion
-- [ ] 52. Brethren
-- [ ] 53. At Slaughters End
-- [ ] 54.
-- [ ] 55. Ahriman: Exodus
-- [ ] 56. War for the Armageddon - The Omnibus
-- [ ] 57. Priests of Mars
-- [ ] 58. Lords of Mars
-- [ ] 59. Gods of Mars
-- [ ] 60. Cypher: Lord of the Fallen
-- [ ] 61. Genefather
-- [ ] 62. Angron: The Red Angel
-- [ ] 63. Fulgrim: The Perfect Son
-- [ ] 64. Assassinorum
-- [ ] 65. Pilgrims of Fire
-- [ ] 66. Grim Repast
-- [ ] 67. Fire Caste
-- [ ] 68. Steel Blood
-- [ ] 69. Armour of Faith
+#### Black Dragons
+- [ ] 1. The Death of Antagonis
+
+#### Red Corsairs
+- [ ] 1. Tyrant of the Hollow Worlds
+
+#### Space Marine Anthologies
+- [ ] 1. Architect of Fate
