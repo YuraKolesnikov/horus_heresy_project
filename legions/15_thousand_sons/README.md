@@ -1,16 +1,698 @@
 # Thousand Sons
 
-## Legion Structure
+## 1. Legion Chronicles
 
-### Unit Organisation and Structure Within the Legion
+### 1.1. Origins of the Legiones Astartes
 
-#### The Structure of the Thousand Sons
+The first warriors of the Legiones Astartes went to war in grey armour, unadorned save for the Emperor's thunder strike symbol. The armour they wore was not new, but the same partially powered armour that had evolved o n Old Earth and was worn by the elite of both the Emperor's armies and the techno-barbarian tribes that had fought against him. 
+
+Some of this 'Thunder Armour', first named for the Thunder Regiments that were the Legions forebears, was newly forged, but the Emperor's warsmiths also took or cannibalised many suits from the armouries and corpses of conquered foes. As if to mark a break from the wars of the past the armour was cast in storm cloud grey, and bore only the thunderbolt and lightning marks of Imperial unity.
+
+Over time Legions gained their own marks of distinction and character, and names — Emperor-given in some cases — came to replace numbers, with many Space Marine companies seeking to single themselves out from their brother Legions. Battle honours were accumulated and the effect of each Legion’s character worked upon them, so that as the Legions expanded to conquer the galaxy, storm cloud grey became granite, silver, viridian, iron, sable, gold, ocean, ash or ice, and by the time of the Triumph at Ullanor, the grey Legions of unity were gone, lost to history.
+
+### 1.2. The XV Legion — Origins, the Flesh Change, and Magnus
+
+#### 1.2.1. The XV Legion: Pride, Treachery, and an Unfinished Fate
+
+The history of the Thousand Sons is presented not as the inevitable corruption of a Legion born evil, but as a tragedy shaped by several forces: the Legion's own pride and blindness, betrayal by those it trusted, and the actions of the Imperium it served. Its exceptional gifts promised to elevate humanity, yet those very gifts made it difficult for its warriors to recognise any limits beyond their own judgement. The chronicler cautions against treating its later condemnation as proof that its fall was always predetermined. Another course may have been possible, although the XV Legion's pursuit of knowledge ultimately carried it beyond the boundaries of obedience.
+
+Its identity was paradoxical from the beginning. The Legion emerged late among the first Legiones Astartes, became famous for extraordinary psychic ability, and repeatedly faced extinction despite its military success. Its development was inseparable from the Emperor's concealed intentions, the mystery of its gene-seed, the horrors of the Flesh Change, and Magnus the Red's attempt to refashion both his warriors and the future of mankind.
+
+#### 1.2.2. Origins: The First Tempest
+
+The XV Legion was created after Terra had been unified, Luna conquered, and the earliest Space Marine formations had begun securing the remainder of the Sol System. It was a transitional period between the Unification Wars and the opening of the Great Crusade, as the Legions expanded through recruitment from compliant or conquered populations. Unlike formations whose purpose was apparent almost immediately, the Thousand Sons' intended role remained difficult to discern.
+
+Their creation coincided with an extraordinary resurgence of Warp storms around Terra, remembered in different accounts as the Song of the Blood Skies, the Spiral Misrule, and most commonly the First Tempest. Psychic mutation and terrifying visions increased, shipping was trapped, and panic spread across the newly forged Imperium. The Emperor reportedly remained unmoved, apparently directing His efforts elsewhere while Imperial institutions responded to the emergency. Some later authorities associated this period with the origins of the Silent Sisterhood and the Black Sentinels of the Astra Telepathica; the claim that the XV Legion itself was part of a deliberate response remains a matter of interpretation.
+
+#### 1.2.3. The Emperor's Thousand: Selection and the First Muster
+
+The XV Legion's earliest recruitment was unusually selective. Aspirants were drawn from populations considered stable, culturally sophisticated, and loyal to the Emperor, and were subjected to stricter screening than many of their brother Legions. Notable recruiting grounds included the Achaemenid Empire, the Enclaves of the Fire Lords of Oaus, and the Kashai Domain, alongside smaller groups from elsewhere on Terra. The Ionus Plateau is recorded as supplying only a single aspirant, in stark contrast to the hundreds taken from some regions for other Legions. According to the surviving account, the Emperor personally chose many early candidates, a distinction not widely accorded to other Legion raisings.
+
+The success of gene-seed implantation appears to have been exceptionally high, though the full numbers submitted to the process are unknown. Surviving records identify exactly one thousand fully equipped, grey-armoured warriors from the Terran and Lunar gene-forges. These first Legionaries knelt before the Emperor and swore their Oaths of Eternity. At the moment He bade His 'Thousand Sons' rise, the violent storms surrounding Terra reportedly dissipated, leaving a sudden calm in the Warp. Whether this was design, coincidence, or an event later embroidered with myth is left unresolved.
+
+#### 1.2.4. An Unremarkable Beginning — and a Distinctive Name
+
+Despite this auspicious beginning, the early XV Legion did not immediately distinguish itself through any unique battlefield method. It was small but competent, initially employed against local resistance and then assigned conventional Great Crusade campaigns. It fought the transgenic inhabitants of Proxima-III, held positions beside much larger VI Legion formations on Gladris, and served with the XVII Legion's Imperial Heralds against non-Compliant mica-clans on Seculoris. Its most distinctive trait appeared to be exceptional coordination among its warriors, rather than any openly supernatural capacity.
+
+The Legion adopted its own heraldry early: an ancient Millennial glyph associated with the Emperor's naming of the Thousand Sons, together with elements of the ochre panoply of the Achaemenid Empire's Immortal Regiments, to which many original recruits traced their ancestry. While the Luna Wolves already numbered more than thirty thousand and other formations acquired formidable reputations, the XV remained relatively obscure. Its apparent mediocrity would prove deceptive.
+
+#### 1.2.5. The Psychic Awakening
+
+Roughly a decade after the Great Crusade expanded beyond Sol, individual Thousand Sons began to manifest psychic abilities. What began with a handful gradually appeared throughout the Legion, and the power involved was far beyond the minor talents tolerated among ordinary sanctioned psykers. The XV could summon living fire and bio-lightning, crush armour through telekinesis, tear into minds, heal catastrophic wounds, and foresee possibilities invisible to conventional commanders. Their extraordinary powers, combined with Astartes physiology and discipline, made them both unpredictable and exceptionally dangerous opponents.
+
+This widespread awakening suggests that the Emperor's selection of recruits and unusual gene-seed design had a definite purpose. Yet it acknowledges the central uncertainty: if the Emperor intended such abilities, why did He permit a Legion to develop traits that might threaten it and the Imperium? Conversely, if He did not anticipate them, that raises troubling questions about the limits of His knowledge. The chronicler explicitly presents the Emperor's deeper intentions as unknown rather than solved.
+
+#### 1.2.6. Accomplishment, Suspicion, and the Estrangement of Brothers
+
+The greater the Thousand Sons' psychic achievements, the more they unsettled their fellow Legions. Veterans of the Unification Wars associated unrestrained psykers with the disasters of Old Night; the spectacle of an entire Legion openly wielding such powers transformed curiosity into suspicion and sometimes overt hostility. At Ostrastis, an element of the III Legion withdrew its ships when a Thousand Sons company joined the deployment. During the Colgren Campaign, Dusk Raiders refused even direct conversation with the XV, communicating only through intermediaries. Fragmentary accounts also suggest that Horus, before becoming Warmaster, raised concerns about their growing power and proposed means of swiftly suppressing the Legion should it become uncontrollable; the Emperor neither publicly censured the Thousand Sons nor openly adopted such plans.
+
+For a time, spectacular victories nevertheless accompanied the Legion's isolation. Accounts describe Captain Ohrmuzd bringing the world of Necordo to compliance with only two hundred warriors, the grateful crews of the Legio Lacrimae owing their survival against Orks to the Thousand Sons during the Rout of Megorania, and chronicler Solomon Voss implying that the Emperor Himself fought beside a Thousand Sons cadre against the horrors of the Khrave. The precise details of some accounts are difficult to verify, but their cumulative significance is clear: before its darkest calamities, the XV had repeatedly demonstrated remarkable military effectiveness.
+
+#### 1.2.7. The Cursed Legion and the Battle of Bezant
+
+Success could not disguise the Legion's precarious size. Half a decade after leaving Terra, it was recorded as numbering no more than about ten thousand warriors, while larger Legions had expanded to many times that strength. Recruitment remained tightly restricted and conversion into an Astartes was unusually difficult, even among selected candidates. Meanwhile, the proportion and potency of active psykers continued to rise. The very concentration of power that gave the Thousand Sons their battlefield advantage made the Legion increasingly vulnerable to a catastrophe that first erupted during the war on Bezant.
+
+Elements of the Second and Fifth Chapters were sent to bring Bezant's sun-worshipping civilisation into compliance. Its priesthood, selected from those said to hear the 'light of the stars', had cultivated psychic abilities so widely that approximately one child in ten was believed to inherit the gift. The Thousand Sons met not ordinary soldiers but enemy psykers who answered their assault with fire, nightmares, and the dissolution of matter. The struggle became a vast confrontation of supernatural forces. At its height, one unnamed Thousand Sons warrior, later remembered in the recovered Book of Days and Passing as 'Daleth', began to transform catastrophically: flesh burst through his armour, bone fused with wargear, and his body reshaped into uncontrolled forms. His own brothers killed him and burned what remained. This is the first recorded appearance of the Flesh Change, although the meaning of the name Daleth and the reliability of surviving battle accounts remain uncertain.
+
+#### 1.2.8. The Flesh Change: An Epidemic of Mutation
+
+Bezant was not an isolated incident. The Flesh Change returned repeatedly and with increasing intensity, sometimes transforming hundreds of Legionaries at once. The curse appeared connected to the interaction between the XV Legion's gene-seed and its psychic potential, yet no surviving authority could establish precisely why it emerged or why some warriors with little obvious psychic ability were also afflicted. Some Imperial observers initially imagined a degenerative flaw like that which had affected the Thunder Warriors, or damage analogous to the calamity that befell the III Legion, but these explanations did not resolve the mystery.
+
+The Legion concealed the full scale of its losses, altered reports where possible, and became increasingly insular. Formations fighting beside the Thousand Sons suffered unexplained losses and incidents that later investigators interpreted as possible attempts to silence witnesses. As the affliction worsened, resentment hardened into the charge of 'sorcery', and figures within the Imperium advocated dissolution or outright eradication. Even so, the surviving Thousand Sons grew more psychically powerful. Two competing interpretations exist: their reliance on psychic abilities was an unavoidable military necessity as their strength dwindled, or they continued in part because they believed themselves entitled to employ powers that others regarded as forbidden.
+
+#### 1.2.9. The Dreamless Brotherhood and the Road to Extinction
+
+Before Magnus' return, the Thousand Sons attempted to arrest the Flesh Change through willpower, meditation, alchemical treatment, and retroviral techniques. Nothing provided a durable cure. The Legion increasingly resorted to placing afflicted warriors in stasis before their bodies could complete their transformations, producing the tragic formation later known as the Dreamless Brotherhood. Some voluntarily entered suspension at the first warning signs; others were frozen as their flesh began to distort. By the time the Great Crusade reached Prospero, more Thousand Sons reportedly existed in this deathlike sleep than remained among the living. The ultimate fate of most of the suspended warriors is unknown, and the suggestion that the majority had to be abandoned or destroyed after Magnus' intervention is presented as an assumption, not an established fact.
+
+Elsewhere, once-powerful formations shrank from thousands to hundreds and then to a mere handful; former troopships carried almost empty halls. Repeated denunciations followed their physical decline, and some authorities openly urged that their names and honours be removed from the Imperial record. The Emperor did not answer calls to terminate the Legion. At the very point when the XV appeared destined for oblivion, its fate changed with the return of its Primarch.
+
+#### 1.2.10. Prospero Before Magnus: A Civilization Born from Disaster
+
+Prospero was an isolated world that had once supported numerous human cities and nations amid high mountains, seas, forests, and deserts. During Old Night it suffered a devastating psychic catastrophe, possibly associated with a sudden expansion of psychic potential across its population. This disaster drew the Psychneuein, predatory entities existing partly in the Warp whose reproductive cycle required them to gestate eggs within the mind of a living psyker. In overwhelming numbers they annihilated much of the old civilisation, according to some accounts in a single night of psychic fire and predation.
+
+Survivors preserved fragments of learning and technology and founded Tizca, the City of Light and Citadel of Reason, the last true city of Prospero. Its gleaming pyramids, crystal towers, broad avenues, gardens, and libraries became a sanctuary amid the empty, ruined wilderness called the Desolation. Psychic talent persisted in almost every social class, but rigorous disciplines of meditation, mental control, and transcendent focus allowed its inhabitants to master abilities that otherwise attracted the Psychneuein. Tizca's greatness was built not upon the eradication of psychic talent but upon its systematic cultivation and restraint.
+
+#### 1.2.11. A King Fallen from the Stars
+
+Magnus arrived on Prospero like a meteor streaking across the night sky and striking near Tizca. Chronicles describe overwhelming psychic disturbances, terrifying and wondrous visions shared by the population, and the discovery of an uninjured child at the centre of the impact site. The signs were interpreted as announcing a transformation whose consequences would not be understood until many centuries later. Magnus was raised among Tizca's scholars and rapidly exceeded his teachers in psychic mastery, intellectual ability, and insight.
+
+The most important of these teachers was Amon, formerly among the greatest scholars of his people. Rather than resent being surpassed, Amon sought to teach Magnus wisdom and humility as well as knowledge, though he could ultimately set no limits upon his pupil. Magnus rose to the highest levels of Prosperine authority and reorganised its traditions into a powerful culture of scholarship and psychic endeavour. He founded the Five Prosperine Cults, raised Tizca's towers and pyramids to new heights, and presided over an extraordinary flourishing of learning. His people came to regard him as the Crimson King of an empire of dreams.
+
+#### 1.2.12. The Emperor, Magnus, and the Gift of Salvation
+
+Magnus later claimed that he and the Emperor had communicated in the psychic realm long before their reunion on Prospero, perhaps even before Magnus was fully conscious, and that their understanding exceeded the bond between the Emperor and any other Primarch. Such communion was possible given their incomparable psychic gifts, though the extent of Magnus' claims is unproved. It also raises, without resolving, the possibility that Magnus was mistaken or deceived concerning some part of the relationship.
+
+By the time the Emperor came to Prospero, war and mutation had reduced the XV Legion to a scant few thousand active survivors, with many more in stasis or dead. The reunion between Magnus and his gene-sons was described as exceptionally profound, a psychic and emotional bond stronger than the ordinary relationship between Primarch and Legion. Yet the Flesh Change worsened after the reunion, as though contact with their sire had accelerated the final stage of the curse. Magnus devoted his formidable talents to finding a solution. He succeeded in halting the Legion's immediate destruction, but neither the precise mechanism nor its eventual price could be verified. The narrator suggests that he may have reached into knowledge or powers humanity was never meant to command, thereby placing his sons under a greater future threat.
+
+#### 1.2.13. The New Sons of Prospero
+
+Magnus saved the Legion, but not all of its original members survived. Among the few never consigned to stasis, even fewer reportedly lived to see the rescue; surviving records also indicate an effective strength of approximately one thousand warriors after the cure, echoing the original muster on Terra. The cause and significance of that repeated number remain uncertain. Once the immediate crisis had passed, Magnus rebuilt the XV from within and without, adopting Prospero as its home world and transforming its structures, education, heraldry, battlefield practice, and even everyday speech.
+
+Magnus combined rigorous psychic cultivation with advanced physical and intellectual selection. He sought recruits of unusual intelligence and psychic aptitude rather than simply aggressive fighters, first among the brightest youths of Prospero and later from suitable candidates encountered during renewed campaigns. A few adult scholars and former disciples were also inducted despite their age, aided by Prosperine alchemy, physio-chemical enhancement, and Magnus' own biomantic abilities; such achievements would have been exceptional elsewhere. Amon, once Magnus' teacher, entered the Legion as a trusted disciple and central adviser, transmitting scholarship and methods that helped train the survivors and new initiates. Reborn and apparently free of the Flesh Change, the Thousand Sons returned to the Great Crusade.
+
+#### 1.2.14. Visionaries, Scholars, and Conquerors
+
+Magnus believed the Great Crusade should ultimately elevate mankind, not merely conquer territory. His ideal was an enlightened human civilisation shaped by knowledge, reason, psychic understanding, and spiritual as well as intellectual advancement. The XV Legion consequently became an army of warrior-scholars, collecting manuscripts, artistic treasures, data-vaults, archaic technologies, and human or xenos lore during and beyond its wars of compliance. It undertook separate missions to worlds already conquered when their forgotten histories promised discoveries. Magnus even explored ancient Terran vaults alongside Perturabo of the Iron Warriors: different in temperament, the two shared a determination to uncover what could still be known.
+
+This avid pursuit of information frequently brought derision or hostility. The Thousand Sons sometimes abandoned apparently sound campaign priorities to investigate a relic or pursue a new clue, and many in the Imperium regarded their studies of alien and occult knowledge as dangerously close to the practices of the sorcerer kings of Old Night. Magnus hoped to counter this distrust through reason and proof, but the suspicion surrounding his Legion persisted even after its miraculous restoration.
+
+#### 1.2.15. The Librarius Project
+
+One of Magnus' principal attempts to legitimise psychic power was his involvement in the Librarius Project. Sanctioned psykers had long served the Imperium in restricted roles, and individual psykers existed in other Legions, notably the Blood Angels and Night Lords, but no uniform system yet governed their battlefield use across the Legiones Astartes. The proposed Librarius combined controlled psychic warfare with the strengths of Space Marines, establishing formal training, boundaries, and a common discipline. Magnus did not originate the scheme, but became its most important architect and advocate, deliberately grounding its public teaching in a mixture of Prosperine, Terran, Baalite, and Emperor-sanctioned traditions rather than presenting it as exclusively Prosperine practice.
+
+His advocacy helped persuade several brother Primarchs and contributed to the Emperor's approval of the project. Psykers from other Legions received adapted training from the Thousand Sons, returned to their own formations, and established their new Librarius traditions. The Thousand Sons shared only some of the mysteries of their arts; their deepest doctrines remained the preserve of Prosperine masters. For a time, however, the experiment appeared to bring the XV closer to acceptance within the wider Imperium.
+
+#### 1.2.16. The Five Fold Cults: Power, Function, and Philosophy
+
+The Five Fold Cults were the central disciplines of the renewed Thousand Sons. Each developed a particular form of psychic mastery, and each psychically capable Legionary belonged to the Cult whose nature best matched his principal gift. Initiates progressed through elaborate degrees of instruction toward the rank of Magister Templi, while Magnus stood above the five as their ultimate arch-magus. The system was more than a division into battlefield specialties: it linked training, temperament, scholarship, leadership, and the ways in which each warrior understood psychic power.
+
+Pavoni — Biomancers who manipulated the relationship between the Warp and living flesh. They could harden and reshape bodies, boil an enemy's blood, or mend bone and tissue. Associated with the passions and living spirit of the Legion, their adepts were often influential in doctrine, belief, and oratory.
+
+Raptora — Masters of psychokinesis and the direct manipulation of physical forces, including gravity. They erected barriers of invisible energy, crushed armour and machinery with the mind, and hurled debris against enemies. Their cult also produced rigorous scholars and theorists distinguished by detached, precise reasoning.
+
+Corvidae — Seers and interpreters of time, consequence, and possible futures. They claimed to discern the past in fleeting traces and to glimpse distant outcomes or influence the passage from one possibility to another. Their talents made them particularly valuable as strategists. Ahzek Ahriman, Chief Librarian and a central leader at the dawn of the Heresy, was a Magister Templi of the Corvidae.
+
+Athanean — Telepaths who specialised in the manipulation and transmission of thought. They linked the minds of dispersed warriors, coordinated orders and intent without ordinary speech, and helped the Legion act with extraordinary unity. Their intimacy with others' minds often inclined them toward asceticism and isolation; they also served as envoys to other Imperial Legions and institutions.
+
+Pyrae — Specialists in the creation and control of flame, capable of generating firestorms and intense heat sufficient to reduce metal to slag. More openly destructive and bellicose than the other Cults, they embodied the Thousand Sons' martial fervour and the dangerous pride that so often accompanied their command of power.
+
+#### 1.2.17. An Uneasy Peace Before the Fall
+
+Magnus' cure, the rebirth of the Legion, the spread of the five Cults, and the Librarius Project appeared for a time to have brought the Thousand Sons a measure of stability and greater acceptance. Their military achievements and knowledge expanded, while their founder sought an ideal for humanity beyond endless conquest. Yet the threat underlying their history had not disappeared: the true origin and price of the Flesh Change's cessation remained unknown, their most powerful teachings were guarded from outsiders, and their claims to exceptional wisdom often increased the mistrust they intended to dispel. This period ended in an uneasy peace between the Thousand Sons, their own nature, and the Imperium they served, and such peace would not endure.
+
+### 1.3. Burning of Prospero
+
+The fall of Prospero began long before the first shots were fired, rooted in the secret machinations of Warmaster Horus. In the centuries that followed, many wondered how Horus had managed to orchestrate such an elaborate and far-reaching rebellion in so little time, infiltrating even the ranks of the Emperor’s most loyal servants without arousing the suspicions of the Imperium’s greatest generals and scholars. Yet Horus’ betrayal was neither as sudden nor as entirely dependent on outside influences as later accounts suggested. Although the Emperor regarded him as His most trusted son—the first Primarch to be rediscovered and the one who had fought longest at His side—Horus possessed a profound distrust of others and an immense pride concealed beneath his exceptional leadership, charisma, and military genius.
+
+In hindsight, the earliest signs of rebellion can be traced to the years before Horus became Warmaster, becoming particularly evident during his command of the Imperium’s forces. He systematically stockpiled weapons and resources, favored commanders and formations personally loyal to him, and established trade agreements, alliances, and networks of patronage that allowed his closest followers to operate beyond the scrutiny of the Emperor’s trusted servants. Many of these measures appeared to be the reasonable precautions of a brilliant commander seeking to advance the Great Crusade and reward those who served him faithfully. Nevertheless, their collective effect placed Horus in an ideal position to launch the greatest betrayal in human history. Even before he consciously embraced rebellion, his hidden ambition and desire for supremacy may already have been guiding his decisions. Under the cover of military tradition, personal favor, and established systems of honor, he laid the foundations of a conspiracy whose true purpose would only become apparent when darker influences brought his long-suppressed intentions into the open.
+
+Surviving Imperial archives contain numerous orders issued under Horus’ legitimate authority as Warmaster that ultimately prepared the Imperium for civil war. These included a series of nearly suicidal assignments that shattered and humiliated distinguished Terran Imperial Army formations during the closing decades of M30, the granting of Warrants of Imperial Immediacy to Knight Households of questionable loyalty through Horus’ personal intervention in M31, and the deployment of entire Space Marine Legions, including the Dark Angels and Blood Angels, to the distant fringes of the galaxy. These deployments ensured that powerful loyalist forces would be too far away to intervene when the rebellion finally began. Together, such decisions weakened potential opposition while strengthening the foundations of Horus’ future uprising.
+
+Yet among all the tragedies set in motion by Horus’ schemes, none would become more infamous than the destruction of Prospero. In retrospect, this catastrophe represented the true beginning of the Horus Heresy—the first strike of a war that had not yet been declared, carried out before the Imperium fully understood the treachery growing within its own ranks.
+
+The destruction of Prospero was not the result of a single individual's schemes, but rather the culmination of numerous failures, ambitions, and transgressions. Although its aftermath would greatly benefit Horus and provide fuel for the coming Heresy, responsibility for the catastrophe extended far beyond the Warmaster himself. Among those who shared the blame were the Thousand Sons of the XV Legion, the very defenders of Prospero, who became both victims and unwitting architects of their own destruction.
+
+From their earliest days, the Thousand Sons had stood apart from their brother Legions. Created during the final stages of the Unification Wars, they had missed the great campaigns on Ancient Terra and the reconquest of the Sol System that had forged the identities of the other Legions. Their origins were equally unusual: personally selected by the Emperor and named His Thousand Sons, they received a distinction that many veterans of the earlier wars considered undeserved. Their isolation deepened following their reunion with their Primarch, Magnus, as the Legion increasingly embraced its psychic heritage and occult traditions. Although their military achievements and battlefield prowess were undeniable, few of their brother Legions willingly fought alongside them. The Thousand Sons themselves did little to resolve this hostility. While some attempted reconciliation, others openly celebrated their reputation as outsiders and proudly displayed the supernatural abilities that distinguished them from their brethren. Eventually, their exclusion became a defining element of their identity and a justification for increasingly esoteric research. Every victory achieved through spectacular displays of psychic power only strengthened the suspicions of their critics.
+
+By the beginning of the 31st Millennium, many within the Great Crusade believed that Magnus and his Legion had ventured dangerously far along the forbidden path of sorcery. Yet the distinction between legitimate psychic abilities and sorcery remained contentious. To the superstitious, virtually any manifestation of psychic power qualified as sorcery, and such fears were not entirely unfounded, given the inherent dangers of manipulating the Warp. More commonly, however, sorcery was understood as the reckless pursuit of psychic mastery without sufficient restraint or safeguards, particularly through forbidden rituals, ancient human and xenos texts, and practices prohibited by the Emperor. Such methods sought to command the immense powers of the Empyrean without observing the restrictions established to protect humanity. Their dangers extended beyond individual practitioners, threatening entire populations with catastrophes reminiscent of humanity's darkest past. It was precisely this willingness to pursue forbidden knowledge, regardless of its potential consequences, that the Thousand Sons were widely suspected of embracing.
+
+The most outspoken opponents of the XV Legion were Leman Russ of the Space Wolves, Corvus Corax of the Raven Guard, and Mortarion of the Death Guard. Each had personally encountered the horrifying consequences of psychic power wielded without restraint, and all three feared that the Thousand Sons, if permitted to continue their studies unchecked, would eventually unleash a disaster upon themselves and the worlds of the emerging Imperium. Their opposition was therefore rooted not merely in rivalry or prejudice, but in the conviction that Magnus and his sons were approaching forces whose dangers they could neither fully understand nor reliably control.
+
+The widespread suspicion of psykers was deeply rooted in humanity’s history. The collapse of human civilisation during the Old Night and the subsequent Age of Strife were often attributed to the emergence of powerful, uncontrolled psykers. Many of the most destructive tyrants who had devastated Ancient Terra before the Unification Wars, as well as countless other once-prosperous human worlds, had wielded forbidden psychic abilities acquired through unchecked mutation and the pursuit of knowledge beyond mortal comprehension. Consequently, the Imperium had always regarded psychic power with profound distrust. Even though its existence depended upon Navigators and the astrotelepaths of the Astronomican, these organisations operated under strict Imperial supervision, with their members subjected to rigid regulations, enforced servitude, and severe limitations on the use of their abilities.
+
+From the beginning of the Great Crusade, the Emperor had established the Silent Sisterhood to identify and apprehend uncontrolled or unsanctioned psykers throughout the expanding Imperium. Those captured were transferred to the Divisio Telepathica, where they faced rigorous testing, indoctrination, and compulsory procedures intended to regulate or suppress their powers. Those deemed unsuitable or too dangerous could instead be condemned to permanent imprisonment or execution. However, psychic abilities were not exclusive to ordinary humans. Psykers also emerged within the Space Marine Legions, where their supernatural talents were combined with the extraordinary physical capabilities, martial training, and enhanced biology of the Legiones Astartes. This combination produced exceptionally formidable battlefield psykers and raised serious concerns about the dangers they might represent.
+
+For prominent critics such as Leman Russ and Mortarion, the presence of psykers within the Space Marine Legions was inherently troubling. Unlike those subjected to the strict regulations of the Scholastica Psykana, Astartes psykers often operated with comparatively few restrictions and little external oversight. These concerns were especially pronounced regarding the Thousand Sons of the XV Legion, whose gene-seed had produced one of the greatest concentrations of psychic individuals ever encountered. As the Great Crusade progressed, the Legion’s secretive traditions, mysterious practices, and growing mastery of arcane knowledge only intensified the distrust surrounding it, reinforcing its reputation as a dangerous outsider among the Emperor’s warriors.
+
+Despite widespread distrust of psychic abilities, several influential Primarchs strongly defended their use within the Imperium’s military forces. Sanguinius of the Blood Angels and Jaghatai Khan of the White Scars openly supported the deployment of battle psykers, establishing their own systems of training and regulation to control their powers. Their position was strengthened by the fact that the Emperor Himself possessed psychic abilities of unparalleled magnitude and had deliberately shaped the Thousand Sons into a Legion with exceptional psychic potential. Other Primarchs, including Alpharius of the Alpha Legion, Fulgrim of the Emperor’s Children, and Konrad Curze of the Night Lords, also employed psykers within their forces, although generally with greater discretion. Curze himself was reputed to possess powerful prophetic abilities.
+
+These Primarchs supported the creation of the Librarius Project, an Emperor-sanctioned initiative developed during the middle years of the Great Crusade to establish formal training, discipline, and oversight for psychically gifted Space Marines. Drawing upon existing practices within the Blood Angels, the project sought to demonstrate that battle psykers could safely and effectively serve alongside conventional Legion forces. Its implementation, however, met with mixed results. Some Legions enthusiastically adopted the new structures, while others accepted them only reluctantly or in name. Certain Legions lacked sufficient numbers of potential psykers to establish a functional Librarius, while others rejected the practice because of their traditions, temperament, or fear of unpredictable psychic forces. Perturabo of the Iron Warriors famously compared psychic power to a blade without a hilt, equally dangerous to its wielder and intended victim. For the Thousand Sons, however, the Librarius Project represented both official recognition of their unique abilities and an opportunity to counter the suspicions surrounding them. Rather than fundamentally changing their practices, they absorbed the new system into their existing structures, effectively using it as a respectable public face for their already extensive psychic traditions.
+
+Ultimately, the Librarius Project failed to resolve the growing controversy surrounding the Thousand Sons, merely postponing the confrontation. As the Emperor prepared to withdraw to Terra and Horus assumed the mantle of Warmaster, opponents of the Librarius demanded a final ruling on the legitimacy of psychic warfare within the Legiones Astartes. Leman Russ and Mortarion led the opposition with such force that several previously undecided Primarchs joined their cause. Even Rogal Dorn and Perturabo, whose rivalry was legendary, temporarily set aside their differences to support the abolition of the Librarius and condemn the activities of Magnus the Red, increasingly denounced as the Sorcerer of Prospero.
+
+The resulting confrontation would take place at the Council of Nikaea, a special assembly convened by the Emperor and attended by representatives of every Space Marine Legion and numerous major Imperial institutions. Officially, the council was intended to examine the conduct and effectiveness of the Librarius formations, hear testimony from those who had fought alongside them, and determine whether the experiment should continue. Yet to many observers, both contemporary and subsequent, the gathering represented something far more consequential than an administrative judgement on psychic warfare. It had effectively become a trial of the Thousand Sons and their Primarch, Magnus the Red, whose pursuit of forbidden knowledge now stood at the centre of an increasingly bitter division among the Emperor’s sons.
+
+#### 1.3.1. The Emperor's Judgement at Nikaea
+
+The Council of Nikaea heard numerous testimonies both supporting and condemning the use of psychic powers within the Space Marine Legions. Some speakers portrayed Magnus and the Thousand Sons as a grave danger to the Imperium, while others defended their abilities and achievements. Magnus himself delivered an eloquent response to Mortarion's accusations, but failed to sway the Emperor. His ultimate reasoning remains unknowable, despite centuries of speculation and conflicting interpretations. The Emperor ordered the immediate dissolution of every Librarius within the Legiones Astartes, prohibiting the continued use of psychic powers and threatening absolute destruction against any who defied His command. The judgement condemned not only Magnus and his Legion's practices, but the entire experiment of sanctioned psychic warfare among the Space Marines.
+
+#### 1.3.2. The Beginnings of Treachery
+
+The decision sent shockwaves throughout the Great Crusade, particularly among the Thousand Sons. Following Nikaea, Magnus withdrew to the great libraries of Prospero, pursuing secret studies concealed even from his own Legion. Meanwhile, his warriors apparently obeyed the Emperor's decree, returning to conventional warfare with bolter and blade. For nearly three years, the Thousand Sons continued their campaigns, bringing numerous worlds into Imperial Compliance without openly employing their former psychic abilities. Their successes appeared to vindicate the Emperor's decision, although later accounts alleged that forbidden practices continued secretly within the Legion. These accusations remain unverified, leaving the extent of their obedience uncertain.
+
+#### 1.3.3. The Configuration of Guilt
+
+Approximately three years after Nikaea, Magnus recalled the greater part of the Thousand Sons to Prospero, assembling his most learned captains and former practitioners of the forbidden arts. What occurred within the planet's temples remains unknown, obscured by the Legion's secrecy, Prospero's subsequent destruction, and the silence of the Emperor's closest advisers. Conflicting accounts suggest that Magnus attempted a powerful ritual to expose Horus' emerging treachery, entered into dealings with entities of the Warp, sought to demonstrate the superiority of his psychic knowledge, or even launched an attack against the Imperium. None of these explanations can be established with certainty.
+
+What is documented is that in 004.M31, shortly after the Thousand Sons gathered on Prospero, a catastrophic psychic disturbance struck the Imperial Palace on Terra. Violent ground tremors and unnatural manifestations swept through the vast palace-city, triggering riots, mysterious killings, widespread fires, power failures, and severe civil disorder. Entire districts descended into chaos for days, while Imperial authorities struggled to restore control. The resulting death toll was estimated in the hundreds of thousands, and damage to the Palace remained unrepaired for years, eventually becoming incorporated into Rogal Dorn's extensive fortification efforts.
+
+Although no public declaration identified the perpetrator, sealed Imperial records reveal that the Emperor issued orders censuring Magnus within hours of the catastrophe, summoning him to Terra to face judgement for the misuse of forbidden powers. The simultaneous devastation of the Emperor's seat of power and condemnation of the Primarch of Prospero strongly suggested a direct connection. Magnus' true intentions remained uncertain, but whatever he had attempted, its consequences would prove disastrous for both the Thousand Sons and the Imperium itself.
+
+#### 1.3.4. The Council of Nikaea
+
+The Council of Nikaea was an extraordinary Imperial assembly, convened under the authority of the Magisterium Imperialis and presided over by the Emperor Himself, who served as its final arbiter without participating in the debates or voting. More than 10,000 individuals attended, including Primarchs, High Lords of Terra, representatives of the Mechanicum, Ordos Telepathica, Scholastica Psykana, and numerous other Imperial institutions. Its opening ceremonies lasted several days and consumed enormous resources. Yet beyond its official purpose of judging the future of battle psykers, the Council became a centre of political intrigue, secret negotiations, and competing alliances. Rivalries grew so intense that several bodies were discovered during the subsequent cleanup of the halls, evidence of disputes that had turned deadly.
+
+The Council revealed deep divisions among the Imperium's most powerful figures. Magnus the Red passionately defended the use of psykers, supported by Sanguinius and Fulgrim, while Leman Russ and Mortarion remained vehemently opposed. Corvus Corax advocated Magnus' censure, while Rogal Dorn, though not universally opposed to psychic warfare, supported measures against the Primarch of the Thousand Sons. Among the Imperial leadership, Fabricator-General Kelbor-Hal and Grand Admiral Constansa Suati-Falkan strongly opposed psykers, whereas Constantin Valdor, the Lords Militant of the Imperialis Auxilia, and representatives of the Ordo Astra Telepathica maintained neutral positions. Malcador the Sigillite's views remained unknown, and the Emperor's true intentions were impossible to determine.
+
+Several absent Primarchs also had established positions. Jaghatai Khan, Konrad Curze, Lorgar, Vulkan, and Alpharius supported the use of psychic warriors, while Roboute Guilliman was a more reserved advocate. Perturabo and Angron opposed their use, with Angron particularly vehement, while Ferrus Manus was also unfavourable. Lion El'Jonson and Horus publicly supported neither faction, although the Lion was known to favour Magnus' censure. Notably, several participants and supporters of psychic warfare, including Fulgrim, Curze, and Lorgar, would later join Horus' rebellion, as would Mortarion, one of its fiercest opponents.
+
+Although officially intended to determine the future of the Librarius, the Council became a defining confrontation between competing visions of the Imperium. Its proceedings exposed not only the ideological divide over psychic power but also the personal rivalries, political ambitions, and fragile loyalties that would eventually contribute to the Horus Heresy.
+
+#### 1.3.5. The Emperor's Talons
+
+Following the psychic catastrophe at the Imperial Palace, disruptions to Terra's astropathic networks delayed the transmission of the Emperor's Writ of Censure against Magnus the Red for several weeks. The decree was eventually sent to Fenris, where Leman Russ held court, and to Horus, the Warmaster. Responsibility for assembling the expedition initially fell to Constantin Valdor, Captain-General of the Legio Custodes, although overall command of the combined fleet, designated the Censure Host, was granted to Leman Russ. Only a Primarch could be entrusted with authority over another Primarch.
+
+Valdor possessed extraordinary influence as the bearer of the Emperor's Magisterium Maxima, granting him supreme judicial authority and a place among the Imperium's highest councils. Despite this power, he had carefully maintained neutrality among the competing factions of the Imperial Court. His appointment, possibly influenced by Malcador the Sigillite, ensured that the mission would remain faithful to the Emperor's orders rather than become entangled in political rivalries. Few Imperial commanders possessed the authority or strength to confront a Primarch on his home world, making Valdor uniquely suited to oversee Magnus' censure.
+
+Terra, still the Imperium's greatest fortress nearly two centuries after the Unification Wars, provided Valdor with an immense pool of military forces. He assembled an expedition combining overwhelming strength with ceremonial grandeur, intended both to secure Magnus' return and demonstrate the consequences of defying the Emperor. At its forefront stood a detachment of the Legio Custodes, clad in golden armour and accompanied by advanced repulsor craft. The main body consisted of Imperial Army formations, including the 3rd Terranic Auxilia, equipped with powerful weapons and armour manufactured on Luna, and eight cohorts of the Tyrian Exo-guard, elite troops protected by distinctive lacquered void armour.
+
+More ominously, the expedition included several contingents whose presence was concealed from public view. Three vigils of the Silent Sisterhood, commanded by Vigil-Commander Krole, joined the fleet alongside their specialised null-psi stalker vessels. They were accompanied by an entire maniple of the Ordo Sinister, a secretive Titan sub-Legio based within the Imperial Palace and answerable directly to the Emperor. This formidable organisation specialised in eliminating alpha-class psychic threats and suppressing the catastrophic unrest associated with them.
+
+The inclusion of these specialised anti-psyker forces revealed the Emperor's determination to secure Magnus' return by whatever means proved necessary. Yet their deployment in secrecy suggested that overwhelming violence was intended as a contingency rather than the preferred resolution. The Censure Host was therefore prepared not merely to escort a disgraced Primarch to Terra, but to confront the full psychic might of the Thousand Sons should Magnus refuse to submit.
+
+#### 1.3.6. Departure
+
+Despite the urgency of the Emperor's orders, assembling the Censure Host took several months, delayed by the lingering effects of Terra's psychic storms and the elaborate ceremonies accompanying such a momentous expedition. During preparations, its commanders studied the limited Imperial records concerning Prospero and its defences. Atharva, the sole Thousand Sons representative within the Crusader Host, was summoned before Constantin Valdor, Malcador, and other Imperial authorities to provide intelligence about his Legion's activities, military strength, and defensive positions. His testimony became the foundation of Valdor's contingency plans.
+
+Although most Imperial officials considered it unlikely that Magnus would refuse the Emperor's summons, let alone openly rebel, Valdor insisted upon preparing for every possibility. In recognition of his cooperation, Atharva was granted Exemptus status, formally absolving him of responsibility for his Legion's past and future transgressions. He was then placed in the custody of the Crusader Host, confined to its Preceptory until the crisis was resolved.
+
+Once conditions in the Warp stabilised and preparations were complete, the Censure Host departed Terra for the Beta-Garmon system, where Valdor intended to rendezvous with Leman Russ and the Space Wolves. Meanwhile, Terra's restored astropathic choirs broadcast the Emperor's Writ of Censure to the major Imperial sector capitals, declaring that Magnus, condemned for violating Imperial law, would find no sanctuary anywhere within the Emperor's domain. Their most urgent task, however, was to contact Leman Russ, the Primarch entrusted with enforcing the Emperor's judgement, whose arrival Valdor awaited at Beta-Garmon.
+
+#### 1.3.7. The Wolf King
+
+While events unfolded on Terra, Leman Russ and the Space Wolves remained heavily engaged in the Great Crusade, with elements of the VI Legion deployed across at least seven separate war zones. Russ himself was leading a brutal campaign against the Skarik xenos infestation near Cypra Mundi, within the war-torn region known as the Æther Metus. This strategically vital territory protected a stable Warp passage connecting the resource-dependent inner Segmentum Solar with the recently conquered western reaches of the galaxy.
+
+When the Emperor's Writ of Censure reached Russ, ordering him to arrest Magnus and return him to Terra, the Wolf King moved swiftly to conclude his existing campaign and recall his scattered forces. Whether his enthusiasm arose from absolute loyalty to the Emperor or personal resentment toward Magnus remains uncertain. At the time, Russ commanded approximately 20,000 Space Marines from the First and Seventh Great Companies. The First consisted largely of his elite Huscarl bodyguards and the Legion's principal Cataphractii Terminator formations, while the Seventh contained substantial elements of the Black Cull, including the feared Deathsworn and Destroyer corps.
+
+Rather than immediately abandoning the campaign, Russ rejected the Imperial Admiralty's cautious strategy of systematically clearing infested planetoids. Instead, he launched a devastating assault against the Skarik's principal stronghold, intending to eliminate the source of the infestation in a single decisive strike. The Space Wolves reduced the xenos lair-world to phosphex-scorched ruins, shattering the enemy's central power at the cost of several thousand Legionaries. Satisfied that the primary threat had been destroyed, Russ withdrew his forces despite protests from Imperial Army commanders, who were left to secure the region. He justified his departure by invoking his role as the Emperor's unleashed wolf, a weapon of destruction rather than a guardian intended to remain and protect conquered territory.
+
+The consequences of his withdrawal were severe. Although the Skarik infestation had been crippled, its surviving forces continued to resist with renewed determination and a desire for vengeance. The abandoned Imperial Army regiments suffered heavily, and despite later reinforcements, the complete eradication of the surviving xenos strongholds took many years. Russ, meanwhile, turned his attention toward the Emperor's judgement upon Magnus and the gathering expedition against Prospero.
+
+After abandoning the Cypra Mundi campaign, Leman Russ returned to Fenris with his Space Wolves, incorporating the Fifth Great Company, which was undergoing resupply on the Legion's home world. From the fortress of the Fang, he issued an astropathic summons ordering all VI Legion formations within reach of Prospero to assemble at either Fenris or Beta-Garmon. However, the urgency of the Emperor's command left little time for preparations. Russ likely remained on Fenris for less than a Terran month, preventing many distant Great Companies from reaching him and leaving the depleted First and Seventh with insufficient time to replenish their losses.
+
+Before departing, Russ was reinforced by the Fourth, Eighth, and Twelfth Great Companies, alongside smaller detachments of the Second and Thirteenth. Many of these warriors arrived directly from active war zones, bearing the scars of recent battles and urgently requiring supplies and replacements. Although the Space Wolves were exceptionally self-reliant, their aggressive style of warfare frequently resulted in heavy casualties, making adequate recovery particularly important. Nevertheless, Russ refused to delay his mission, prioritising the Emperor's orders over the readiness of his forces.
+
+The Wolf King ultimately departed Fenris commanding approximately 50,000 Space Marines, many of whom remained exhausted or understrength. His fleet, composed partly of the exceptionally swift pursuit vessels characteristic of the VI Legion, entered the Warp bound for Beta-Garmon. Benefiting from favourable Warp currents and Fenris' relative proximity to the rendezvous point, Leman Russ arrived at Beta-Garmon before Constantin Valdor, despite the Custodes having begun their preparations on Terra considerably earlier.
+
+#### 1.3.8. Prospero in Ashes
+
+#### 1.3.9. Magnus' Foreknowledge
+
+Long before the Censure Host departed for Prospero, Magnus the Red was already aware of its approach. Surviving records recovered by the Legio Custodes reveal that he deliberately weakened his world's defensive readiness rather than preparing for battle. He dispersed the XV Legion's fleet to distant outposts, abandoned monitoring stations along the approaching enemy's route, and prohibited all astropathic communications. Prospero's astropathic choirs were confined within the Great Pyramid, effectively isolating the planet from outside contact. At the same time, Magnus recalled much of the Thousand Sons to their home world, but concealed the Emperor's judgement and the approaching fleet from his own warriors.
+
+Consequently, the Thousand Sons remained unaware of the impending invasion, continuing routine maintenance and esoteric training without reinforcing their defensive positions. Even the Prosperine Spire Guard received no warning. Records suggest that certain Legion officers and civilian officials who discovered evidence of the approaching fleet disappeared under suspicious circumstances, while powerful memory-altering telepathy may have been employed to suppress awareness of their absence. These measures indicate that Magnus was deliberately preventing his sons from preparing for the confrontation, although his ultimate intentions remain uncertain.
+
+#### 1.3.10. The Defences of Prospero
+
+Despite Magnus' apparent refusal to prepare for war, Prospero remained an exceptionally formidable defensive position. Most of its surface consisted of forested wilderness, rugged hills, ancient ruins, isolated Legion fortresses, and scattered settlements. Outside the capital, the most significant installation was the largely subterranean Mechanicum forge enclave of Zhao-Arkhad. The planet's wilderness was infested with deadly xenos creatures, particularly the Psychneuein, psychic parasites whose life cycle extended into the Empyrean. These creatures made conventional landings outside the capital extraordinarily dangerous, effectively denying attackers the opportunity to establish secure positions for a prolonged siege.
+
+The capital, Tizca, the City of Light, possessed formidable natural and artificial defences. To the north stood the White Mountains, protected by defence lasers and fortified bunkers, while the Valperine Sea guarded the western approaches. Its southern and eastern boundaries were enclosed by 100-metre-high alabaster walls, reinforced with Geller-frequency field generators to repel the horrors of the surrounding wilderness. Before the Council of Nikaea, the city had also been protected by a vast psychic telekinetic shield maintained by the Thousand Sons, comparable in strength to battleship-grade void shields. Although the Emperor's decree had forbidden its use, Leman Russ prudently accounted for its possible reactivation. Within Tizca, the fortified temple-arcologies of the Legion's great Cults and the labyrinthine streets of its older districts offered numerous defensive strongpoints, potentially enhanced by unknown psychic technologies.
+
+#### 1.3.11. The Censure Host's Strategic Disadvantage
+
+Despite reinforcements provided through Horus' intervention, the Censure Host was not ideally equipped for a full-scale planetary invasion. Its Terran contingent had originally been assembled as an imposing escort intended to return Magnus to Terra, with military assault considered only a contingency. The combined force lacked the heavy artillery and overwhelming numerical superiority traditionally required to capture a heavily fortified world.
+
+Imperial intelligence suggested that the defenders of Prospero possessed military strength approaching that of the invading forces. Their advantages in terrain, fortifications, and local knowledge further complicated any assault, while the psychic capabilities of the Thousand Sons remained a potentially devastating unknown. Had Magnus chosen to resist with the full strength of his Legion and the city's defences, the conquest of Prospero could have become an exceptionally costly undertaking, even for the combined forces of Leman Russ and Constantin Valdor.
+
+#### 1.3.12. The Defenders of Prospero
+
+During the assault on Prospero in 004.M31, the planet's defenders comprised the Thousand Sons, Prosperine military formations, Mechanicum forces, and several Imperial Army regiments. Imperial authorities subsequently declared all identified participants Traitoris Extremis for taking up arms against the Emperor's representatives, stripping them of legal protection and sanctuary. The senior leadership included Magnus the Red, condemned for violating the Council of Nikaea's decree; Lucretia Elumnirai, commander of the Prosperine Guard; Magus Prime Tacitus Proctor, leader of the Zhao-Arkhad forge enclave and Eminarii Order, later declared a heretek by the Martian authorities; and Calvar Ibranum, Princeps-Warden of the Legio Xestobiax Prospero Vigil.
+
+The Thousand Sons formed the core of Prospero's defences. Of the Legion's estimated 80,000–90,000 Space Marines, approximately 62,000 were present on Prospero, distributed between Tizca and smaller outposts. The First Fellowship numbered 9,000 warriors, including most of the Legion's Terminators, while the Second and Third fielded 7,800 and 8,200 respectively. The Fourth Fellowship maintained only a 200-strong honour guard, while the Fifth had 6,200 warriors. The Sixth numbered 4,000, with much of its strength operating near Zhao-Arkhad, while the Seventh, Eighth, and Ninth contained 7,200, 8,400, and 7,900 Legionaries respectively. Several Fellowships remained understrength following recent campaigns. Additional specialist formations included the Order of Ruin, with 1,900 Marines and 800 battle-automata, approximately half of its personnel deployed elsewhere; the mysterious Order of the Blind, whose entire complement of 888 warriors had returned to Prospero; and the Order of the Jackal, comprising 604 Marines distributed among other formations.
+
+Supporting the Legion were approximately 85,000 soldiers of the Prosperine Guard, divided into the Spireguard, Airguard, and Expeditionary regiments. The autonomous Zhao-Arkhad Taghmata maintained roughly 8,000 combatants and automata, concentrated within its subterranean, Geller-shielded forge enclave rather than Tizca. The Legio Xestobiax stationed a full Vigil of approximately twelve Titans at Zhao-Arkhad, providing formidable heavy support. Although millions of Tizca's citizens could theoretically be armed from reserve arsenals, their lack of training and effective leadership made them of limited military value.
+
+Two additional Imperial Army formations, the 1st Helikon Legion and Magdan FreeKorps, had been redirected to Prospero months before the invasion, supposedly to resupply before redeployment. Consisting respectively of mechanised assault infantry and lightly equipped skirmishers, they remained confined to barracks outside Tizca, with little contact with the city's defenders. Significantly, both regiments originated from recently compliant worlds whose rulers owed personal loyalty to Horus, and their unexpected transfer had been ordered by officers serving the Warmaster. Their presence represented another potentially important element of Horus' preparations for the coming conflict.
+
+Thousand Sons Veteran Legionary
+
+Following the bloody Kamenka Troika campaign, Magnus the Red reorganised the Thousand Sons into a system of Fellowships, transforming both the Legion's structure and its distinctive appearance. This period of renewal established much of the visual identity the XV Legion would retain throughout the Great Crusade.
+
+Legionary Intep Prades, a member of the Seristanus Campaign taskforce, exemplified these changes. His MkII 'Crusade' power armour was repainted in Prosperine crimson, while his helmet and pauldrons incorporated Achean-pattern modifications crafted by the Legion's artificers. These designs drew heavily upon Prosperine culture and temple traditions, with the helmet's ornate crown reflecting ceremonial reliquary decorations. Traditional tactical markings were replaced by scarab symbols, which became closely associated with the Legion alongside its official solar emblem. Prades' white scarab represented the attainment of higher knowledge and specifically identified him as a Veteran of the Second Fellowship.
+
+#### 1.3.13. The Fall of Prospero's Orbital Defences
+
+The Censure Host's aggressive strategy overwhelmed Prospero's orbital defences within hours, securing control of the planet's surrounding space before its inhabitants fully understood what was happening. Such a rapid victory against a fortified Imperial world was possible largely because the attackers possessed detailed defensive intelligence from Terra and Mars, while the Thousand Sons fleet was entirely absent. With its orbital protection eliminated, Prospero was left dependent on its planetary defences, which Imperial records suggested consisted of little more than a handful of defence laser batteries.
+
+On the surface, falling debris and disrupted communications plunged Tizca into confusion. Elements of the Prosperine Guard began mobilising against a suspected invasion, while emergency rescue teams responded to what appeared to be an orbital catastrophe. Meanwhile, the Thousand Sons remained inactive, their Fellowship commanders locked in council and their warriors unwilling to act without orders.
+
+#### 1.3.14. The Hour of Execution
+
+Despite Horus' influence and his own growing hostility toward Magnus, Leman Russ initially refused to bombard Prospero without offering his brother a final opportunity to surrender. From the Custodes flagship Oriflamme, the Vox-Imperiosa, speaking with the authority of the Silent Sisterhood and the Emperor's Terran council, formally proclaimed the Writ of Censure. Magnus and the Thousand Sons were ordered to answer the accusations against them and submit to Imperial judgement or face the Emperor's wrath.
+
+No response came from Prospero. Constantin Valdor urged patience, requesting additional time for Magnus to reply, but nearly an hour passed without any acknowledgement, plea for forgiveness, or declaration of resistance. Interpreting the silence as an intolerable insult, Russ finally abandoned diplomacy and ordered the Censure Host to unleash its orbital firepower upon the defenceless world. Prospero burned.
+
+The planet's complete silence remained one of the greatest mysteries of the catastrophe. Imperial fleet records revealed that communications were not merely unanswered but actively blocked from the surface through both technological and psychic means. Numerous explanations were later proposed, including internal conspiracies and interference by unknown xenos entities, yet none convincingly accounted for the coordinated suppression. Ultimately, Magnus himself was the only known individual on Prospero capable of orchestrating such a comprehensive communications blackout, strongly suggesting that the silence preceding his world's destruction was deliberate.
+
+#### 1.3.15. The Fall of Tizca
+
+Leman Russ ordered the complete devastation of Prospero, unleashing the Censure Host's most destructive weapons to eradicate its inhabitants and reduce the planet to ruins. For nearly an hour, orbital bombardment engulfed Prospero in fire, transforming its once-green wilderness into a wasteland of ash and molten stone. Yet when the fleet's sensors cleared, Tizca remained standing, protected by an immense psychokinetic shield powerful enough to withstand an assault that would have severely strained even a battleship's void shields. Although the barrier saved the city's population, its existence provided undeniable evidence that the Thousand Sons had violated the Emperor's decree at Nikaea by employing forbidden psychic powers.
+
+The survival of Tizca fundamentally altered the Censure Host's plans. Imperial commanders had expected Magnus and some of his warriors to survive the bombardment, but not an entire fortified metropolis. Instead of eliminating scattered survivors, they now faced a prolonged battle against a well-equipped enemy whose numbers approached their own. The Prosperine Guard began mobilising, deploying troops from the Acropolis Magna and fortified bunkers while aircraft patrolled beneath the psychic barrier. The bombardment had made the attackers' intentions unmistakable, and Tizca prepared to resist. However, Magnus and the Thousand Sons remained conspicuously absent, offering neither leadership nor visible military assistance.
+
+Despite the city's survival, the bombardment inflicted catastrophic indirect damage. Strikes against the White Mountains destroyed defensive laser batteries and triggered enormous avalanches that devastated portions of Tizca's Old Quarter. Meanwhile, gigatons of explosives detonated in the Valperine Sea, vaporising vast quantities of water and generating scalding clouds and colossal tsunamis that overwhelmed the city's coastal defences. As the Prosperine Guard attempted to organise its troops, terrified civilians flooded the streets, and emergency services struggled with evacuations and rescue operations. The continued silence of Magnus and his Legion only deepened the confusion.
+
+Beyond Tizca, Prospero had been almost entirely annihilated. Most Legion outposts were destroyed, with only a few deeply buried installations potentially surviving. Even the subterranean Mechanicum enclave of Zhao-Arkhad fell silent, its surface facilities apparently obliterated and all communications severed. With Tizca now the planet's only visible centre of resistance, Imperial strategists recommended a concentrated assault directly into the city.
+
+Leman Russ, however, had sworn that the Space Wolves would be the first to bring war to Prospero's surface. Rejecting the immediate deployment of the entire Censure Host, he ordered the remaining Imperial forces to stay aboard their ships while he assembled his elite Huscarls and most ferocious assault troops. The Wolf King intended to lead the initial attack personally, carrying the Emperor's judgement into the heart of the City of Light.
+
+#### 1.3.16. The Space Wolves' Assault on Tizca
+
+734004.M31 — Within the warships of the VI Legion, the First, Second, Third, Eighth, and Twelfth Great Companies prepared for the invasion of Tizca. Russ had selected his most formidable urban warfare specialists, including the heavily armoured Varagyr Huscarls in Cataphractii Terminator armour, close-combat Grey Slayer packs, and Mark IV-armoured Seekers of the Eighth Great Company. All were experienced veterans ideally suited to the brutal fighting ahead. Russ deliberately held the rest of the Censure Host in reserve, determined that the first blood would be shed by the Space Wolves alone. Although he regarded the Thousand Sons as oathbreakers deserving execution, he believed that fellow Astartes deserved to meet their end face-to-face, by bolter and blade, rather than at the hands of outsiders.
+
+The Space Wolves descended from orbit aboard Sokar-pattern Stormbirds, Thunderhawks, and smaller assault craft, plunging through the ash storms and lightning surrounding Prospero. Approaching Tizca at dangerously low altitude, they skimmed above the turbulent waters of the Valperine Sea toward the port facilities on the city's northwestern edge. Their efforts to avoid anti-aircraft defences proved largely unnecessary, as the Prosperine Guard had managed to deploy only a handful of defensive platforms. The principal resistance came from Prosperine Airguard Lightning and Thunderbolt fighters, launched from airfields protected by Tizca's psychic shield.
+
+The Airguard pilots initially underestimated the heavily armed Space Marine transports, losing several fighters to defensive fire. One aircraft even collided head-on with a Stormbird, exploding while the massive transport continued almost unharmed. Before the surviving defenders could launch another attack, Space Wolves Xiphon interceptors, supported by Legio Custodes Equinox fighters, entered the battle. The Xiphons employed coordinated pack tactics to isolate and destroy enemy aircraft, while the exceptionally fast Equinox interceptors tore through Prosperine formations with overwhelming superiority. Their distinctive engine shriek became known among the surviving Airguard pilots as the "Angel's Scream." The Custodes' participation did not violate Russ' oath, since their warriors would not actually land on Prospero.
+
+With the Airguard occupied, the Space Wolves' transports reached their designated landing zone virtually unopposed. The Stormbirds established a fortified beachhead, overlapping their void shields to protect the disembarking infantry from scattered mortar and light artillery fire. As promised, Leman Russ became the first warrior of the Censure Host to set foot upon Tizca. Rather than delivering a grand proclamation, the Wolf King announced his arrival with a tremendous roar that echoed through the devastated streets. The Emperor's Wolves had come not to negotiate or offer wisdom, but to spill blood and bring death to the City of Light.
+
+#### 1.3.17. The Assault on Old Tizca
+
+Following Leman Russ' landing, more than 30,000 Space Wolves poured into Tizca, armed with everything from Terran bolters and Martian plasma weapons to traditional Fenrisian blades. Following the VI Legion's established combat doctrine, they divided into dozens of independent warbands, generally numbering a few hundred warriors each and commanded by experienced veterans. Their objective was to rapidly secure the districts surrounding the initial landing zone.
+
+The first battleground was Old Tizca, an ancient district stretching from the White Mountains toward the city's monumental centre. Predating Magnus' arrival, it consisted of narrow streets, alabaster buildings, overhanging balconies, and ornate squares, creating ideal terrain for defensive ambushes. The area was also densely populated, with civilian evacuations only just beginning. Under conventional circumstances, these conditions would have severely complicated an assault, forcing attackers to distinguish combatants from civilians while navigating numerous potential defensive positions.
+
+Defending the district were the elite Northern Palatine Guard regiments, commanded by Katon Aphea and reinforced by citizen militia. Using their knowledge of the streets, they established fortified chokepoints, ambush positions, light artillery emplacements, and successive defensive lines. Aphea intended to delay the attackers until the main Spireguard forces could deploy from their fortified barracks near the northwestern White Mountains, while additional troops strengthened the defences around the Acropolis Magna.
+
+Despite their preparation, equipment, and determination, the Space Wolves shattered the Northern Palatine Guard's defensive lines in less than two minutes. The speed of the assault rendered Aphea's carefully organised delaying strategy ineffective, demonstrating the overwhelming close-quarters superiority of the VI Legion.
+
+#### 1.3.18. The Wolves of the Cold Stars
+
+Conventional defensive tactics proved almost useless against the Space Wolves, whose power armour, superhuman resilience, and relentless aggression allowed them to advance through concentrated fire that would have annihilated ordinary troops. Nearly two centuries of warfare had transformed the VI Legion into exceptionally lethal close-combat specialists. Even the elite Prosperine Palatine Guard, comparable in training and equipment to the finest Imperialis Auxilia formations, found themselves completely overwhelmed. Their carefully prepared ambushes and kill zones became traps for their own soldiers, who were unable to disengage as the Space Wolves tore through their positions.
+
+The Palatine Guard collapsed within minutes, but the slaughter continued for nearly fifteen minutes as the Space Wolves hunted survivors throughout Old Tizca. Armed defenders received no mercy, while terrified civilians and retreating soldiers were driven southeast toward the city's centre. Approximately 10,000 Prosperine soldiers died during the first fifteen minutes, alongside thousands of civilians killed in crossfire, crushed during the panicked retreat, or caught between opposing forces. The once-beautiful alabaster streets and squares of Old Tizca were left shattered and drenched in blood.
+
+Despite appearing to be an uncontrolled frenzy, the Space Wolves' assault was part of a carefully coordinated strategy devised by Leman Russ. His warriors combined extreme savagery with strict discipline, deliberately employing overwhelming violence to terrorise the defenders and shatter their morale before organised resistance could develop. Russ understood that capturing a city as vast as Tizca without numerical superiority would be extremely difficult, particularly while the Thousand Sons remained absent from the battlefield. He could not afford a prolonged struggle through fortified streets and buildings.
+
+Instead, Russ committed his warriors to a high-risk frontal offensive designed to break the defenders psychologically and physically before they could consolidate their positions. This strategy risked dangerously overextending the Space Wolves' initial beachhead, but the gamble initially succeeded. Encountering little meaningful resistance after the destruction of the Palatine Guard, the VI Legion advanced deep into Tizca, reaching the gates of the Acropolis Magna in the northwest and the banks of the River Lehmsa to the south before its momentum was finally challenged.
+
+#### 1.3.19. The Battle of the Lehmsa
+
+The River Lehmsa, stretching from the Space Wolves' landing site toward central Tizca, formed a natural defensive boundary that the VI Legion sought to secure before the inevitable counterattack by the Thousand Sons. However, their advance unexpectedly brought them into conflict with the Magdan FreeKorps, veteran Imperial Army regiments stationed within the ancient Palatinate Mansions on the opposite bank. These soldiers had been transferred to Prospero under orders originating from Horus' agents and remained unaware of the reasons behind the invasion. Equally, the Censure Host's commanders had received no warning of their presence.
+
+Despite their loyalty to the Emperor, the FreeKorps found themselves fighting the Space Wolves. Unlike the overwhelmed Prosperine Palatine Guard, these experienced soldiers understood the futility of confronting Astartes directly. After their forward infantry positions were overrun, they deployed Malcador battle tanks among the mansion grounds, using concentrated explosive fire to temporarily halt the VI Legion's advance.
+
+#### 1.3.20. The Fall of the Acropolis Magna
+
+Meanwhile, the Space Wolves encountered far less resistance at the Acropolis Magna, an ancient fortress serving as a major Prosperine defensive stronghold. Thousands of terrified civilians and retreating soldiers crowded its gates, preventing many defensive weapons from firing effectively. According to the VI Legion's sagas, Leman Russ personally tore apart the fortress gates, allowing warriors of the First, Second, and Twelfth Great Companies to surge inside.
+
+Panicked Prosperine gunners opened fire indiscriminately, killing civilians caught between the defenders and the advancing Astartes. Although the concentrated barrage inflicted casualties on the Space Wolves, it failed to stop their assault. Once inside, the Legion's overwhelming close-quarters superiority transformed the battle into another massacre. Seneschal-prime Elunnirai managed to withdraw several Spireguard units and thousands of civilians beyond the White Mountains, protected by soldiers who sacrificed themselves defending the fortress' northern gates.
+
+Most defenders were less fortunate. Some fought desperate last stands, while others were killed attempting to escape. In one notable incident, approximately 200 Prosperine soldiers held an armoury vault against the Terminators of the First Great Company for nearly ten minutes, eventually detonating its ammunition stores as the Space Wolves breached their barricades. The Acropolis Magna ultimately fell, its surviving defenders annihilated and the fortress consumed by fire.
+
+#### 1.3.21. The Wolves' Advance
+
+With the Acropolis Magna destroyed, the Space Wolves controlled much of Tizca between the Valperine Sea and the great pyramids of the city centre. Remaining Prosperine strongholds were isolated or overwhelmed by streams of refugees, while the near-destruction of the Airguard left the skies under the control of Space Wolves and Legio Custodes interceptors.
+
+As a final symbolic act, the Space Wolves' heavy weapons bombarded the enormous statue of Magnus the Red overlooking the Valperine Sea, eventually toppling it into the water. Leman Russ watched silently as his brother's likeness disappeared beneath the waves. Yet despite the devastation and apparent success of his assault, Russ understood that the decisive battle had not yet begun. The Thousand Sons themselves remained absent, and until the XV Legion entered the fighting, the fate of Prospero was still unresolved.
+
+#### 1.3.22. Brother Against Brother
+
+08:21:32 — 734004.M31
+
+Following the fall of the Acropolis Magna, the Space Wolves controlled most of Old Tizca, opening a direct route toward the temple-arcologies of the Thousand Sons and the city's central districts. Scattered Spireguard units continued resisting, while the Magdan FreeKorps remained engaged near the Palatinate Mansions against the Eighth Great Company's Bloodied Claw assault formations, supported by Predator tanks and fast-moving armour. Attempts by FreeKorps officers to negotiate a ceasefire were ignored, preventing these Imperial Army veterans from joining forces with the Thousand Sons.
+
+Despite his rapid progress, Leman Russ continued to reject Constantin Valdor's requests to deploy the remainder of the Censure Host. His decision was not driven by personal glory, but by a calculated strategy to conceal his full military strength from the Thousand Sons' psychic reconnaissance. Russ intended to provoke Magnus' warriors into abandoning their fortified temple-arcologies, where their occult abilities would provide a decisive defensive advantage. Lacking reliable intelligence about their numbers and positions, he sought to force them into open battle through relentless attacks on Tizca. His warbands advanced toward the Argent Bastion and the central districts, destroying isolated militia and Spireguard formations. Armed defenders were killed, while civilians who offered no resistance were generally ignored or allowed to flee. However, the speed of the offensive increasingly stretched the Space Wolves' limited initial assault force.
+
+Near the great aqueducts below the White Mountains, just kilometres from the Argent Bastion, Grey Slayer packs and jetbike squadrons cornered one of the last surviving formations of the Northern Palatine Guard. As the Space Wolves prepared to eliminate them, they were suddenly struck by bolter fire, supernatural flames, and invisible blades of psychic force. The Thousand Sons had finally entered the battle, mysteriously surrounding the VI Legion's position and launching a coordinated counterattack against their former brothers.
+
+Simultaneously, devastating Thousand Sons ambushes erupted across Tizca. Near the central districts, hundreds of Space Wolves from the Third Great Company were buried when hidden Thousand Sons biomancers collapsed an enormous building complex upon them, crushing its foundations and compacting the rubble with tremendous psychic force. Along the western front, the Eighth Great Company's Seekers and assault squads encountered elusive Thousand Sons detachments that repeatedly appeared, attacked, and vanished before retaliation was possible.
+
+Even the fortified landing zone was infiltrated by crimson-and-lapis-armoured warriors of the Order of Blindness, who launched a surprise assault against the Space Wolves' command elements. The attack was repelled only through a ferocious countercharge led by Grimnir Blackblood and the Varagyr Huscarl Cataphractii Terminators defending the position.
+
+Russ had succeeded in drawing the Thousand Sons into battle, but their coordinated psychic counteroffensive immediately exposed the dangers of his overextended advance. What had begun as a seemingly unstoppable assault against conventional defenders was rapidly transforming into a far deadlier conflict between two Space Marine Legions.
+
+#### 1.3.23. The Wrath of the Sorcerers
+
+Across northern Tizca, the Thousand Sons launched devastating psychic attacks, striking seemingly at will against Space Wolves positions, including areas previously secured by the VI Legion. Having abandoned even the appearance of obedience to the Council of Nikaea, they unleashed their full psychic arsenal. Some warrior-adepts concealed their movements through supernatural means, particularly members of the Order of Blindness, while others wielded destructive psychic energies capable of devastating entire formations, though often at great personal risk.
+
+The Thousand Sons also exploited an ancient network of Warp-connected portals scattered throughout Tizca. These massive stone gateways, refined by Magnus himself and concealed within the city's buildings, allowed entire detachments to travel almost instantaneously between distant locations. Their Temple-magisters activated the portals, enabling surprise attacks and rapid withdrawals beyond the Space Wolves' ability to predict or intercept.
+
+The VI Legion's advance rapidly descended into confusion as its warbands struggled against enemies who appeared and vanished without warning. The Thousand Sons compounded this advantage by flooding Legion vox frequencies with psychic interference, severely disrupting communications and coordination. However, the Space Wolves' tradition of operating through independent warbands prevented their complete collapse. Russ recognised that his forces had successfully drawn the Thousand Sons into battle, but now faced the imminent danger of their own front lines disintegrating.
+
+Rather than retreat, Russ ordered his reserves to advance toward the central districts, targeting the temple-arcologies of the Pyrae and Corvidae Cults. Capturing these immense fortresses would provide secure positions from which the Space Wolves could regroup and eventually assault the Great Pyramid of Photep, Magnus' sanctuary at the centre of Tizca.
+
+#### 1.3.24. The Forsaken Council
+
+The Thousand Sons' prolonged inactivity during the initial invasion remained one of the greatest mysteries of Prospero's destruction. Some historians suggested a deliberate attempt to lure the Space Wolves into vulnerable positions, but surviving records indicate a more profound internal crisis.
+
+Fragmentary recordings recovered from the ruins revealed that Magnus had assembled his senior officers within the Great Library while Tizca was being bombarded. During this council, he urged his sons not to resist Imperial judgement and to allow him to be taken to Terra in chains. His motives remain uncertain, although he may have hoped to secure the Emperor's mercy or prevent a catastrophic war between two Legions.
+
+The proposal divided the Thousand Sons. Most wished to defend Prospero, but few were willing to openly disobey their Primarch. Ultimately, Azhek Ahriman and a group of senior officers persuaded the majority of the Legion to fight, while those who remained loyal to Magnus' original decision stayed within the Great Library. This internal conflict explains why the Thousand Sons had remained inactive while their home world burned and why their eventual intervention occurred without Magnus leading them.
+
+#### 1.3.25. The Temple-Arcologies of Tizca
+
+The eight great temple-arcologies dominated Tizca's skyline, each functioning as an independent fortress-city. Five housed the principal psychic Cults of the Thousand Sons, containing training facilities, libraries, barracks, extensive fortifications, and the residences of thousands of adepts and servants. Nearly 10% of Tizca's population lived within their precincts, and their enormous stores of food, ammunition, and equipment could sustain the Legion and its dependents for years. Their layered internal defences made them exceptionally difficult to capture, threatening any attacker with a prolonged siege.
+
+A ninth temple-arcology, the Pyramid of Photep, stood within Occullum Square at the heart of Tizca. Unlike the other eight, it housed neither ordinary civilians nor permanent Legion formations. Its surrounding structures formed the Great Library, the greatest repository of Prosperine knowledge, while the pyramid itself served as Magnus' private sanctuary. Only his most trusted officers and elite warriors of the First Fellowship were normally permitted inside, where the Primarch conducted secret research and experiments.
+
+With the Space Wolves advancing toward these formidable structures, the battle for Tizca was entering a new and far more dangerous phase, as the VI Legion prepared to confront the Thousand Sons within the very centres of their psychic power.
+
+#### 1.3.26. The Second Wave
+
+As the battle for Tizca intensified, Leman Russ committed nearly 20,000 additional Space Wolves from his reserves, including the elite Varagyr of the First Great Company, Pale Hunter warbands, and armoured formations of the Second and Third Great Companies. Advancing toward the central districts, they encountered unexpectedly fierce resistance from fresh Thousand Sons detachments, powerful battle-automata, and elite Spireguard Templars armed with sickle-headed power axes. Across northern Tizca, the fighting escalated into unprecedented warfare between two Space Marine Legions. The streets became killing grounds as both sides fought without mercy, destroying entire districts and slaughtering former brothers in brutal close combat. Meanwhile, elements of the Eighth and Twelfth Great Companies remained locked in battle against the Order of Blindness, whose few hundred psychic infiltrators occupied nearly 10,000 Space Wolves. Fighting also continued against the Magdan FreeKorps, loyal Imperial soldiers caught in a conflict they did not understand.
+
+#### 1.3.27. Nowhere to Run
+
+Facing annihilation, the Thousand Sons abandoned all restraint in their use of psychic powers. Dark lightning, torrents of supernatural green fire, and invisible blades of force devastated Space Wolves formations, while psychic storms shook the ground and unnatural clouds gathered above Tizca. The violence reached such intensity that even the hardened warriors of the VI Legion experienced dread. Nevertheless, the Space Wolves refused to retreat, continuing their relentless assault despite mounting losses.
+
+#### 1.3.28. Valdor's Intervention
+
+From the Custodes flagship Oriflamme, Constantin Valdor recognised that the Space Wolves were dangerously overextended. Thousand Sons forces were exploiting their Warp portals to surround Russ' formations and threaten his flanks. With communications severely disrupted by psychic interference, Valdor could neither contact Russ nor determine the precise condition of his forces. Rather than obeying Russ' earlier command to remain in reserve, Valdor concluded that his duty to the Emperor required intervention.
+
+He ordered the Legio Custodes, Silent Sisterhood, and Imperial Army contingents to prepare for immediate deployment. However, to avoid undermining Russ' authority directly, Valdor selected a separate landing zone at Tizca's orbital transfer fields, intending to draw Thousand Sons forces away from the main Space Wolves offensive. The assault would be spearheaded by 36 Sodalities of Custodians, alongside the void-trained infantry of the 9th Solar Auxilia and cadres of the Silent Sisterhood.
+
+The operation began with Xiphon and Equinox interceptors clearing the skies of surviving Thousand Sons aircraft. Massive Imperial landers then descended toward the transfer fields under heavy anti-aircraft fire. Despite suffering almost 1,000 Solar Auxilia casualties and losing several transports, the attackers established a beachhead. The Solar Auxilia advanced in disciplined formations, using Rapier weapon platforms to destroy fortified positions, while the Western Palatine Guard counterattacked with Malcador tanks and elite Spireguard Templars.
+
+The Legio Custodes, transported aboard Coronus grav-carriers and supported by Pallas attack skimmers, rapidly assaulted the orbital control tower. Their extraordinary individual combat abilities allowed them to overwhelm the Spireguard defenders with devastating efficiency. Unlike the tightly coordinated Solar Auxilia, the Custodians fought largely as independent warriors, each capable of defeating numerous conventional opponents.
+
+At the tower's upper levels, however, they encountered the Sekhmet, the Scarab Occult Terminators of the Thousand Sons. Clad in Cataphractii armour and wielding powerful force axes, these elite psykers fought with exceptional unity, protecting one another and exploiting the weaknesses of the Custodians' individualistic fighting style. For the first time, a Custodian fell in open combat against a Space Marine, brought down by three Scarab Occult warriors. Even so, the Custodes maintained their superiority, killing approximately four Sekhmet for every Custodian lost or incapacitated.
+
+The Thousand Sons attempted to reverse the battle through sorcery, but their psychic abilities suddenly failed. The Silent Sisterhood had entered the tower, their nullifying presence suppressing the powers of the Scarab Occult. Deprived of their greatest advantage, the Sekhmet were overwhelmed and annihilated, suffering an unprecedented defeat. With their destruction, the orbital transfer fields fell firmly into Imperial hands.
+
+#### 1.3.29. The Advance into Central Tizca
+
+With the landing zone secured, Valdor ordered the wider deployment of Imperial Army, Custodes, and Silent Sisterhood forces. Most remaining Space Wolves formations continued awaiting Russ' summons, as did the Sons of Horus contingent. Only the Thirteenth Great Company and the Eleventh, which included the Speakers of the Dead and the feared Black Cull associated with the Cult of Morkai, joined the second assault. The Fourth, Fifth, Seventh, and Ninth Great Companies remained in reserve alongside the Legio Mortis' fellow Titans of the Ordo Sinister and the Sons of Horus.
+
+Valdor's forces pursued two objectives: advance north through the Palatinate Mansions to link up with Leman Russ, and push east toward the Great Sesostrian Canal, which connected the Valperine Sea to the central pyramids of the Domus Tenebri and Praefurnium Aernus.
+
+Resistance initially came from surviving Magdan FreeKorps soldiers entrenched within the Palatinate Mansions and shattered Spireguard formations defending Sanctuary Mount. Both groups refused surrender, the former after their earlier encounters with the Space Wolves and the latter after suffering catastrophic casualties. Rather than waste time eliminating them, Valdor ordered these positions surrounded and isolated.
+
+With the orbital transfer fields secured and Imperial reinforcements assembling, the Censure Host had established a second major foothold in Tizca. While Russ remained entangled in the Thousand Sons' devastating psychic counteroffensive, Valdor prepared to advance into the city's heart and strike directly against the Legion's principal strongholds.
+
+#### 1.3.30. The Thousand Sons' Counteroffensive
+
+Unlike the conventional enemies the Space Wolves had faced throughout the Great Crusade, the Thousand Sons were an entire Space Marine Legion capable of matching their attackers in strength, discipline, and tactical skill. Responding to Constantin Valdor's second landing, the defenders committed their remaining Fellowships and Spireguard reserves to battle. Within the Corvidae temple-arcology, sorcerers sacrificed hundreds of thralls in rituals intended to reveal the future, while the Athanean Cult tortured captured prisoners to extract the enemy's plans through psychic means. These practices intensified the unnatural storm gathering above Tizca but provided Ahriman and the Thousand Sons' commanders with valuable intelligence. Combined with the city's hidden Warp portal network, this knowledge allowed them to anticipate Imperial movements and rapidly redeploy their forces.
+
+The newly arrived 3rd Terranic Auxilia encountered warriors of the Ninth Fellowship near Sanctuary Mount, where Corvidae precognition enabled the Thousand Sons to predict and destroy successive Imperial attacks. Meanwhile, Constantin Valdor personally led approximately 500 Custodians toward the Palatinate Mansions, intending to eliminate the Magdan FreeKorps. Instead, his force was ambushed along the Palatinate Approach by Thousand Sons Terminators, Dreadnoughts, and war machines of the Order of Ruin. Walls of supernatural green fire separated the Custodians into isolated groups, allowing crimson-armoured warriors to strike with psychically empowered Prosperine axes. Other Custodians were attacked by unnatural lightning or immobilised within cages of psychic energy. Despite these devastating powers, the Custodes proved extraordinarily difficult to overcome, their unmatched individual abilities allowing them to survive and counterattack even under such conditions.
+
+Elsewhere, the Eleventh Great Company of the Space Wolves attempted to advance toward the Valperine Bastion but was intercepted by Thousand Sons detachments emerging along its flanks. The Death-kin of Morkai fought with fanatical determination, cutting down their enemies with black axes even as psychic flames consumed their armour and flesh. In northern Tizca, isolated Space Wolves formations faced renewed assaults from Thousand Sons battalions and large numbers of citizen militia, some apparently forced into battle through psychic domination. These attacks steadily depleted the VI Legion's manpower and ammunition.
+
+The Thousand Sons now unleashed virtually every forbidden psychic discipline at their disposal, including techniques previously prohibited even by Magnus himself. Their powers far exceeded the defensive capabilities of the Space Wolves' Rune Priests, while Leman Russ could influence only one engagement at a time. Although the Wolves continued fighting with extraordinary ferocity, they were gradually driven back, allowing the Thousand Sons to establish a defensive line around the outer temple-arcologies of central Tizca.
+
+Yet the defenders' increasingly reckless sorcery brought consequences beyond the battlefield. Reality itself began to unravel across Tizca as unnatural apparitions appeared, familiar streets twisted into impossible pathways, and warriors vanished or crumbled into dust without warning. The psychic storm above the city intensified, suggesting that the Thousand Sons' unrestricted manipulation of the Warp was destabilising the world around them. Despite witnessing these horrors, the Legion's sorcerers refused to relent, determined to destroy their former brothers even if their defiance ultimately consumed Prospero itself.
+
+#### 1.3.31. The Purging of Tizca
+
+The Thousand Sons' unrestricted use of sorcery, their rejection of the Emperor's decree, and the terrifying manifestations spreading across Tizca convinced Leman Russ and the Space Wolves that the XV Legion had become irredeemably corrupted. No longer regarding them as brother Astartes deserving honourable treatment, Russ declared that Prospero itself had been damned and must be completely purged. He summoned his remaining orbital reserves and ordered the Seventh Great Company, including the feared Black Cull and the siege specialists known as the Landayvan, to prepare their most destructive weapons.
+
+The Space Wolves assembled an arsenal of phosphex, stasis weaponry, plague munitions, and rad-phages, including forbidden weapons obtained from Beta-Garmon's arsenals at the urging of Horus' emissaries. Their objective was no longer merely to defeat the Thousand Sons but to erase Tizca entirely, sparing no inhabitants, regardless of age or status. What had begun as an Imperial mission of censure had become a campaign of extermination.
+
+Meanwhile, the Sons of Horus contingent under Overseer Boros Kurn undertook a separate and far more sinister operation, acting on instructions originating directly from the Warmaster. Rather than joining the main fighting, they spread throughout the pacified districts of northern Tizca, systematically rounding up surviving civilians. Refugees were forced into temporary holding areas under the threat of immediate execution. Those who resisted were killed, publicly displayed as warnings, or brutally mutilated and abandoned in the streets.
+
+Once gathered, the captives were carefully examined, categorised, and separated. A select group, possibly numbering several thousand individuals, was transported aboard a Sons of Horus cruiser in low orbit. The remaining prisoners were abandoned inside the holding areas, which were subsequently destroyed by artillery bombardment, eliminating both the captives and much of the evidence of the operation.
+
+The purpose of this selective extraction remains unknown. However, given Prospero's unusually high incidence of psychic talent and the later appearance of powerful rogue psykers within the auxiliary and occult forces of the Sons of Horus and Word Bearers, some historians suspect that Horus intended to preserve potentially useful psykers for his future rebellion. No definitive evidence establishes this connection, but the operation was consistent with the Warmaster's habit of secretly gathering valuable assets for later use.
+
+Thus, while the Space Wolves prepared to annihilate Tizca in the name of the Emperor, Horus' warriors were already exploiting the destruction for their master's hidden purposes, turning the tragedy of Prospero into another instrument of the coming Heresy.
+
+#### 1.3.32. Valdor's Dilemma
+
+As Leman Russ prepared to unleash his most destructive weapons against Tizca, Constantin Valdor sought a more controlled approach to defeating the Thousand Sons. His greatest advantage lay in the Silent Sisterhood, whose psychic-nullifying presence could counter the sorcery devastating the Censure Host. However, only approximately 3,000 Sisters of Silence were available, far too few to protect the entire invasion force. Worse, the powerful Psi-Titans of the Ordo Sinister had departed without orders to investigate the fate of the Legio Mortis near the devastated Zhao-Arkhad enclave, leaving Valdor without their support.
+
+Faced with a choice between spreading the Sisters thinly across the battlefield or concentrating their abilities for a decisive offensive, Valdor gathered most of them alongside the Legio Custodes, retaining a smaller detachment to protect the orbital transfer yards. His intention was to break through the Thousand Sons' defensive lines, reunite with Leman Russ, and launch a combined assault against Tizca's central districts.
+
+Meanwhile, the Imperial advance remained stalled on several fronts. At the Vulperine Bastion, approximately 10,000 Space Wolves of the Eleventh and Thirteenth Great Companies, commanded by Torm Gudaric, the "Outlander Jarl", attacked alongside the siege engineers of the Third Fane of the Charonid Sentinels. The fortress controlled the strategically vital Great Sesostrian Canal, providing a direct route toward central Tizca. Despite outnumbering the defenders almost three to one, the attackers struggled against the Fifth Fellowship's psychic shields, lightning attacks, and defensive sorcery. Charonid engineers attempted to undermine the fortifications using specialised phosphex compounds capable of dissolving ferrocrete, but the Thousand Sons maintained their positions.
+
+Similar stalemates developed at the Argent Bastion, Sanctuary Mount, and the central temple districts. Even Leman Russ and his Varagyr were unable to force a decisive breakthrough, as the Thousand Sons used Warp portals, illusions, and diversionary attacks to keep the Primarch away from their main formations. Although no Thousand Sons warrior could match Russ directly while Magnus remained absent, their coordinated tactics prevented him from exploiting his overwhelming personal strength. Meanwhile, the defenders continued drawing upon increasingly dangerous sorcery, disregarding the unnatural storms and distortions spreading across their city.
+
+#### 1.3.33. The Hours of Fury
+
+Valdor's concentrated offensive against the Palatinate Mansions proved the first major Imperial breakthrough. Led by the Silent Sisterhood, including nearly a dozen powerful Oblivion Knights, the attackers infiltrated Thousand Sons positions without triggering their psychic wards. When the Custodes renewed their assault, the presence of the Untouchables suppressed the defenders' sorcery and disabled their Warp portals.
+
+Nevertheless, the Thousand Sons mounted a desperate resistance. Approximately 6,000 Legionaries, including Scarab Occult Terminators and armoured formations of the Order of Ruin, confronted 500 Custodians and two vigils of Silent Sisters. Although the Custodes slaughtered their opponents with extraordinary efficiency, the Thousand Sons deliberately sacrificed their forward ranks to create openings for attacks against the Sisters, recognising that eliminating the psychic nullifiers was essential to their Legion's survival.
+
+Nearly 100 elite swordsmen of the Ammitara Occult attempted to assassinate Constantin Valdor. Fewer than thirty reached him through the Custodian defence, and Valdor killed every one of them, although at least one managed to wound him. The Thousand Sons were ultimately annihilated, but the victory cost the Imperium scores of Custodian casualties and approximately 500 Sisters of Silence, significantly weakening its anti-psyker capabilities.
+
+Despite these losses, Valdor's forces advanced through the Palatinate Mansions, destroying the remaining Magdan FreeKorps defenders and linking up with the Eighth and Twelfth Great Companies in Old Tizca. He distributed detachments of Silent Sisters among the Space Wolves while retaining most under his direct command. Their presence increasingly neutralised the Thousand Sons' teleportation and concealment abilities, allowing the Wolves to engage enemies who had previously escaped almost at will.
+
+#### 1.3.34. The Breaking of the Thousand Sons
+
+By this stage, Imperial estimates placed Thousand Sons casualties at approximately 30,000 Legionaries, nearly half their known strength on Prospero. Wounded warriors and prisoners were routinely executed, while the Censure Host, despite suffering comparable losses, benefited from larger reserves and medical facilities capable of returning injured soldiers to combat. As the Thousand Sons' numbers declined, their defensive perimeter contracted, allowing the Imperium to concentrate overwhelming force against increasingly isolated positions.
+
+With Constantin Valdor, Custodian warriors, and an escort of Oblivion Knights now accompanying him, Leman Russ could no longer be easily deceived or diverted by psychic illusions. The Wolf King launched a devastating assault against approximately 10,000 warriors of the Eighth and Second Fellowships defending the approaches to the Raptoran temple-arcology. Fighting side by side, Russ and Valdor tore through the Thousand Sons' formations, while the Varagyr and Custodians slaughtered their defenders. The Sisters of Silence suppressed their psychic abilities, leaving even the Legion's most formidable warriors unable to withstand the combined assault.
+
+With their sorcery failing, their city devastated by the forbidden weapons of the Black Cull, and their people being massacred, the Thousand Sons appeared to be approaching complete annihilation. Their remaining forces were being systematically destroyed, and the fall of their central strongholds seemed inevitable.
+
+Yet at the moment when the XV Legion's destruction appeared certain, the Canis Vertex — despite having neither crew nor power — suddenly began to move.
+
+#### 1.3.35. The Beginning of the End
+
+15:23:03 — 734004.M31
+
+As the Thousand Sons faced annihilation, the Canis Vertex, an ancient Warlord-class Titan of the Legio Astorum, suddenly awakened after years of standing as a lifeless monument in Tizca. Its resurrection was not a technological achievement but the result of forbidden sorcery performed by Khalophis, Magister Templi of the Sixth Fellowship and Arch-Magus of the Pyrae Cult. Through a desperate ritual, Khalophis tore open a breach into the Immaterium and bound his soul to the Titan's dead machinery, replacing its failed reactor with the energies of the Warp. The colossal war engine unleashed supernatural fire upon the Imperial forces, destroying entire formations and aircraft as it advanced through the city.
+
+Khalophis' ritual also released immense quantities of psychic energy throughout Tizca, dramatically strengthening the surviving Thousand Sons. Their powers overwhelmed the protective influence of the Silent Sisterhood, allowing them to launch a devastating counterattack. Leman Russ, Constantin Valdor, and their remaining warriors were suddenly isolated, unable to communicate with the fleet or coordinate their forces. Rather than retreat, Russ led his fighters deeper into the damaged lower chambers of the Raptoran temple-arcology, seeking shelter from the Canis Vertex's weapons.
+
+There they encountered Phosis T'kar of the Raptora Cult and Auramagma of the Pyrae, Praetor-magisters of the Second and Eighth Fellowships. Both were accomplished warriors and powerful psykers who had fought for the Emperor for more than a century. Drawing upon the enormous Warp energies unleashed by Khalophis, they confronted Russ and Valdor directly. Auramagma shielded himself with supernatural flames as he advanced toward the Wolf King, while Phosis T'kar engaged the Captain-General in a ferocious duel. Although individually inferior to their opponents, their amplified psychic powers temporarily enabled them to challenge two of the Imperium's greatest warriors.
+
+#### 1.3.36. The Flesh Change
+
+Elsewhere, Phael Toron, a Magister-Praetor of the Seventh Fellowship, witnessed the destruction of his remaining warriors by the advancing Black Cull and Custodes. Of more than 7,000 Legionaries, fewer than 3,000 remained alive, scattered across Tizca. Desperate to save them, Toron surrendered himself entirely to the Warp, becoming a living conduit for its power. His body rapidly disintegrated as uncontrolled lightning erupted around him, killing Space Wolves and Thousand Sons alike. Although initially regarded as another psychic catastrophe, Toron's sacrifice triggered a devastating resurgence of the Flesh Change, the genetic and psychic curse that had once threatened the entire XV Legion.
+
+The mutation spread rapidly through the Thousand Sons, transforming warriors into grotesque, mindless creatures. Auramagma's own flames turned against him, consuming his body and soul as he fled the battlefield. Phosis T'kar underwent an equally horrific transformation during his duel with Valdor, swelling into a monstrous abomination powerful enough to drive the Captain-General backward. Ultimately, a final remnant of T'kar's humanity allowed Valdor to strike him down before the creature could overwhelm him.
+
+The curse swept through the Second and Eighth Fellowships, affecting approximately one in ten of their warriors. Yet the Thousand Sons were not the only victims. The unleashed Warp energies also triggered a transformation among some Space Wolves, whose own genetic curse manifested in creatures resembling savage, mutated wolves. Although later Imperial chronicles frequently omitted this event, and the VI Legion attempted to suppress its memory, surviving archives confirm that both Legions suffered horrific mutations. Around the Raptoran temple-arcology, the battlefield descended into chaos as monstrous creatures fought alongside the remaining Space Marines.
+
+#### 1.3.37. The Destruction of the Canis Vertex
+
+Meanwhile, the Canis Vertex advanced toward the Space Wolves' landing zone, intending to destroy their Stormbird transports and sever the supply lines supporting Russ' army. Its immense weapons devastated Imperial formations, while each step crushed entire city blocks. With the Censure Host's Titans committed elsewhere, neither Space Wolves armour nor Custodes Equinox interceptors could effectively challenge the corrupted war engine.
+
+However, when the wave of uncontrolled psychic energy unleashed by Phael Toron reached the Titan, it disrupted Khalophis' sorcerous control. The Warp fire powering its machinery became unstable, erupting through its damaged armour in a series of violent explosions. Eventually, the immense reservoir of Empyrean energy within its frame detonated, producing a catastrophic blast that flattened surrounding buildings, tore apart sections of nearby temple-arcologies, and sent a vast storm of crimson clouds and supernatural fire into the skies above Tizca.
+
+The shattered Canis Vertex collapsed into the ruins of the Corvidae temple, marking another devastating escalation in Prospero's destruction. The Thousand Sons had briefly regained the initiative through forbidden sorcery, but the consequences were catastrophic: their warriors were mutating, their greatest war engine had been destroyed, and the powers they had invoked were consuming the very city they sought to defend.
+
+#### 1.3.38. The Impossible Battle — The Wreckage of Hope
+
+The destruction of the Canis Vertex unleashed a localised Warp storm over central Tizca, completely isolating the area from the rest of Prospero and the Censure Host's fleet. Orbital sensors, vox communications, and even astropathic perception could no longer penetrate the swirling darkness. With Leman Russ, Constantin Valdor, and the expedition's senior commanders trapped inside, Imperial Fleet Command was left effectively leaderless. Unwilling to presume that both the Primarch and Captain-General had been killed, the officers in orbit ordered their scattered forces to continue existing operations while concealing the extent of the crisis.
+
+Outside the storm, the battle continued. The Black Cull systematically demolished the Raptoran temple-arcology with phosphex, while elements of the Twelfth Great Company entered the Warp disturbance in search of Russ. Meanwhile, the Sons of Horus continued their purge of Tizca's civilian population, and newly arriving Imperial reinforcements joined the siege of the Argent Bastion. At the Vulperine Bastion, the psychic catastrophe triggered by Phael Toron caused many Thousand Sons defenders to succumb to the Flesh Change, turning them against their own allies. With the defenders' sorcery collapsing, Charonid engineers and Space Wolves heavy weapons destroyed the fortress. Imperial mechanised units and Custodes jetbike squadrons then advanced along the Great Sesostrian Canal, overwhelming isolated defenders and threatening the remaining temple-arcologies.
+
+Reconstructing what occurred inside the Warp storm has proven exceptionally difficult. Communications became distorted by fragments of past and seemingly future transmissions, while orbital recordings were rendered unusable or even psychologically harmful to viewers. Eyewitness accounts frequently contradicted one another, describing warriors appearing in multiple locations, individuals dying despite surviving the battle, and engagements lasting radically different amounts of time. Some scholars concluded that the storm had distorted reality and fractured the normal passage of time, while others speculated about glimpses of alternative futures. Consequently, surviving accounts of Tizca's final battle remain fragmented and often irreconcilable.
+
+#### 1.3.39. The Apex of Tragedy
+
+Within the storm, Russ and Valdor continued their advance despite the collapse of communications. Most surviving accounts place approximately 12,000 Space Wolves, 400 Custodians, 1,500 Sisters of Silence, and two cohorts of Tyrian Exo-guard inside the affected area. Opposing them were roughly 7,000 Thousand Sons, supported by most of the remaining elite Spireguard Templar and Dervish formations and scattered human troops.
+
+The Thousand Sons, led by Magister-Praetor Hathor Maat of the Third Fellowship and Ahzek Ahriman of the First, established a final defensive line between the Athanean and Pavoni temple-arcologies, concentrating their strongest forces near the Great Library and the Pyramid of Photep. Their objective was to delay the Imperial advance while surviving civilians and retreating Spireguard soldiers sought refuge inside the pyramid. Magnus the Red had remained within this sanctuary throughout the entire battle, and his sons now prepared to defend its approaches at any cost.
+
+The defenders' withdrawal was aided by the confusion caused by the Warp storm and the appearance of numerous Warp-mutated abominations, many transformed from Space Wolves and Thousand Sons by the uncontrolled psychic energies. These creatures frequently attacked both factions indiscriminately, creating further chaos throughout the ruined city.
+
+Nevertheless, Russ and Valdor rapidly re-established control over the troops they could reach. With conventional communications unreliable, they dispatched scouts to locate isolated formations and relay orders. Rather than delay their advance until every scattered unit had been recovered, the two commanders chose to pursue the Thousand Sons immediately with a smaller, concentrated force, hoping to prevent the defenders from fully fortifying their final positions.
+
+Across the storm-shrouded districts, isolated warriors fought desperate engagements that were never properly recorded. Many disappeared entirely, while others emerged as grotesque, maddened survivors, transformed by the Warp and their own uncontrolled fury. As the Censure Host closed upon the Great Library and the Pyramid of Photep, the battle for Prospero approached its final confrontation, with the surviving Thousand Sons gathered around the sanctuary of their absent Primarch.
+
+#### 1.3.40. War Beyond Reason
+
+Leman Russ and Constantin Valdor gathered their surviving forces and advanced against the Thousand Sons' final defensive line, arranging their troops into tightly packed formations protected by Sisters of Silence. Without reliable communications, their advance was slow, giving the defenders ample time to prepare. However, instead of the devastating psychic attacks encountered earlier, the Imperium's warriors faced conventional bolter fire and artillery. The Thousand Sons now feared using their psychic abilities, knowing that drawing upon the Warp could trigger the Flesh Change. The final confrontation between the Legions would therefore be fought primarily through conventional weapons and close combat.
+
+The Imperial assault began with Typhon siege tanks, Mastodon assault transports, and massed Space Wolves formations, supported by Imperial Army troops and the Legio Custodes. Their overwhelming firepower shattered Thousand Sons fortifications and pushed the defenders toward collapse. Yet when defeat seemed inevitable, some Thousand Sons deliberately unleashed their full psychic strength, accepting almost certain mutation in exchange for devastating attacks against the Space Wolves, whose rapid advance had carried them beyond the protection of the Sisters of Silence. These desperate sorcerers inflicted enormous casualties before succumbing to the Flesh Change and being killed by their own brothers.
+
+Three successive Imperial assaults were repelled, but each victory cost the defenders dearly. The Thousand Sons' numbers fell from approximately 7,000 to 6,000, and finally to just 5,000 warriors. Their defensive line became increasingly fragile, with corpses serving as barricades and surviving soldiers preparing for a final stand. Scarab Occult Terminators fought alongside exhausted Spireguard veterans, while the Legion's remaining neophytes were protected by the battered axe-wielding Templars. Rank and status had become meaningless: from senior Magister-Praetors to ordinary militia soldiers, all stood together awaiting what appeared to be certain death. Those too badly wounded to fight were either given weapons for one final act of resistance or granted a merciful death.
+
+Across the ruined battlefield, Russ, Valdor, the Space Wolves, Custodians, and Silent Sisters assembled for the final assault. They understood that the coming attack would not be a glorious victory over some monstrous enemy, but the deliberate extermination of the surviving warriors of a once-loyal Legion. Yet neither Russ nor Valdor would abandon the Emperor's judgement, regardless of the tragedy unfolding before them. Their forces prepared to deliver the final blow, awaiting only the Wolf King's command.
+
+For a brief moment, the battlefield fell silent, and even the unnatural storm surrounding Tizca seemed to subside. Then Magnus the Red, the Crimson King and Lord of Prospero, finally appeared, emerging at the moment of his Legion's impending destruction to challenge the fate awaiting his sons.
+
+#### 1.3.41. To Challenge Fate
+
+As Magnus the Red confronted Leman Russ on the processional walkway leading to the Pyramid of Photep, the surviving Thousand Sons and Spireguard retreated into its fortified chambers. Their Primarch's appearance effectively blocked the Imperial pursuit, as attempts by Space Wolves and Custodians to intervene in the duel ended in their destruction. Recognising that Magnus was deliberately distracting Russ, Constantin Valdor ordered his forces to bypass the Primarchs and assault the pyramid directly, determined to eliminate the remaining defenders.
+
+Under artillery cover, the Space Wolves and Custodes advanced across the canal surrounding the pyramid, enduring heavy defensive fire and increasingly violent Warp phenomena. Dark lightning filled the sky, the pyramid's walls appeared to bleed, and the canal's waters turned poisonous. Despite these horrors, the Imperium's numerical superiority allowed its troops to continue advancing. Inside the pyramid, the Thousand Sons prepared their final defence, sealing its enormous bronze gates and fortifying breaches opened by bombardment. With thousands of civilians sheltering in the catacombs and Imperial forces surrounding the structure, escape was impossible.
+
+The first attackers were Space Wolves afflicted by the Wulfen curse, whose berserk fury drove them directly into the defenders' overlapping fields of fire. Most were killed by concentrated shooting or cut down by Scarab Occult Terminators and Spireguard Templars. Behind them, conventional Space Wolves and Custodians established footholds along the canal's banks, supported by bolter fire, grenades, jump-pack assaults, and heavy siege vehicles.
+
+The Thousand Sons fought with absolute desperation, no longer expecting victory or survival but determined to inflict the greatest possible losses upon their executioners. When ammunition ran out, they continued fighting with blades and fists. Some mortally wounded Legionaries deliberately unleashed their psychic powers, advancing toward the enemy behind telekinetic shields so that the inevitable Flesh Change would transform them among the Imperial attackers rather than their own brothers.
+
+Eventually, Spartan and Mastodon assault tanks emerged from the poisoned canal, their armour largely intact despite the defenders' remaining firepower. The Thousand Sons could no longer prevent the final breach. Some launched suicidal attacks, while others withdrew deeper into the pyramid to make their last stand.
+
+#### 1.3.42. The Final Sanction
+
+On the opposite side of the pyramid, Valdor assembled the elite Aquilon Terminators of the Legio Custodes, Space Wolves Varangii, and Black Cull siege specialists. Thermic charges were placed against the structure's armoured walls in preparation for the final assault. Valdor issued an uncompromising order: maximum sanction, no prisoners. Having witnessed the catastrophic dangers of uncontrolled psychic power, he concluded that even Prospero's civilian population could not safely be spared without endangering the wider Imperium.
+
+At the same moment, Russ finally overcame Magnus and raised his weapon to deliver the killing blow. As the strike descended, an immense radiance erupted from within the Pyramid of Photep. The surrounding Warp storm converged upon the structure, transforming into a supernatural hurricane that lifted rubble, Space Marines, and armoured vehicles into the air. Reality itself began to fracture: ghostly laughter echoed through the ruins, daemonic entities emerged from the Warp, and the wounded were devoured by creatures that had no rightful place in the material universe. Marble flowed like water, impossible angles became lethal, and time itself appeared to unravel.
+
+Believing that Magnus had unleashed one final catastrophic act of sorcery, Valdor ordered an immediate retreat. The Imperial forces struggled against blinding light, flying debris, and unseen horrors as the entire battlefield descended into chaos.
+
+Then, as suddenly as it had begun, the storm vanished. Normal communications with the fleet and other Imperial formations were restored, while debris, bodies, and shattered vehicles fell from the sky.
+
+Where the magnificent Pyramid of Photep had stood, only a skeletal ruin remained, its armoured exterior stripped away. The thousands of Thousand Sons, Spireguard soldiers, and civilians sheltering within had disappeared completely, leaving behind neither survivors nor bodies.
+
+The final sanctuary of Magnus the Red had been emptied in an instant, bringing the last organised defence of Prospero to an abrupt and mysterious end.
+
+#### 1.3.43. The Legacy of Prospero
+
+The final moments of the Battle of Prospero remain shrouded in mystery. Imperial records indicate that approximately 3,000 surviving Thousand Sons, a similar number of elite Prosperine Templars and Dervish soldiers, and as many as 10,000 civilians had taken refuge within the Pyramid of Photep. All vanished without a trace during the final psychic catastrophe, leaving behind neither bodies nor evidence of conventional destruction. Under Constantin Valdor's orders, Imperial forces searched the ruins and surrounding underground chambers, while specialists of the Black Cull examined the pyramid for signs of unknown weaponry. Neither investigation uncovered an explanation for the disappearance of nearly 20,000 individuals or the missing body of Magnus the Red.
+
+In the years following the Horus Heresy, two disturbing facts became apparent: Magnus had survived the destruction of Prospero, and far more Thousand Sons had escaped than Imperial commanders initially believed. The most widely accepted explanation was that Magnus had transported his surviving Legion to a distant world through an unprecedented act of psychic teleportation. However, such a feat would have exceeded the abilities of any known psyker and even the capabilities of the Mechanicum's most advanced technologies. Conventional psychic teleportation was generally limited to short distances, while technological Warp travel required enormous energy, shielding, and preparation.
+
+Subsequent investigations by the Adeptus Astra Telepathica revealed a powerful residual psychic charge within the ruins of the Pyramid of Photep, suggesting the expenditure of immense energy, possibly generated through the sacrifice of thousands of souls. Given the exceptional psychic potential of Prospero's inhabitants and the Thousand Sons themselves, such a sacrifice might have powered an extraordinary teleportation ritual. Yet Imperial calculations suggested that even sacrificing nearly everyone inside the pyramid would have produced sufficient energy to transport only a handful of individuals, perhaps a single survivor.
+
+The mystery deepened when more than 10,000 Thousand Sons Legionaries appeared during the Battle of Terra, barely a decade after Prospero's destruction. Even if all 3,000 known survivors had escaped, they could not plausibly have recruited, implanted, and trained enough new warriors to rebuild such a force within that time. Neither conventional teleportation nor the known psychic abilities of Magnus could adequately explain these events.
+
+These contradictions led some scholars to consider a more disturbing possibility: the intervention of powerful entities within the Warp, commonly described as the Chaos Gods. According to this theory, Magnus may have sought to save his Legion but lacked the strength to accomplish the task himself. An immensely powerful entity associated with change could have answered his plea, selecting certain Thousand Sons for preservation while sacrificing others to fuel their escape.
+
+An even darker interpretation proposed that the Thousand Sons who later reappeared were not necessarily the original survivors, but magically reconstructed or empowered copies created by this mysterious entity. Such a deception might have been intended to manipulate Magnus through his devotion to his sons. Some versions of the theory identify Ahzek Ahriman as a particularly valuable target, potentially central to an elaborate scheme orchestrated by the power responsible for the Legion's salvation.
+
+However, these explanations remain speculative and are not sanctioned by the Imperium's authorities. No surviving evidence conclusively establishes how Magnus escaped, what became of the thousands who vanished from the Pyramid of Photep, or how the Thousand Sons subsequently reappeared in such numbers. The ultimate fate of Prospero's defenders remains one of the great unresolved mysteries of the Horus Heresy, with the possibility that their apparent salvation was merely another stage in a far greater manipulation by the powers of the Warp.
+
+#### 1.3.44. The Remains of Glory
+
+19:17:56 — 734004.M31
+
+Following Magnus' defeat and the mysterious disappearance of those sheltering within the Pyramid of Photep, organised resistance across Tizca largely collapsed. With the Warp storm dissipated, Imperial communications were restored, allowing the Censure Host to coordinate its remaining forces. Although the Thousand Sons' main army had been destroyed and their Primarch was believed dead, scattered Legionaries, surviving armoured formations, and monstrous abominations born from the Flesh Change continued fighting throughout the devastated city. Additional reinforcements, including Knights and Taghmata forces of House Malinax and the last Space Wolves reserves, joined systematic operations to eliminate the remaining resistance.
+
+The strongest surviving Thousand Sons position was the Argent Bastion, where approximately 2,000 warriors of the Eighth Fellowship, supported by numerous psycarna-automata, defended the fortress' eastern approaches. After holding its battlements for another hour, they withdrew into its labyrinthine tunnels and catacombs, conducting a prolonged guerrilla campaign. Their resistance continued for almost an entire day as Custodian hunters and Varagyr Terminators attempted to eliminate them. Eventually, Leman Russ personally entered the fortress, despite the wounds inflicted by Magnus, and overwhelmed the defenders, including their psychically enhanced automata. Most were killed, although a handful escaped into the darkness.
+
+Meanwhile, an unexpected group of Thousand Sons emerged from beneath the ruined Valperine Bastion, having survived its destruction through exceptionally powerful telekinetic shields. Their commander, believed to be Sul Kontep, chose evacuation rather than further resistance. His warriors salvaged surviving aircraft and anti-gravity vehicles, gathered refugees from the surrounding ruins, and assembled an improvised convoy. Using low-altitude flight and the lingering ash and steam clouds as concealment, they fled across the Valperine Sea. Although Imperial forces destroyed many of the fleeing vehicles, some Thousand Sons and civilians are believed to have escaped Prospero's destruction.
+
+Elsewhere, Constantin Valdor organised specialised hunter formations combining Custodians, Space Wolves veterans, and Sisters of Silence to eradicate isolated resistance throughout Tizca. Most surviving Thousand Sons groups consisted of fewer than a hundred warriors, often just a dozen Legionaries separated from their original formations. Despite their hopeless circumstances, they generally fought to the death with the same determination and tactical skill as their loyalist counterparts. Other pockets of resistance consisted of exhausted Prosperine Guard soldiers, whose formations had been virtually annihilated during the battle. Unlike many of the Thousand Sons, some of these surviving human defenders attempted to surrender rather than continue a futile struggle.
+
+The Battle of Tizca had effectively ended, but the destruction of Prospero was not yet complete. Imperial forces continued hunting the remnants of the XV Legion, while a small number of survivors exploited the chaos to escape the ruined city.
+
+#### 1.3.45. The Final Purge of Prospero
+
+The final stages of the battle brought no mercy for the surviving defenders. Prosperine Guard soldiers who attempted to surrender were summarily executed, while a small number were captured for interrogation. The Sons of Horus, previously concentrated in northern Tizca, expanded their operations across the ruined city, systematically exterminating anyone they encountered. At the fortified headquarters of the Prosperine Airguard, they discovered the remnants of the Northern Palatine Guard, commanded by Seneschal-Prime Lucretia Elunnirai, who had sheltered thousands of civilians and surviving soldiers.
+
+Elunnirai approached Boros Kurn of the Sons of Horus and Anrac Hadratha of the Black Cull, offering the unconditional surrender of her troops and their weapons in exchange for guarantees that the civilians would be treated humanely. Instead, Kurn executed her immediately, while Hadratha's warriors, supported by the Knights of House Malinax, destroyed the entire Airguard headquarters, killing everyone inside.
+
+#### 1.3.46. The Last Days of Tizca
+
+Scattered fighting continued for three more days, as Imperial forces eliminated surviving Thousand Sons detachments and searched Prospero's remaining outposts. Throughout this period, Leman Russ refused to leave the planet, personally hunting for any trace of Magnus or his Legion. By the third dawn, Tizca had been reduced to a devastated wasteland, its once magnificent temple-arcologies shattered and its streets still burning with phosphex.
+
+Constantin Valdor began evacuating the Censure Host, a process requiring another full day as wounded soldiers, Imperial Army formations, Custodians, and Sisters of Silence assembled at the orbital transfer yards. Russ and the Space Wolves remained behind until the final stages of the withdrawal, while the fleet repositioned itself for another planetary bombardment.
+
+#### 1.3.47. The Last Escape
+
+The final engagement of the Battle of Prospero occurred during the evacuation, when survivors of the Fifth Fellowship, who had previously escaped across the Valperine Sea, launched a sudden assault against the orbital transfer yards. Their remarkably precise timing suggested the possible use of powerful psychic divination.
+
+Attacking after most Custodians had already departed, the Thousand Sons overwhelmed the remaining guards and captured three Imperial Army transport arks. Exploiting the dispersed positions of the Imperial fleet, they escaped into space and accelerated toward the outer system. Loyalist destroyers intercepted and destroyed one vessel, but the remaining two transports disappeared. Since neither possessed Warp drives, Imperial commanders made no sustained effort to locate them, assuming they remained hidden among the outer system's stellar debris.
+
+#### 1.3.48. The Death of Prospero
+
+With the last known Thousand Sons forces gone, Leman Russ finally departed Prospero, fulfilling his oath to be both the first Imperial warrior to land and the last to leave. Once he reached orbit, the Censure Host launched a second devastating bombardment, ensuring that any survivors of the ground campaign would have little chance of enduring.
+
+The fleet subsequently deployed proximity mines and automated vox-beacons around the planet, broadcasting an Imperial proclamation declaring Prospero Perditus Maximus — forbidden territory under Imperial law. With the world rendered uninhabitable and officially condemned, the Censure Host departed, leaving behind the burned remains of what had once been one of humanity's greatest centres of learning.
+
+The Battle of Prospero was over, but its consequences would haunt the Imperium for millennia, marking the destruction of a loyal Legion's home world, the apparent death of a Primarch, and another irreversible step toward the Horus Heresy.
+
+#### 1.3.49. The Triumph of Chaos
+
+Throughout the destruction of Prospero, Magnus the Red had remained isolated within the Pyramid of Photep, refusing to intervene even as his Legion, his people, and the accumulated knowledge of Tizca were annihilated. His motives remain uncertain: perhaps he sought redemption through submission, intended to complete some final act of sorcery, or simply succumbed to despair. Only when the Thousand Sons faced complete extermination did he finally act. The events that followed are obscured by the reality-distorting Warp storm surrounding Tizca, leaving surviving accounts of the confrontation deeply contradictory. Among these, the testimony of Vigil-Commander Jenetia Krole, whose nature as an Untouchable offered some resistance to the storm's influence, is considered particularly credible.
+
+The Pyramid of Photep split open, and Magnus descended upon the battlefield surrounded by black lightning. As he confronted Leman Russ, the Warp tempest intensified, unleashing violent winds, unnatural whispers, and increasingly unstable reality. According to some accounts, the brothers exchanged a few quiet words before fighting began. Their duel was so devastating that nearby structures collapsed beneath their blows, while warriors attempting to intervene were destroyed almost instantly. Even the Custodes refused to interfere. Magnus wielded overwhelming psychic power and extraordinary martial skill, tearing open the boundaries between dimensions and allowing entities of the Warp to manifest around them. Russ countered with ferocious close-combat prowess, relentless determination, and a brutality refined through centuries of warfare.
+
+Although both Primarchs were formidable generals, their strengths reflected fundamentally different aspects of the Emperor's design. Magnus was a master of psychic warfare, intellect, and strategic understanding, while Russ embodied the ruthless violence required to destroy an enemy utterly. In the nightmare engulfing Tizca, the Wolf King was particularly suited to the confrontation. Magnus repeatedly struck him with devastating sorcery, burning his flesh and smashing him to the ground, yet Russ continued rising and pressing the attack.
+
+As the duel continued, the Silent Sisters intervened, disrupting Magnus' concentration and weakening his psychic control. This momentary interference allowed Russ to deliver a decisive blow, although accounts disagree on its exact nature. Some describe a devastating sword strike, while others claim Russ broke Magnus' back. Whatever the method, Leman Russ emerged victorious, standing wounded over his defeated brother.
+
+Immediately afterward, a blinding light erupted from the sealed Pyramid of Photep. When it faded, Magnus' body had vanished, leaving no remains or trophy to mark his defeat. The disappearance remained unexplained, but the Primarch's fall effectively ended the organised defence of Tizca.
+
+Yet Magnus' defeat did not end the battle or the suffering of Prospero. Russ had been denied a clean victory: there was no body to return to Terra, no symbol proving the Emperor's judgement had been fulfilled, and no triumph capable of justifying the destruction of an Imperial world and its inhabitants. Only the encouragement of Horus and the celebrations of dark powers offered any semblance of satisfaction—one that would become increasingly bitter as the Horus Heresy unfolded.
+
+The duel ended with Russ triumphant, but the greater victory belonged to Chaos, which had transformed the Emperor's sons into instruments of mutual destruction.
+
+#### 1.3.50. Additional details
+
+- Leman Russ and the Space Wolves attacked Magnus and the Thousand Sons after Horus manipulated the confrontation, inflicting heavy casualties.
+
+### 1.4. Aftermath of Prospero
+
+Despite reaching an estimated strength of 80,000–85,000 Legionaries, the Thousand Sons remained among the smallest of the Legiones Astartes. Their fleet reflected this limited manpower, comprising approximately 40 capital ships and 120 smaller vessels. Its most powerful warship was the Photep, Magnus the Red's heavily modified Gloriana-class flagship, believed to incorporate unique psychic weapons and defensive systems designed by the Primarch himself.
+
+Following the Council of Nikaea, the Thousand Sons increasingly isolated themselves from the wider Great Crusade. Although they continued conducting successful campaigns in the Emperor's name, they avoided prolonged cooperation with other Imperial forces and rarely ventured far from Prospero. Consequently, much of the Legion remained within reach when Magnus recalled his sons before the arrival of the Space Wolves. Nevertheless, some formations undoubtedly remained scattered among distant Expeditionary fleets, either unable to return in time or unaware of the summons.
+
+The Burning of Prospero nearly annihilated the XV Legion, with official Imperial estimates placing the number of survivors from the planetary assault as low as 1,000 warriors. Several thousand additional Legionaries may have remained off-world, although many were subsequently hunted down or disappeared without explanation. By conventional military calculations, the Thousand Sons should have ceased to exist as a significant fighting force.
+
+Yet during the Horus Heresy, the Thousand Sons reappeared in substantial numbers, now fighting alongside the Traitor Legions. Their unexpected resurgence could not be adequately explained by the known survivors or the Legion's historically limited recruitment capabilities. Some accounts suggest that the remnants escaped into the Empyrean, where the passage of time and the laws of reality differ from those of the material universe, allowing them to recover their strength through unknown means.
+
+More disturbing theories propose that the warriors who returned were not necessarily the original survivors of Prospero, but manifestations or echoes of the dead, brought back through the incomprehensible powers of the Warp. No reliable evidence establishes their true fate. Regardless of whether the Thousand Sons survived, were transformed, or returned as something altogether different, the Legion that should have perished on Prospero instead emerged as a formidable force during the Age of Darkness.
+
+- After the destruction of Prospero, the Thousand Sons were believed to be largely inactive, with their overall allegiance uncertain in an early-Heresy strategic account. The Alpha Legion was assigned to disrupt surviving formations.
+
+### 1.5. Fragmented Legion Operations [007–010.M31]
+
+The Thousand Sons largely disappeared from Imperial knowledge during this period. Unconfirmed reports placed small groups at Prism, Chbal, Logan's World, and Yamnan, sometimes fighting for opposing sides or alongside Blackshields. Their actual loyalties and activities remain uncertain.
+
+The reports of isolated Thousand Sons formations at Prism, Chbal, Logan's World and Yamnan are explicitly unconfirmed; records suggest units of uncertain allegiance operating far from Prospero.
+
+### 1.6. Kamiti Sona [010.M31]
+
+Another incident occurred in 010.M31, when Ahzek Ahriman of the Thousand Sons infiltrated the psychic prison of Kamiti Sona, seeking an inmate whose identity and importance were known only to his Corvidae Occult. Several prominent Sisters of Silence were killed during the breach, disrupting the facility's psychic suppression systems. Hundreds of imprisoned psykers suddenly regained their abilities, allowing Warp entities to manifest through the chaos. Only the intervention of Space Wolves forces and a Knights Errant Librarian, both apparently pursuing Ahriman, prevented the catastrophe from spreading. The subsequent fate of the prison and its inmates was sealed.
+
+### 1.7. Historical context and the wider war
+
+#### 1.7.1. Dispersed Legion Forces [007–010.M31]
+
+Between 007.M31 and 010.M31, the Ruinstorm fragmented the Legiones Astartes across the galaxy. Although most Legions continued fighting under their Primarchs, countless detached formations lost contact with their commanders and were forced to operate independently, sometimes without knowing which side their Legion had joined.
+
+The Space Wolves suffered severe losses fighting the Thousand Sons at Prospero and subsequently the Alpha Legion. Nevertheless, they remained a formidable force, with much of their strength reserved for Terra's defence. Earlier detachments sent by Leman Russ to monitor other Legions sometimes operated independently.
+
+Together, these campaigns reveal a galaxy-wide war fought by fragmented Legions, where many Space Marines operated far beyond their Primarchs' immediate control, pursuing independent campaigns of survival, vengeance, and destruction.
+
+#### 1.7.2. Chronology of the Great Betrayal and Age of Darkness
+
+004–005.M31: The Burning of Prospero. Magnus attempted to warn the Emperor of Horus' betrayal through forbidden psychic powers, inadvertently damaging his father's great work. Horus manipulated Leman Russ into believing Magnus must be killed. The Space Wolves devastated Prospero, reducing the Thousand Sons to approximately 1,000 surviving warriors, although Magnus escaped.
+
+#### 1.7.3. The Imperium and the Warp
+
+During Old Night, humanity had endured thousands of years of technological tyranny, famine, warfare, uncontrolled psychic mutation, and daemonic incursions. Entire worlds were consumed by the Warp or enslaved by sorcerer-kings, while their populations suffered grotesque mutations and unimaginable cruelty. The Emperor's Imperial Truth was designed, at least in part, to prevent a return to this catastrophe. By dismantling traditional religions, cults, and competing belief systems, He sought to unite humanity under a single rational doctrine. An additional, potentially secret objective was to weaken the connection between mankind and the Ruinous Powers, since organised worship, superstition, and devotion to supernatural entities could attract the attention of the Warp. The deliberate suppression of knowledge about these entities, enforced through sometimes extreme measures, may therefore have been intended as a defensive strategy rather than merely an ideological one.
+
+The principal agents responsible for spreading the Imperial Truth were the Iterators, an Imperial order of rhetoricians, philosophers, and educators trained under the direction of Malcador the Sigillite. Recruited from Terra's most accomplished intellectuals, they accompanied the Great Crusade to persuade newly compliant populations to abandon their ancestral beliefs and embrace Imperial rationalism. Their mastery of debate, diplomacy, and propaganda enabled them to neutralise opposition without military intervention, while their teachings reinforced the Emperor's ideology on worlds already incorporated into the Imperium.
+
+However, the Iterators were not universally welcomed. Many civilisations rejected their doctrines, particularly those whose religious traditions had survived for millennia. Some viewed Imperial enlightenment as another form of conquest, more insidious than military occupation because it sought to transform the very foundations of their cultures. Although countless worlds were pacified through persuasion, others resisted and ultimately required the intervention of the Legiones Astartes. The chronicler suggests that the Great Crusade's apparent ideological success concealed numerous populations whose resentment and suppressed beliefs would later provide fertile ground for rebellion and daemonic influence.
+
+Malcador's historical scholars identified striking similarities between ancient Terran mythological creatures and genuine manifestations of Warp entities. Vampires, trolls, and other legendary monsters shared characteristics with beings encountered during the Great Crusade, including their predatory habits, cruelty, and unnatural physical traits. Whether these myths preserved distorted memories of actual daemonic encounters, or whether the Warp had somehow assumed forms inspired by humanity's collective imagination, remained uncertain.
+
+Beyond the public teachings of the Iterators, the Emperor maintained specialised organisations dedicated to confronting supernatural threats directly. Foremost among them were the Talons of the Emperor — the Legio Custodes and the Sisters of Silence. The Custodes served not only as the Emperor's personal guardians but also as elite agents entrusted with hunting individuals possessing forbidden knowledge, recovering dangerous artefacts, and investigating ancient technologies and occult practices. In certain cases, those captured were executed immediately; in others, individuals possessing valuable expertise were brought before the Emperor and offered service instead of death.
+
+The Sisters of Silence, renowned as witchseekers, specialised in locating and suppressing dangerous psykers. Alongside their duties supporting the Astra Telepathica, they investigated individuals whose abilities might have been corrupted through forbidden rituals, psychic contact, or the manipulation of supernatural entities. Their operations could involve Pursuer cadres, Erinyes jetbike formations, and specialised Divider stealth-craft, enabling them to conduct rapid and covert campaigns against psychic threats. When conventional containment failed, the Imperium could deploy assassins of the Officio Assassinorum or even the terrifying Psi-Titans of the Ordo Sinister.
+
+Beyond their renowned role as defenders of the Imperium, the Imperial Fists may have been deliberately employed by the Emperor to combat Daemonology and the influence of the Warp. The VII Legion's genetically ingrained loyalty, discipline, and unwavering devotion to duty made its warriors particularly resistant to corruption. Unlike Magnus, whose pursuit of forbidden knowledge frequently exceeded the limits imposed upon him, Rogal Dorn possessed the restraint and caution necessary to study dangerous subjects without becoming consumed by them. The Emperor kept Dorn close throughout much of the Great Crusade, and some accounts suggest that He gradually entrusted the Primarch with secrets concerning the true nature of the Warp, the purpose of the Imperial Truth, and humanity's hidden enemies.
+
+Other Imperial organisations independently developed methods of confronting supernatural threats. Within the Mechanicum, the Malagra functioned as an internal order of investigators and enforcers dedicated to identifying and eliminating technological heresy. Its agents hunted Heretek Magi and suppressed research involving forbidden artificial intelligence, the integration of xenos technology with Imperial machinery, and the direct extraction of energy from the Warp. Entire forge complexes could be declared dormant if evidence of sufficiently dangerous experimentation was discovered, illustrating the severity with which the Mechanicum treated violations of its most sacred technological prohibitions.
+
+Meanwhile, Rogue Traders and Chartist Captains frequently encountered supernatural dangers while travelling beyond the Imperium's established borders. Their journeys through the Immaterium exposed them to entities and phenomena capable of driving ordinary humans insane. Operating far from Imperial supervision, many developed their own concealed defensive measures, including unconventional weapons and methods forbidden or discouraged by Imperial authorities. Although they rarely acknowledged such preparations publicly, their experience taught them that survival sometimes required confronting the very supernatural threats the Imperial Truth officially denied.
+
+Early encounters between Space Marines and Daemons revealed a strange weakness in Warp entities. Newly manifested Daemons appeared highly resistant to advanced projectile and energy weapons, yet unusually vulnerable to blades and fire. Some scholars theorised that, because Daemons were shaped by emotion and symbolic meaning, their destruction depended partly upon humanity's primordial understanding of pain and violence rather than purely physical damage. This interpretation also offered a possible explanation for the Emperor's insistence that Space Marines retain swords and other close-combat weapons alongside their advanced firearms. However, the precise mechanism remained uncertain.
+
+The Mechanicum increasingly withdrew into isolation as its Forge Worlds struggled with internal division and the secession of Mars. The once-feared Malagra, responsible for suppressing technological heresy, became entangled in the emergence of the Dark Mechanicum and the conflicts dividing the priesthood of Mars. Many Forge Worlds prioritised their own survival and political interests over the defence of the wider Imperium.
+
+Rogue Traders and Chartist Captains responded independently and unpredictably. Some appeared unexpectedly to aid Loyalist forces, while others, outraged by the civil war, attacked both sides indiscriminately. Notable incidents included the Golden Fleet's intervention above Tallarn and the Admiralty of Joss crippling the moon of Drussen IV. Rogue Trader fleets also reportedly participated on both sides of the Sea of Fire, the devastating void battles around Beta-Garmon. Despite these interventions, their scattered forces were too few and too distant from the Imperium's heartlands to decisively influence the war.
+
+Looking back, the chronicler identifies numerous moments when humanity's fate might have been fundamentally altered. Had Guilliman learned of Isstvan before Calth, Sanguinius escaped the catastrophe of Signus, Magnus obeyed the Edict of Nikaea, or Jaghatai Khan received greater recognition from the Emperor, the Heresy might have unfolded differently. Similarly, the Alpha Legion might have used its forbidden knowledge to save the Imperium rather than follow Horus and the mysterious Outsider. The chronicler even raises the disturbing possibility that a swift victory for Horus might have spared humanity the endless suffering that followed. Yet these possibilities remain nothing more than the desperate speculation of survivors burdened by grief and guilt.
+
+## 2. Legion Structure
+
+### 2.1. Unit Organisation and Structure Within the Legion
+
+#### 2.1.1. The Structure of the Thousand Sons
 
 Following the devastation caused by the Flesh Change, Magnus the Red completely reorganised the XV Legion, establishing a unique military structure known in some sources as the Pesedjet. Every aspect of this transformation reflected his personal vision, combining traditional Space Marine warfare with Prosperine philosophy, psychic disciplines, and complex hierarchies of knowledge. Magnus retained older formations where they suited his purposes and replaced those that did not. He maintained absolute authority over the Legion, claiming that even seemingly spontaneous developments had been anticipated long before their emergence.
 
 Despite their unusual organisation, the Thousand Sons retained the full range of conventional Legiones Astartes military capabilities, including heavy support formations, mechanised infantry, jetbike-mounted Sky Hunters, and specialised reconnaissance units. Their preferred infantry structure centred on mechanised tactical squads supported by mobile skimmers and aircraft. However, their exceptional psychic abilities allowed them to accomplish objectives normally requiring extensive conventional military resources. Rather than relying on overwhelming numbers, prolonged attrition, or sacrificial holding actions, the Thousand Sons favoured carefully coordinated offensives, precise tactical manoeuvres, and the manipulation of battlefield conditions. Battle-automata frequently served as protective screens and assault vanguards, while psychic powers enabled the Legion to overcome fortified positions and heavily armoured opponents without committing the enormous quantities of ammunition and equipment usually required.
 
-#### Circles, Fellowships and Sacred Hierarchies
+#### 2.1.2. Circles, Fellowships and Sacred Hierarchies
 
 The Legion's basic organisational units were known as Circles, sometimes called Chantries. Unlike conventional companies, Circles varied enormously in size, ranging from several squads to hundreds of Legionaries. Their numerical composition was frequently determined by occult principles, with particular numbers and combinations holding symbolic significance within Prosperine mystical traditions. One recorded Circle of the First Fellowship contained 512 warriors organised into squads of 16, 9, or 7, demonstrating how military organisation reflected the Legion's esoteric beliefs.
 
@@ -18,17 +700,17 @@ Every Circle belonged to one of the nine Fellowships, the primary strategic divi
 
 Alongside these formations existed highly specialised units, including the Sekhmet, or Scarab Occult, the elite Terminator-armoured bodyguards of Magnus, and the Dreamers of the Osiron, a distinctive cadre of Dreadnoughts and their attendant Techmarines. Together, these formations demonstrated the Legion's combination of conventional military strength, advanced technology, and occult symbolism.
 
-### The Red Orders
+### 2.2. The Red Orders
 
 Beyond the nine Fellowships and five psychic Cults, the Thousand Sons maintained three specialised institutions known as the Red Orders. Unlike the Cults, which focused on developing psychic abilities, these Orders fulfilled essential military, organisational, and cultural functions. Their membership extended across the Legion's existing divisions, ensuring that their influence reached virtually every aspect of its operations.
 
-#### The Order of Ruin — The Unmakers
+#### 2.2.1. The Order of Ruin — The Unmakers
 
 The Order of Ruin, symbolised by a poised serpent, consisted of mystics, mathematicians, logisticians, and military specialists who studied the hidden numerical structures of reality. They served as the Legion's foremost siege engineers, strategists, and logistical planners, calculating the optimal placement, timing, and concentration of artillery, explosives, and military force. Their expertise allowed the Thousand Sons to demolish fortifications and conduct highly sophisticated campaigns with exceptional precision.
 
 The Order also oversaw much of the Legion's logistical infrastructure, including warship maintenance, equipment production, and supply management. Its members maintained particularly close relations with the Mechanicum, especially the forge world of Zhao-Arkhad, which the Thousand Sons had liberated and subsequently incorporated into their network of allies. Many of the Legion's Techmarines and forge-masters served within the Order of Ruin, making it indispensable to the XV Legion's military operations.
 
-#### The Order of the Jackal — The Measure of Life and Death
+#### 2.2.2. The Order of the Jackal — The Measure of Life and Death
 
 The Order of the Jackal performed two closely connected duties: preserving the memory of the dead and ensuring the creation of future Legionaries. Its members maintained burial traditions, guarded the remains of fallen warriors, and preserved their genetic legacy. The ashes of the dead were kept in ceremonial urns beneath Tizca's great pyramids, while their deeds were remembered through the Order's extensive traditions.
 
@@ -36,7 +718,7 @@ The Order also oversaw the selection and assessment of potential recruits, exami
 
 Beyond these responsibilities, members of the Order of the Jackal acted as guardians of the Legion's traditions and ceremonial arbiters within the Five Cults. Their distinctive jackal-faced helmets and emblems identified their dual allegiance to both their psychic Cult and the Order, reflecting their importance as custodians of the Thousand Sons' past and future.
 
-#### The Order of Blindness — The Hidden Ones
+#### 2.2.3. The Order of Blindness — The Hidden Ones
 
 The Order of Blindness was the most secretive of the three institutions, its existence inferred primarily from fragmented intelligence records. Believed to have been led by Amon, Magnus' former tutor, its members operated as the Legion's specialists in espionage, infiltration, interrogation, reconnaissance, and intelligence gathering.
 
@@ -46,7 +728,7 @@ Some Imperial sources also connect the Order of Blindness to the control of spec
 
 The Red Orders together illustrate the sophistication of Magnus' military system: the Order of Ruin maintained the Legion's capacity to wage war, the Order of the Jackal preserved its continuity and traditions, and the Order of Blindness gathered the intelligence necessary to operate beyond the enemy's sight. Combined with the Circles, Fellowships, and Five Cults, they created one of the most complex organisational structures among the Legiones Astartes.
 
-### The Endless Spiral
+### 2.3. The Endless Spiral
 
 Beyond their established Circles, Fellowships, Cults, and Red Orders, the Thousand Sons maintained hundreds of smaller scholarly societies, secret cabals, and specialised research groups devoted to investigating obscure knowledge and refining psychic disciplines. Their memberships and influence constantly changed according to the interests and achievements of individual Legionaries, creating additional layers of complexity within the Legion's military and intellectual hierarchy.
 
@@ -54,7 +736,7 @@ Among these organisations were the Hands of the Drowned Moon, dedicated to study
 
 Although these organisations appeared chaotic to outsiders, the entire structure of the Thousand Sons was governed by an elaborate design known only to Magnus and his sons. No Legionary revealed its underlying purpose, reinforcing suspicion among the other Legions. Unlike the Alpha Legion, whose secrecy was understood as an extension of covert warfare, the Thousand Sons openly displayed their mysterious practices while refusing to explain them. Combined with their reputation for sorcery, this secrecy deepened their isolation within the Imperium.
 
-### Legion Command Hierarchy
+### 2.4. Legion Command Hierarchy
 
 The Thousand Sons possessed one of the most intricate command hierarchies among the Legiones Astartes, with authority determined by overlapping military, psychic, religious, and ceremonial structures.
 
@@ -70,7 +752,7 @@ Membership and seniority within the Red Orders added another layer of influence,
 
 Consequently, the Thousand Sons possessed several simultaneous hierarchies rather than a single fixed chain of command. Their complexity was reflected even within the Rehahti, whose membership and internal relationships continually shifted according to the achievements, responsibilities, and influence of Magnus' closest advisers.
 
-### War Disposition
+### 2.5. War Disposition
 
 Despite their extraordinary military and psychic capabilities, the Thousand Sons remained one of the smallest Space Marine Legions throughout the Great Crusade. Their numerical weakness stemmed primarily from the catastrophic losses suffered during the Legion's early history, when the Flesh Change had nearly driven it to extinction before Magnus' rediscovery.
 
@@ -82,21 +764,109 @@ The Thousand Sons compensated for their relatively limited manpower through exce
 
 The supplied excerpt ends partway through the War Disposition section, so its remaining details are not included here.
 
-## Legion Stratagems
+### 2.6. Great Crusade and early Heresy wargear
 
-## Legion Armory
+Equipment reference for the Legiones Astartes during this period.
 
-## Legion Heraldry and Colors
+#### 2.6.1. Ranged Weapons
 
-## Legion Warriors
+Archaeotech Pistol — Rare sidearms surviving from Old Night, prized for exceptional firepower and craftsmanship. Designs range from micro-atomic projectile weapons to exotic energy pistols drawing power from a planetary magnetosphere. Usually entrusted to Imperial agents and senior Legion warriors.
 
-### Legionary Intep Prades — Seristanus Campaign
+Combi-bolter — Two standard bolters coupled to fire together. Developed for the Terminator armour project, this bulky but effective prototype became increasingly widespread by the Heresy.
+
+Conversion Beam Weapons — Ancient energy weapons that induce subatomic implosion, increasing in power with distance until the beam becomes unstable. Their complexity, calibration and reactor demands restrict them chiefly to siege and starship-breaching specialists such as Techmarines and Mechanicum Destructors. Heavy versions can equip suitably powered vehicles, including Contemptor Dreadnoughts.
+
+Graviton Weapons — Poorly understood relics that manipulate gravity to incapacitate enemies and damage machinery. Especially useful aboard starships or in zero gravity, where avoiding secondary explosions is valuable. Powerful settings can injure even armoured targets. Graviton guns and cannons are variants of this family.
+
+Grenade Harness — An auxiliary fragmentation weapon mounted on Terminator armour, intended to disrupt enemies as the wearer charges into close combat.
+
+Needle Pistol — A silent, sophisticated assassin’s sidearm favoured by the Terran Courts before Unification. The finest examples combine a subtle laser strike with a venomous projectile, allowing them to threaten exceptionally resilient targets.
+
+Phosphex Bombs & Medusa Shells — A rare, corrosive incendiary substance that produces a white-green, movement-seeking flame in contact with air. It attacks flesh and metal, is notoriously difficult to extinguish and leaves severe contamination. Issued as bombs and heavy artillery shells, phosphex remained a weapon of last resort.
+
+Plasma Weaponry (Crusade Era) — The early Imperium possessed more sophisticated plasma technology than later ages, although it remained hazardous. Rare variants included the Plasma Blaster, Phased-Plasma Fusil and Executioner Cannon, all destined to become virtually unknown in later millennia.
+
+Rad Grenades & Rad Missiles — Specialised radiological weapons, normally reserved for dangerous xenoforms. Their radiation and contamination weaken survivors as well as killing outright. Rad missiles originated in the gene-war anarchy of Old Night.
+
+Breacher Charge — A powerful, cumbersome siege explosive used at close quarters to destroy armoured emplacements, fortifications and barricades.
+
+Reaper Autocannon — A compact, rapid-firing support weapon developed for Tactical Dreadnought Armour. Its substantial recoil requires the stabilising mass and strength of a Terminator suit.
+
+Rotor Cannon — A motor-driven, multi-barrelled stub weapon favoured by the Imperial Army and adopted by some Legions. Its projectiles are less powerful than bolts, but its immense volume of fire suits lightly armoured hordes and fleshy xenoforms. The prototype assault cannon represents a more powerful development of this principle.
+
+Shroud Bombs — Canisters that generate dense grey smoke and electromagnetic interference, concealing troops from both visual observation and electronic sensors.
+
+Volkite Weapons — Powerful heat-ray weapons dating to the Age of Strife. They burn organic matter with violent secondary effects and deliver exceptional lethality for their size. Difficult production and the Crusade’s growing demands led to their replacement by the more practical Terran bolter; by the Heresy, volkites were largely confined to specialised units. Variants include the Serpenta, Charger, Caliver and Culverin.
+
+#### 2.6.2. Special-Issue Bolter Munitions
+
+Tempest Bolt Shells — Fragmentation ammunition that showers targets with shrapnel at the expense of effective range.
+
+Kraken Bolt Shells — Enhanced adamantine-core ammunition with superior penetration and range, used by Seeker squads. Its production cost prevents general issue.
+
+Scorpius Bolt Shells — Rare, individually crafted munitions employing a guided penetrator with a destructive thermal effect against armour. Temperamental and manually loaded, they are produced by Legion Techmarines.
+
+#### 2.6.3. Close Combat Weapons
+
+Charnabal Sabre — An elegant weapon descended from Terran duelling societies and assassin cults of the Age of Strife. Its intricate forged blade rewards speed and dexterity rather than brute force. Favoured by some Legion officers over power weapons, while others regard it as decadent.
+
+Combat Blades — A broad category of melee weapons reflecting each Legion’s traditions, ranging from chain-bayonets to adamantine gladii and heavy Thule-alloy battle-axes.
+
+Digital Lasers — Miniaturised xenos weapons concealed in rings, gauntlets, sword hilts or helmets. Their extremely short range makes them especially suited to surprise strikes during close combat.
+
+Lascutter — An unwieldy industrial cutting tool designed for armoured bulkheads and stubborn ores. Its concentrated laser arc makes it a potent improvised weapon in siege warfare.
+
+Paragon Blade — A rare category of exceptionally lethal mastercrafted weapons or ancient relics, often finely balanced two-handed power weapons, but sometimes exotic chain weapons or mysterious sickle swords from death worlds near the Halo Stars.
+
+Servo-arm — A heavy industrial manipulator often linked directly to the nervous system of a Techmarine or Magos Adept. Primarily a repair and maintenance tool, it can also deliver crushing blows in melee.
+
+#### 2.6.4. Armour & Battlefield Equipment
+
+Artificer Armour — Superior power armour fashioned by Mechanicum master craftsmen. Often decorated with intricate markings, it may incorporate archaic designs and exceptional protective technologies.
+
+Augury Scanner — A sensor used to detect hidden or approaching enemies, including the electro-gravitic disturbances that precede teleportation.
+
+Cameleoline — A refractive material that blends with surrounding colours. Woven into cloaks or applied to armour, it aids concealment and covert operations.
+
+Cognis-signum — An integrated array of sensors, cogitators, communications and telemetry that allows a warrior to process and coordinate battlefield information with remarkable speed.
+
+Combat Shields & Boarding Shields — Personal defensive field generators housed in wrist-mounted bucklers or larger shields. Boarding shields are especially suited to Breacher squads fighting in confined starship corridors or sieges; both offer less protection than the emerging prototype storm shield.
+
+Legion Vexilla & Standard — Battlefield banners and icons that embody the identity, traditions and achievements of squads, Companies and Chapters. They act as rallying points and symbols of Legion honour.
+
+Narthecium — Specialised medical and alchemical equipment carried by Legion Apothecaries to sustain wounded battle-brothers during combat.
+
+Nuncio-vox — A communications and targeting beacon usually integrated into a modified power armour backpack. It links dispersed forces with nearby troops and orbiting vessels, assisting reinforcement and fire-support coordination.
+
+Power Armour — The signature armour of the Legiones Astartes, combining composite plating, an electro-fibre musculature, internal power systems, sensors and environmental seals. Descended from Unification-era technology and refined with Mechanicum expertise, it included the widespread Crusade and Maximus patterns; Iron armour was particularly favoured for siege and close assault.
+
+Refractor Fields & Iron Halos — Rare personal field generators that deflect physical and energy impacts. Their power demands and mobility requirements limit their protection. Usually incorporated into armour or amulets and awarded to officers and honoured champions.
+
+Cyber-familiar — A semi-autonomous servant such as a servo-skull, mek-spider or lesser haemonculite, linked to its operator’s neural control. It extends the senses and capabilities of Techmarines and Mechanicum adepts.
+
+Terminator Armour (Tactical Dreadnought Armour) — Developed for heavy assault and space-hulk combat, drawing partly on the shielded industrial suits of Mechanicum Solar Adepts. Its powerful exoskeleton and internal energy supply provide remarkable protection at the cost of bulk. Indomitus, Tartaros and Saturnine patterns were developed during the late Great Crusade and were largely comparable in function.
+
+Cataphractii Terminator Armour — An early, exceptionally well-protected pattern with slab-like ceramite shoulder plates housing additional shield generators. The strain on its exoskeleton reduces mobility, contributing to its decline in some Legions by the Heresy.
+
+#### 2.6.5. Mobility & Heavy Weapon Support
+
+Legion Space Marine Bike — Used for reconnaissance, pursuit and shock assaults. Patterns include the ancient Iron Shadow and the Wyvern, originally developed on distant human worlds and strengthened and armoured for Astartes use.
+
+Legion Space Marine Jetbike — Rare, fast combat machines using compact grav-repeller motors manufactured at only a handful of Imperial sources.
+
+Suspensor Web — A sophisticated device that partially offsets the weight of a portable heavy weapon, allowing more mobile employment at the expense of effective range.
+
+## 3. Legion Heraldry and Colors
+
+## 4. Legion Warriors
+
+### 4.1. Legionary Intep Prades — Seristanus Campaign
 
 Following the bloody Kamenka Troika campaign, Magnus the Red reorganised the Thousand Sons into a system of Fellowships, transforming both the Legion's structure and its distinctive appearance. This period of renewal established much of the visual identity the XV Legion would retain throughout the Great Crusade.
 
 Legionary Intep Prades, a member of the Seristanus Campaign taskforce, exemplified these changes. His MkII 'Crusade' power armour was repainted in Prosperine crimson, while his helmet and pauldrons incorporated Achean-pattern modifications crafted by the Legion's artificers. These designs drew heavily upon Prosperine culture and temple traditions, with the helmet's ornate crown reflecting ceremonial reliquary decorations. Traditional tactical markings were replaced by scarab symbols, which became closely associated with the Legion alongside its official solar emblem. Prades' white scarab represented the attainment of higher knowledge and specifically identified him as a Veteran of the Second Fellowship.
 
-### Thousand Sons Legionary — Battle of Tizca
+### 4.2. Thousand Sons Legionary — Battle of Tizca
 
 This pict-record depicts an unidentified Thousand Sons Legionary of unknown Fellowship, representative of the tactical infantry that defended Prospero against the Censure Host. He wears MkIII "Iron" pattern power armour, which remained widespread throughout the XV Legion despite the increasing adoption of the more advanced MkIV pattern. His armour displays relatively little ornamentation beyond standard tactical markings, suggesting that he was a comparatively inexperienced warrior, possibly with less than a decade of service.
 
@@ -104,7 +874,7 @@ However, the presence of the gilded Achean Scarab emblem and the Solar Eye sugge
 
 Whatever future awaited this promising Legionary was extinguished during the Battle of Tizca. He and his entire squad were killed by warriors of the Legio Custodes while defending the marble-walled compounds of the Priam Colonnade against the Imperial assault. His fate reflected the broader tragedy of the Thousand Sons, whose most accomplished veterans and newest recruits alike were annihilated by the Emperor's chosen warriors during the destruction of Prospero.
 
-### Shai-Captain Tachus Makt — Fifth Fellowship, Thousand Sons
+### 4.3. Shai-Captain Tachus Makt — Fifth Fellowship, Thousand Sons
 
 Tachus Makt, a Shai-Captain (Centurion) of the Fifth Fellowship's Third Tactical Support Battalion, commanded a Thousand Sons detachment attached to the 493rd Expeditionary Fleet during the later years of the Great Crusade. His involvement in the Compliance of the desert world Cazhat demonstrated the XV Legion's unconventional approach to conquest, relying on psychic manipulation and strategic pressure rather than conventional military force.
 
@@ -114,7 +884,7 @@ As rumours spread of the invaders' supernatural abilities, the smaller tribes qu
 
 The campaign illustrated the Legion's distinctive philosophy of warfare: achieving decisive strategic results through carefully applied psychic power and psychological pressure, eliminating the need for prolonged conventional combat. Rather than destroying the enemy's armies, the Thousand Sons demonstrated their ability to control the conditions upon which an entire civilisation depended, compelling submission through the threat of annihilation.
 
-### Legionary Adonias Calmet — Sixth Fellowship, Thousand Sons
+### 4.4. Legionary Adonias Calmet — Sixth Fellowship, Thousand Sons
 
 Adonias Calmet, a member of the First Circle of the Sixth Fellowship and Terminator Battle Squad Atef, served in several campaigns during the later Great Crusade, having belonged at different times to both the Fourth and Sixth Fellowships. He was also an aspirant of the Pyrae Cult, specialising in the psychic manipulation of fire. Before the invasion of Prospero, Calmet served aboard the XV Legion strike cruiser Portent of the Western Dawn as part of its ship-to-ship boarding garrison. However, he and his squad were transferred to the planet's surface before the Censure Host arrived, while their vessel was dispatched elsewhere.
 
@@ -124,7 +894,7 @@ During the fighting, Calmet was critically wounded, subdued, and captured by the
 
 Calmet's fate is particularly significant because his account provides direct evidence of the Thousand Sons' initial obedience to Magnus, their subsequent decision to resist, and their use of Tizca's secret portal network during the defence of their home world.
 
-### XV Legion Veteran — The Priosa Campaign
+### 4.5. XV Legion Veteran — The Priosa Campaign
 
 This pict-record depicts an unnamed Terran veteran of the XV Legion, serving in the VIIth Chapter of the IVth Host, approximately ten years before the Legion's reunion with Magnus the Red. Taken during the Compliance of Mih'Savoh, the outer capital world of the Priosan Hybrid, it represents one of the final campaigns in which the Thousand Sons possessed sufficient strength to participate in large-scale operations alongside other Space Marine Legions and Imperial Auxilia formations. The Priosa Campaign was a brief but bloody conflict against a technologically sophisticated yet morally corrupt human pocket empire on the fringes of the Segmentum Pacificus. By this period, the XV Legion was already suffering from the internal deterioration that would eventually threaten its existence.
 
@@ -132,7 +902,7 @@ During the assault on Mih'Savoh, the Thousand Sons employed psychic misdirection
 
 The veteran's equipment also illustrates the XV Legion's appearance before Magnus transformed its identity. His armour bears the older heraldic influences of the Achaemenid Empire and the Nor'hion Witch-Mark of Ancient Terra, contrasting sharply with the crimson and gold ornamentation adopted after the reunion with their Primarch. He wears a rare limited-production MkII "Stygian" variant of power armour, manufactured as a temporary solution to the rapidly increasing equipment demands of the expanding Space Marine Legions. Together, these details preserve a glimpse of the Thousand Sons before their Prosperine rebirth, when they remained a largely Terran Legion already distinguished by their psychic warfare but increasingly threatened by the deterioration of their own ranks.
 
-### Apothecary-Primus Penthu Daast — Eighth Fellowship, Thousand Sons
+### 4.6. Apothecary-Primus Penthu Daast — Eighth Fellowship, Thousand Sons
 
 Penthu Daast, Apothecary-Primus of the Heroditine Circle of the Legion Apothecarion, attached to the Eighth Fellowship, was one of the Thousand Sons' most distinguished medical officers and a renowned specialist in biomancy. His extensive writings on xeno-morphology attracted attention beyond his Legion, including from the Magos Biologis of the Mechanicum and the Imperial Planetary Assay. Even before the rediscovery of Magnus, Daast had served as an Apothecary during the Legion's darkest years, participating in its unsuccessful attempts to cure or contain the devastating Flesh Change. Magnus' eventual salvation of the Thousand Sons transformed Daast into a devoted supporter of his Primarch, whom he regarded as the only individual capable of reversing the Legion's seemingly inevitable extinction.
 
@@ -142,7 +912,7 @@ Contemporary pict-records show that Daast participated in the earliest resistanc
 
 Daast himself was reportedly witnessed continuing to fight despite suffering wounds that should have killed an Astartes. However, unlike many of his brothers whose deaths were documented during the Burning of Prospero, Penthu Daast's ultimate fate remains unknown.
 
-### Honoured Legionary Khet Vaslcas — Eighth Fellowship, Thousand Sons
+### 4.7. Honoured Legionary Khet Vaslcas — Eighth Fellowship, Thousand Sons
 
 Khet Vaslcas, an honoured Legionary of the Circle of Auramagma within the Eighth Fellowship, served as a member of the personal bodyguard of Malak Auramagma, the Fellowship's leading captain and Praetor. Although little survives of his earlier military career, his prestigious appointment suggests that he was an accomplished veteran. Like his commander, Khet was a powerful initiate of the Pyrae Cult, specialising in the psychic manipulation of fire.
 
@@ -152,151 +922,8 @@ At the height of the battle, Khet and his fellow Terminators accompanied Malak A
 
 The entire command cadre and elite Terminator contingent of the Eighth Fellowship perished in the assault, including Khet Vaslcas. Nevertheless, the attack reportedly came dangerously close to achieving its objective, illustrating both the extraordinary combat potential of the Thousand Sons' psychic elite and the desperation with which they fought during their Legion's final hours on Prospero.
 
-## Legion Chronicles
+## 5. Reading List
 
-### The XV Legion — Origins, the Flesh Change, and Magnus
-
-#### The XV Legion: Pride, Treachery, and an Unfinished Fate
-
-The history of the Thousand Sons is presented not as the inevitable corruption of a Legion born evil, but as a tragedy shaped by several forces: the Legion's own pride and blindness, betrayal by those it trusted, and the actions of the Imperium it served. Its exceptional gifts promised to elevate humanity, yet those very gifts made it difficult for its warriors to recognise any limits beyond their own judgement. The chronicler cautions against treating its later condemnation as proof that its fall was always predetermined. Another course may have been possible, although the XV Legion's pursuit of knowledge ultimately carried it beyond the boundaries of obedience.
-
-Its identity was paradoxical from the beginning. The Legion emerged late among the first Legiones Astartes, became famous for extraordinary psychic ability, and repeatedly faced extinction despite its military success. Its development was inseparable from the Emperor's concealed intentions, the mystery of its gene-seed, the horrors of the Flesh Change, and Magnus the Red's attempt to refashion both his warriors and the future of mankind.
-
-#### Origins: The First Tempest
-
-The XV Legion was created after Terra had been unified, Luna conquered, and the earliest Space Marine formations had begun securing the remainder of the Sol System. It was a transitional period between the Unification Wars and the opening of the Great Crusade, as the Legions expanded through recruitment from compliant or conquered populations. Unlike formations whose purpose was apparent almost immediately, the Thousand Sons' intended role remained difficult to discern.
-
-Their creation coincided with an extraordinary resurgence of Warp storms around Terra, remembered in different accounts as the Song of the Blood Skies, the Spiral Misrule, and most commonly the First Tempest. Psychic mutation and terrifying visions increased, shipping was trapped, and panic spread across the newly forged Imperium. The Emperor reportedly remained unmoved, apparently directing His efforts elsewhere while Imperial institutions responded to the emergency. Some later authorities associated this period with the origins of the Silent Sisterhood and the Black Sentinels of the Astra Telepathica; the claim that the XV Legion itself was part of a deliberate response remains a matter of interpretation.
-
-#### The Emperor's Thousand: Selection and the First Muster
-
-The XV Legion's earliest recruitment was unusually selective. Aspirants were drawn from populations considered stable, culturally sophisticated, and loyal to the Emperor, and were subjected to stricter screening than many of their brother Legions. Notable recruiting grounds included the Achaemenid Empire, the Enclaves of the Fire Lords of Oaus, and the Kashai Domain, alongside smaller groups from elsewhere on Terra. The Ionus Plateau is recorded as supplying only a single aspirant, in stark contrast to the hundreds taken from some regions for other Legions. According to the surviving account, the Emperor personally chose many early candidates, a distinction not widely accorded to other Legion raisings.
-
-The success of gene-seed implantation appears to have been exceptionally high, though the full numbers submitted to the process are unknown. Surviving records identify exactly one thousand fully equipped, grey-armoured warriors from the Terran and Lunar gene-forges. These first Legionaries knelt before the Emperor and swore their Oaths of Eternity. At the moment He bade His 'Thousand Sons' rise, the violent storms surrounding Terra reportedly dissipated, leaving a sudden calm in the Warp. Whether this was design, coincidence, or an event later embroidered with myth is left unresolved.
-
-#### An Unremarkable Beginning — and a Distinctive Name
-
-Despite this auspicious beginning, the early XV Legion did not immediately distinguish itself through any unique battlefield method. It was small but competent, initially employed against local resistance and then assigned conventional Great Crusade campaigns. It fought the transgenic inhabitants of Proxima-III, held positions beside much larger VI Legion formations on Gladris, and served with the XVII Legion's Imperial Heralds against non-Compliant mica-clans on Seculoris. Its most distinctive trait appeared to be exceptional coordination among its warriors, rather than any openly supernatural capacity.
-
-The Legion adopted its own heraldry early: an ancient Millennial glyph associated with the Emperor's naming of the Thousand Sons, together with elements of the ochre panoply of the Achaemenid Empire's Immortal Regiments, to which many original recruits traced their ancestry. While the Luna Wolves already numbered more than thirty thousand and other formations acquired formidable reputations, the XV remained relatively obscure. Its apparent mediocrity would prove deceptive.
-
-#### The Psychic Awakening
-
-Roughly a decade after the Great Crusade expanded beyond Sol, individual Thousand Sons began to manifest psychic abilities. What began with a handful gradually appeared throughout the Legion, and the power involved was far beyond the minor talents tolerated among ordinary sanctioned psykers. The XV could summon living fire and bio-lightning, crush armour through telekinesis, tear into minds, heal catastrophic wounds, and foresee possibilities invisible to conventional commanders. Their extraordinary powers, combined with Astartes physiology and discipline, made them both unpredictable and exceptionally dangerous opponents.
-
-This widespread awakening suggests that the Emperor's selection of recruits and unusual gene-seed design had a definite purpose. Yet it acknowledges the central uncertainty: if the Emperor intended such abilities, why did He permit a Legion to develop traits that might threaten it and the Imperium? Conversely, if He did not anticipate them, that raises troubling questions about the limits of His knowledge. The chronicler explicitly presents the Emperor's deeper intentions as unknown rather than solved.
-
-#### Accomplishment, Suspicion, and the Estrangement of Brothers
-
-The greater the Thousand Sons' psychic achievements, the more they unsettled their fellow Legions. Veterans of the Unification Wars associated unrestrained psykers with the disasters of Old Night; the spectacle of an entire Legion openly wielding such powers transformed curiosity into suspicion and sometimes overt hostility. At Ostrastis, an element of the III Legion withdrew its ships when a Thousand Sons company joined the deployment. During the Colgren Campaign, Dusk Raiders refused even direct conversation with the XV, communicating only through intermediaries. Fragmentary accounts also suggest that Horus, before becoming Warmaster, raised concerns about their growing power and proposed means of swiftly suppressing the Legion should it become uncontrollable; the Emperor neither publicly censured the Thousand Sons nor openly adopted such plans.
-
-For a time, spectacular victories nevertheless accompanied the Legion's isolation. Accounts describe Captain Ohrmuzd bringing the world of Necordo to compliance with only two hundred warriors, the grateful crews of the Legio Lacrimae owing their survival against Orks to the Thousand Sons during the Rout of Megorania, and chronicler Solomon Voss implying that the Emperor Himself fought beside a Thousand Sons cadre against the horrors of the Khrave. The precise details of some accounts are difficult to verify, but their cumulative significance is clear: before its darkest calamities, the XV had repeatedly demonstrated remarkable military effectiveness.
-
-#### The Cursed Legion and the Battle of Bezant
-
-Success could not disguise the Legion's precarious size. Half a decade after leaving Terra, it was recorded as numbering no more than about ten thousand warriors, while larger Legions had expanded to many times that strength. Recruitment remained tightly restricted and conversion into an Astartes was unusually difficult, even among selected candidates. Meanwhile, the proportion and potency of active psykers continued to rise. The very concentration of power that gave the Thousand Sons their battlefield advantage made the Legion increasingly vulnerable to a catastrophe that first erupted during the war on Bezant.
-
-Elements of the Second and Fifth Chapters were sent to bring Bezant's sun-worshipping civilisation into compliance. Its priesthood, selected from those said to hear the 'light of the stars', had cultivated psychic abilities so widely that approximately one child in ten was believed to inherit the gift. The Thousand Sons met not ordinary soldiers but enemy psykers who answered their assault with fire, nightmares, and the dissolution of matter. The struggle became a vast confrontation of supernatural forces. At its height, one unnamed Thousand Sons warrior, later remembered in the recovered Book of Days and Passing as 'Daleth', began to transform catastrophically: flesh burst through his armour, bone fused with wargear, and his body reshaped into uncontrolled forms. His own brothers killed him and burned what remained. This is the first recorded appearance of the Flesh Change, although the meaning of the name Daleth and the reliability of surviving battle accounts remain uncertain.
-
-#### The Flesh Change: An Epidemic of Mutation
-
-Bezant was not an isolated incident. The Flesh Change returned repeatedly and with increasing intensity, sometimes transforming hundreds of Legionaries at once. The curse appeared connected to the interaction between the XV Legion's gene-seed and its psychic potential, yet no surviving authority could establish precisely why it emerged or why some warriors with little obvious psychic ability were also afflicted. Some Imperial observers initially imagined a degenerative flaw like that which had affected the Thunder Warriors, or damage analogous to the calamity that befell the III Legion, but these explanations did not resolve the mystery.
-
-The Legion concealed the full scale of its losses, altered reports where possible, and became increasingly insular. Formations fighting beside the Thousand Sons suffered unexplained losses and incidents that later investigators interpreted as possible attempts to silence witnesses. As the affliction worsened, resentment hardened into the charge of 'sorcery', and figures within the Imperium advocated dissolution or outright eradication. Even so, the surviving Thousand Sons grew more psychically powerful. Two competing interpretations exist: their reliance on psychic abilities was an unavoidable military necessity as their strength dwindled, or they continued in part because they believed themselves entitled to employ powers that others regarded as forbidden.
-
-#### The Dreamless Brotherhood and the Road to Extinction
-
-Before Magnus' return, the Thousand Sons attempted to arrest the Flesh Change through willpower, meditation, alchemical treatment, and retroviral techniques. Nothing provided a durable cure. The Legion increasingly resorted to placing afflicted warriors in stasis before their bodies could complete their transformations, producing the tragic formation later known as the Dreamless Brotherhood. Some voluntarily entered suspension at the first warning signs; others were frozen as their flesh began to distort. By the time the Great Crusade reached Prospero, more Thousand Sons reportedly existed in this deathlike sleep than remained among the living. The ultimate fate of most of the suspended warriors is unknown, and the suggestion that the majority had to be abandoned or destroyed after Magnus' intervention is presented as an assumption, not an established fact.
-
-Elsewhere, once-powerful formations shrank from thousands to hundreds and then to a mere handful; former troopships carried almost empty halls. Repeated denunciations followed their physical decline, and some authorities openly urged that their names and honours be removed from the Imperial record. The Emperor did not answer calls to terminate the Legion. At the very point when the XV appeared destined for oblivion, its fate changed with the return of its Primarch.
-
-#### Prospero Before Magnus: A Civilization Born from Disaster
-
-Prospero was an isolated world that had once supported numerous human cities and nations amid high mountains, seas, forests, and deserts. During Old Night it suffered a devastating psychic catastrophe, possibly associated with a sudden expansion of psychic potential across its population. This disaster drew the Psychneuein, predatory entities existing partly in the Warp whose reproductive cycle required them to gestate eggs within the mind of a living psyker. In overwhelming numbers they annihilated much of the old civilisation, according to some accounts in a single night of psychic fire and predation.
-
-Survivors preserved fragments of learning and technology and founded Tizca, the City of Light and Citadel of Reason, the last true city of Prospero. Its gleaming pyramids, crystal towers, broad avenues, gardens, and libraries became a sanctuary amid the empty, ruined wilderness called the Desolation. Psychic talent persisted in almost every social class, but rigorous disciplines of meditation, mental control, and transcendent focus allowed its inhabitants to master abilities that otherwise attracted the Psychneuein. Tizca's greatness was built not upon the eradication of psychic talent but upon its systematic cultivation and restraint.
-
-#### A King Fallen from the Stars
-
-Magnus arrived on Prospero like a meteor streaking across the night sky and striking near Tizca. Chronicles describe overwhelming psychic disturbances, terrifying and wondrous visions shared by the population, and the discovery of an uninjured child at the centre of the impact site. The signs were interpreted as announcing a transformation whose consequences would not be understood until many centuries later. Magnus was raised among Tizca's scholars and rapidly exceeded his teachers in psychic mastery, intellectual ability, and insight.
-
-The most important of these teachers was Amon, formerly among the greatest scholars of his people. Rather than resent being surpassed, Amon sought to teach Magnus wisdom and humility as well as knowledge, though he could ultimately set no limits upon his pupil. Magnus rose to the highest levels of Prosperine authority and reorganised its traditions into a powerful culture of scholarship and psychic endeavour. He founded the Five Prosperine Cults, raised Tizca's towers and pyramids to new heights, and presided over an extraordinary flourishing of learning. His people came to regard him as the Crimson King of an empire of dreams.
-
-#### The Emperor, Magnus, and the Gift of Salvation
-
-Magnus later claimed that he and the Emperor had communicated in the psychic realm long before their reunion on Prospero, perhaps even before Magnus was fully conscious, and that their understanding exceeded the bond between the Emperor and any other Primarch. Such communion was possible given their incomparable psychic gifts, though the extent of Magnus' claims is unproved. It also raises, without resolving, the possibility that Magnus was mistaken or deceived concerning some part of the relationship.
-
-By the time the Emperor came to Prospero, war and mutation had reduced the XV Legion to a scant few thousand active survivors, with many more in stasis or dead. The reunion between Magnus and his gene-sons was described as exceptionally profound, a psychic and emotional bond stronger than the ordinary relationship between Primarch and Legion. Yet the Flesh Change worsened after the reunion, as though contact with their sire had accelerated the final stage of the curse. Magnus devoted his formidable talents to finding a solution. He succeeded in halting the Legion's immediate destruction, but neither the precise mechanism nor its eventual price could be verified. The narrator suggests that he may have reached into knowledge or powers humanity was never meant to command, thereby placing his sons under a greater future threat.
-
-#### The New Sons of Prospero
-
-Magnus saved the Legion, but not all of its original members survived. Among the few never consigned to stasis, even fewer reportedly lived to see the rescue; surviving records also indicate an effective strength of approximately one thousand warriors after the cure, echoing the original muster on Terra. The cause and significance of that repeated number remain uncertain. Once the immediate crisis had passed, Magnus rebuilt the XV from within and without, adopting Prospero as its home world and transforming its structures, education, heraldry, battlefield practice, and even everyday speech.
-
-Magnus combined rigorous psychic cultivation with advanced physical and intellectual selection. He sought recruits of unusual intelligence and psychic aptitude rather than simply aggressive fighters, first among the brightest youths of Prospero and later from suitable candidates encountered during renewed campaigns. A few adult scholars and former disciples were also inducted despite their age, aided by Prosperine alchemy, physio-chemical enhancement, and Magnus' own biomantic abilities; such achievements would have been exceptional elsewhere. Amon, once Magnus' teacher, entered the Legion as a trusted disciple and central adviser, transmitting scholarship and methods that helped train the survivors and new initiates. Reborn and apparently free of the Flesh Change, the Thousand Sons returned to the Great Crusade.
-
-#### Visionaries, Scholars, and Conquerors
-
-Magnus believed the Great Crusade should ultimately elevate mankind, not merely conquer territory. His ideal was an enlightened human civilisation shaped by knowledge, reason, psychic understanding, and spiritual as well as intellectual advancement. The XV Legion consequently became an army of warrior-scholars, collecting manuscripts, artistic treasures, data-vaults, archaic technologies, and human or xenos lore during and beyond its wars of compliance. It undertook separate missions to worlds already conquered when their forgotten histories promised discoveries. Magnus even explored ancient Terran vaults alongside Perturabo of the Iron Warriors: different in temperament, the two shared a determination to uncover what could still be known.
-
-This avid pursuit of information frequently brought derision or hostility. The Thousand Sons sometimes abandoned apparently sound campaign priorities to investigate a relic or pursue a new clue, and many in the Imperium regarded their studies of alien and occult knowledge as dangerously close to the practices of the sorcerer kings of Old Night. Magnus hoped to counter this distrust through reason and proof, but the suspicion surrounding his Legion persisted even after its miraculous restoration.
-
-#### The Librarius Project
-
-One of Magnus' principal attempts to legitimise psychic power was his involvement in the Librarius Project. Sanctioned psykers had long served the Imperium in restricted roles, and individual psykers existed in other Legions, notably the Blood Angels and Night Lords, but no uniform system yet governed their battlefield use across the Legiones Astartes. The proposed Librarius combined controlled psychic warfare with the strengths of Space Marines, establishing formal training, boundaries, and a common discipline. Magnus did not originate the scheme, but became its most important architect and advocate, deliberately grounding its public teaching in a mixture of Prosperine, Terran, Baalite, and Emperor-sanctioned traditions rather than presenting it as exclusively Prosperine practice.
-
-His advocacy helped persuade several brother Primarchs and contributed to the Emperor's approval of the project. Psykers from other Legions received adapted training from the Thousand Sons, returned to their own formations, and established their new Librarius traditions. The Thousand Sons shared only some of the mysteries of their arts; their deepest doctrines remained the preserve of Prosperine masters. For a time, however, the experiment appeared to bring the XV closer to acceptance within the wider Imperium.
-
-#### The Five Fold Cults: Power, Function, and Philosophy
-
-The Five Fold Cults were the central disciplines of the renewed Thousand Sons. Each developed a particular form of psychic mastery, and each psychically capable Legionary belonged to the Cult whose nature best matched his principal gift. Initiates progressed through elaborate degrees of instruction toward the rank of Magister Templi, while Magnus stood above the five as their ultimate arch-magus. The system was more than a division into battlefield specialties: it linked training, temperament, scholarship, leadership, and the ways in which each warrior understood psychic power.
-
-Pavoni — Biomancers who manipulated the relationship between the Warp and living flesh. They could harden and reshape bodies, boil an enemy's blood, or mend bone and tissue. Associated with the passions and living spirit of the Legion, their adepts were often influential in doctrine, belief, and oratory.
-
-Raptora — Masters of psychokinesis and the direct manipulation of physical forces, including gravity. They erected barriers of invisible energy, crushed armour and machinery with the mind, and hurled debris against enemies. Their cult also produced rigorous scholars and theorists distinguished by detached, precise reasoning.
-
-Corvidae — Seers and interpreters of time, consequence, and possible futures. They claimed to discern the past in fleeting traces and to glimpse distant outcomes or influence the passage from one possibility to another. Their talents made them particularly valuable as strategists. Ahzek Ahriman, Chief Librarian and a central leader at the dawn of the Heresy, was a Magister Templi of the Corvidae.
-
-Athanean — Telepaths who specialised in the manipulation and transmission of thought. They linked the minds of dispersed warriors, coordinated orders and intent without ordinary speech, and helped the Legion act with extraordinary unity. Their intimacy with others' minds often inclined them toward asceticism and isolation; they also served as envoys to other Imperial Legions and institutions.
-
-Pyrae — Specialists in the creation and control of flame, capable of generating firestorms and intense heat sufficient to reduce metal to slag. More openly destructive and bellicose than the other Cults, they embodied the Thousand Sons' martial fervour and the dangerous pride that so often accompanied their command of power.
-
-#### An Uneasy Peace Before the Fall
-
-Magnus' cure, the rebirth of the Legion, the spread of the five Cults, and the Librarius Project appeared for a time to have brought the Thousand Sons a measure of stability and greater acceptance. Their military achievements and knowledge expanded, while their founder sought an ideal for humanity beyond endless conquest. Yet the threat underlying their history had not disappeared: the true origin and price of the Flesh Change's cessation remained unknown, their most powerful teachings were guarded from outsiders, and their claims to exceptional wisdom often increased the mistrust they intended to dispel. This period ended in an uneasy peace between the Thousand Sons, their own nature, and the Imperium they served, and such peace would not endure.
-
-### Burning of Prospero
-
-Full campaign chronology: [The Council of Nikaea and Burning of Prospero](../common_info/burning_of_prospero.md).
-
-- Leman Russ and the Space Wolves attacked Magnus and the Thousand Sons after Horus manipulated the confrontation, inflicting heavy casualties.
-
-### Aftermath of Prospero
-
-Despite reaching an estimated strength of 80,000–85,000 Legionaries, the Thousand Sons remained among the smallest of the Legiones Astartes. Their fleet reflected this limited manpower, comprising approximately 40 capital ships and 120 smaller vessels. Its most powerful warship was the Photep, Magnus the Red's heavily modified Gloriana-class flagship, believed to incorporate unique psychic weapons and defensive systems designed by the Primarch himself.
-
-Following the Council of Nikaea, the Thousand Sons increasingly isolated themselves from the wider Great Crusade. Although they continued conducting successful campaigns in the Emperor's name, they avoided prolonged cooperation with other Imperial forces and rarely ventured far from Prospero. Consequently, much of the Legion remained within reach when Magnus recalled his sons before the arrival of the Space Wolves. Nevertheless, some formations undoubtedly remained scattered among distant Expeditionary fleets, either unable to return in time or unaware of the summons.
-
-The Burning of Prospero nearly annihilated the XV Legion, with official Imperial estimates placing the number of survivors from the planetary assault as low as 1,000 warriors. Several thousand additional Legionaries may have remained off-world, although many were subsequently hunted down or disappeared without explanation. By conventional military calculations, the Thousand Sons should have ceased to exist as a significant fighting force.
-
-Yet during the Horus Heresy, the Thousand Sons reappeared in substantial numbers, now fighting alongside the Traitor Legions. Their unexpected resurgence could not be adequately explained by the known survivors or the Legion's historically limited recruitment capabilities. Some accounts suggest that the remnants escaped into the Empyrean, where the passage of time and the laws of reality differ from those of the material universe, allowing them to recover their strength through unknown means.
-
-More disturbing theories propose that the warriors who returned were not necessarily the original survivors of Prospero, but manifestations or echoes of the dead, brought back through the incomprehensible powers of the Warp. No reliable evidence establishes their true fate. Regardless of whether the Thousand Sons survived, were transformed, or returned as something altogether different, the Legion that should have perished on Prospero instead emerged as a formidable force during the Age of Darkness.
-
-- After the destruction of Prospero, the Thousand Sons were believed to be largely inactive, with their overall allegiance uncertain in an early-Heresy strategic account. The Alpha Legion was assigned to disrupt surviving formations.
-
-### Fragmented Legion Operations [007–010.M31]
-
-The Thousand Sons largely disappeared from Imperial knowledge during this period. Unconfirmed reports placed small groups at Prism, Chbal, Logan's World, and Yamnan, sometimes fighting for opposing sides or alongside Blackshields. Their actual loyalties and activities remain uncertain.
-
-The reports of isolated Thousand Sons formations at Prism, Chbal, Logan's World and Yamnan are explicitly unconfirmed; records suggest units of uncertain allegiance operating far from Prospero.
-
-### Kamiti Sona [010.M31]
-
-Another incident occurred in 010.M31, when Ahzek Ahriman of the Thousand Sons infiltrated the psychic prison of Kamiti Sona, seeking an inmate whose identity and importance were known only to his Corvidae Occult. Several prominent Sisters of Silence were killed during the breach, disrupting the facility's psychic suppression systems. Hundreds of imprisoned psykers suddenly regained their abilities, allowing Warp entities to manifest through the chaos. Only the intervention of Space Wolves forces and a Knights Errant Librarian, both apparently pursuing Ahriman, prevented the catastrophe from spreading. The subsequent fate of the prison and its inmates was sealed.
-
-## Character Candidates
-
-## Reading List
 - [ ] 12. A Thousand Sons
 - [ ] 15. Prospero Burns
 - [ ] 16.5. Rebirth (Age of Darkness)

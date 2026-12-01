@@ -1,64 +1,22 @@
 # Iron Hands
-Renowned for their pride, cold-hearted brutality and remorselessness in the battle, the Iron Hands were among the most powerful and famed Legions of the Great Crusade. They were the hammer that had shattered countless foes of the Emperor’s quest to liberate Mankind from the darkness of Old Night. Their Primarch was Ferrus Manus, a bellicose and uncompromising warlord and peerless weapon-smith, from whom the Xth Legion took their name and whose command was to them inviolate law. Caught up in the machinations of the Warmaster’s treachery, they were undone by their own hubris and the blade of the Traitors, and paid a heavy price in the brutal slaying of their Primarch and the near-crippling of their strength. Though left a shattered Legion, the cold fury of the Iron Hands’ bitter vengeance would afterwards be writ across the stars.  
+Renowned for their pride, cold-hearted brutality and remorselessness in the battle, the Iron Hands were among the most powerful and famed Legions of the Great Crusade. They were the hammer that had shattered countless foes of the Emperor’s quest to liberate Mankind from the darkness of Old Night. Their Primarch was Ferrus Manus, a bellicose and uncompromising warlord and peerless weapon-smith, from whom the Xth Legion took their name and whose command was to them inviolate law. Caught up in the machinations of the Warmaster’s treachery, they were undone by their own hubris and the blade of the Traitors, and paid a heavy price in the brutal slaying of their Primarch and the near-crippling of their strength. Though left a shattered Legion, the cold fury of the Iron Hands’ bitter vengeance would afterwards be writ across the stars.
 
-## Legion Structure
-The Iron Hands legion was a highly structured military force, with numerous tactical and strategic divisions of power and organisation within its ranks. The Legion was deliberately composed from a series of interlocking components, each with its own specialisation, duties and chain of command, beholden only to itself and immediate superiors. Each of these components, be they Legionary squad, armoured vehicle squadron or support elements, came together first as companies. Each company was a part of a larger grouping with its own independent command, support, logistical network, armoury and ships. These formations were referred to as Orders and were superficially equivalent to a specialized battalion in general Legiones Astartes terms, but far more concrete in makeup and isolated in operation. In battle each Order was given a specific task which it was expected to fulfil without needing assistance and succeed it would at any cost. Orders were often formed from large single Clan grouping, and sometimes units from different clans fought together within them, often as rivals for glory and achievement.  
+## 1. Legion Chronicles
 
-Clans were notionally the Iron Hands’ equivalent of the chapters of other Legions, but were in practice of distinct character, being patterned to a larger extent on the Medusal feudal system and were linked to planet’s nomadic barbarian populations as recruiting bases. These Clans were in fact ‘pocket Legions’, fully self-sufficient and self-supplied, and each had a single Chieftain or Iron Lord to rule them by Primarch-given right.  
+### 1.1. Origins of the Legiones Astartes
 
-The level of integration and strength the Iron Hands Legion’s system manifested was extraordinary if somewhat inflexible. Whether deployed as a single company or a full Legion in scale, it was a crushing leviathan when in action; extraordinarily difficult to stop, but also at times brutally intractable and slow to change course through its single-minded pursuit of its starting objectives. This was Ferrus Manus’ deliberate intention, and as part of that design he invested authority and initiative with the few, not the many.  
+The first warriors of the Legiones Astartes went to war in grey armour, unadorned save for the Emperor's thunder strike symbol. The armour they wore was not new, but the same partially powered armour that had evolved o n Old Earth and was worn by the elite of both the Emperor's armies and the techno-barbarian tribes that had fought against him. 
 
-Within the Iron Hands Legion, command carried with in the power of both life and death; Each Shield-Centurion was empowered to enact at will both reward and preferment, as well as immediate punishment - including execution, over any Legionary beneath, without any recourse, hearing or trial. Likewise, at the higher echelons of the Legion, an Iron-Captain had the same rights over their War Leaders and other subordinate officers within their Order, and the ranks beneath them, Iron-Lord over Iron-Captains in their Clan, and so on.  
+Some of this 'Thunder Armour', first named for the Thunder Regiments that were the Legions forebears, was newly forged, but the Emperor's warsmiths also took or cannibalised many suits from the armouries and corpses of conquered foes. As if to mark a break from the wars of the past the armour was cast in storm cloud grey, and bore only the thunderbolt and lightning marks of Imperial unity.
 
-Clan is commanded by the Iron Lord with retinue of Iron-Captains;  
-Iron-Captain commands the Order with his War Leaders;  
-War Leader is basically a Company Captain, Company is divided into Squads, each led by Shield-Centurion.  
+Over time Legions gained their own marks of distinction and character, and names — Emperor-given in some cases — came to replace numbers, with many Space Marine companies seeking to single themselves out from their brother Legions. Battle honours were accumulated and the effect of each Legion’s character worked upon them, so that as the Legions expanded to conquer the galaxy, storm cloud grey became granite, silver, viridian, iron, sable, gold, ocean, ash or ice, and by the time of the Triumph at Ullanor, the grey Legions of unity were gone, lost to history.
 
-The Iron Hands Legion known to maintain a particularly extensive and sophisticated arsenal of war engines - tanks, armoured vehicles and Dreadnoughts - the equal of any Legion save perhaps for Perturabo’s IV. Thanks to long-standing ties with the Mechanicum and the technological aptitude displayed by many in their ranks, they possessed access to numerous cybernetic implant systems seldom seen outside the Machine Cult, and they were also able to widely reproduce and maintain large stockpiles of grav-weapons, conversion beams and laser-destroyer systems, and other arcane and esoteric machines of death. This range of materiel extended both to extensive numbers of servitors, and advanced super-heavy tanks like Fellblade. In addition, battle-automata and troops from the Mechanicum were preferred by the Iron Hands Legion for strategic support when available as the Legion was largely dismissive of most Imperial Army units as unfit for frontline work. It is also worthy of note that the Iron Hands Legion and its master Ferrus Manus was at the forefront of the introduction of a number of weapons systems and armour patterns, such as Stormbreaker pattern thunder hammer and Indomitus Terminator Armor.  
-The strength of the Iron Hands pseudo-feudal system of organisation created a highly disciplined and motivated force which both despised and punished failure and weakness, and rewarded and glorified strength, accomplishment and success. The most competent and strong-willed rose quickly within the ranks, others quickly weeded out. It also had the effect of not inconsiderable friction and direct competition between the Clans, both to attain glory and praise in their Primarch’s eyes and to outdo each other in battle. The most successful Clans were favoured by their Primarch with a greater proportion of recruits and resources. For the rest the message was clear - it was a matter of the survival of the fittest; adapt, grow strong, overcome - or fail and wither to destruction.  
-
-At the outset of the Horus Heresy, the Iron Hands Legion is commonly estimated to have had an operational strength just in excess of 113 000 Legiones Astartes, with a huge operating reserve of wargear and supplies, and a diverse fleet with several capital ships. This placed the Iron Hands within the mid-tier of Legion strengths recorded at this date by their numbers alone.  
-
-### The Keys of Hel
-The Iron Hands’ obsession with strength and elimination of weakness led them to revere the machine and distrust the failings inherent in flesh. To them their Emperor-augmented bodies were neither more nor less than a living machine of blood and gristle made for war, a machine which could be repaired and improved upon as opportunity allowed and need commanded.  
-
-The Legion favoured cybernetic replacements, allowing for fallen or injured Astartes to get back in the fight with frightening speed. As a result no Iron Hands who had served in battle for any length of time was wholly without augmentation, and such implants were marks of honour, and often improved and augmented away from the battle’s pressing need. Some of the most veteran among the Iron Hands went so far that they were little more than machines cradling shreds of their former humanity. To be interred within a Dreadnought body and therefore be allowed to fight for their Primarch and the great cause of unifying humanity forever was the highest honour any could aspire to.  
-
-But there were limits to what even Ferrus Manus would countenance and certain mysteries of cybermancy such as true rites of cybernetic resurrection remained prescribed as nightmare sciences of the Dark Age of Technology. Such elements [for example, Agesine Protocols, the Eight Sleepers, Sarcosan Formulae], during the Great Crusade, were seized and suppressed by their Primarch’s order, being put beyond reach but not destroyed.  
-
-After the death of Ferrus Manus, however, some saw virtue in what had once been forbidden and, it is said, turned the Keys of Hel.  
-
-## Legion Stratagems
-Observed Strategic Tendencies: Armoured and high-intensity Warfare, Line Breaker Attacks, Planetary Pacification and Suppression Campaigns, Anti-material Operations.  
-
-Domains: Medusa, sixteen other systems, numerous independently operated outpost way-stations and holdfasts established - full number and position remains unknown.  
-
-## Legion Armory
-
-## Legion Heraldry and Colors
-
-## Legion Warriors
-
-Morkarch was an Iron Hands survivor of the Isstvan V Dropsite Massacre, one of the few warriors of Clan Vurgaan to escape after being outflanked by World Eaters and Death Guard forces. He joined Raven Guard survivors and escaped aboard their Stormbird before leaving the system on the Iron Hands strike cruiser Sisypheum.
-
-Morkarch subsequently fought alongside Iron Hands, Raven Guard, and Salamanders survivors, hunting Traitor scouting vessels along the southern reaches of Segmentum Obscurus. His force eventually established contact with other Shattered Legion groups, coordinating a campaign of vengeance spanning half the galaxy.
-
-Morkarch was killed during an operation against the Mechanicum world of Cavor Sarta, destroyed by an unfamiliar war machine created by the Traitor Mechanicum in captured forge facilities.
-
-He retained his Mk III power armour from Isstvan V, although his destroyed left arm had been replaced with Mk IV components. This technically difficult modification required the expertise of Iron Hands Techmarines because the two armour marks were normally incompatible.
-
-The Medusan Immortals were Iron Hands warriors who had suffered defeat and been saved from death, only to be sent back into battle to redeem their failures. Their numbers increased dramatically after Isstvan V, when the Legion lost Ferrus Manus and much of its leadership. Unlike traditional Immortals, those of Clan Morragul retained their clan affiliation and fought alongside their brothers, seeking redemption through service.
-
-During the assault on Tredecimmia, one such Immortal participated in a heavy assault aboard a Mastodon transport, tasked with breaking through World Eaters auxiliary lines before the XII Legion could counterattack. He bore extensive cybernetic modifications, unusual shoulder armour reinforcement studs, and the red talon insignia of Clan Morragul, marking a significant departure from the traditional practice of stripping Immortals of their clan heraldry.
-
-## Legion Chronicles
-
-### Unification Wars
+### 1.2. Unification Wars
 The martial history of the Xth Legion is a relatively well-documented one, about which a great deal still survives on record to the present. Alongside the other proto-Legions created during the latter days of the Unification Wars on Ancient Terra, they were prepared and armed in preparation for the great work ahead, and their initial outfitting and organisation followed closely to the standard patterns set of the Legiones Astartes at the start of the Great Crusade.  
 
 Their recruitment base is noted as being relatively widespread, with elements drawn from all over Ancient Terra, both from areas of longstanding Imperial support, such as the Qavinite Place cities, and from former enemy blocs such as Solus Stellax. In particular, the warlike culture and renowned brutality of the population of Old Albia, which supplied substantial numbers of recruits for the Xth, had a great deal to do with Legion’s early character, lending them a fierce pride in a warrior ancestry that predated the Legion’s founding.  
 
-### Great Crusade
+### 1.3. Great Crusade
 Its first individual battle honours are recorded in the wider Sol system against the mutant ‘Scythers’ of the deep-orbiting Mican Aggregation and the extermination of the xenos Lyasx enclave hidden beneath the ice of Oberath. The Xth proved itself to be a remorseless and fiercely disciplined attacking force, fully capable of operating with remarkable coordination and tightly focused wrath to achieve tactical and strategic aims.  
 
 [During the battle of Planet 02-34] The massed forces of Xth Legion, under the generalship of their Lord Commander Amadeus DuCaine, formulated a plan of attack which owed much of the feared and pitiless battle-craft of Old Albia: a tactic known as the Hammer and the Storm. After forcing a landing via the brute power of their ships from orbit, DuCaine ordered the Urshan soldiery to make planetfall in full strength. In this they had ‘raised the storm’ - the Orks, bestirred in their millions by the attack from above and, ever-warlike, poured from their warrens to attack the invaders. Within hours the plain was a bloodbath of shot and shell, mangled machinery and bomb craters swollen with broken bodies, both human and Ork. DuCaine waited until he was sure the bulk of the Ork forces were fully committed - swarming like a tide of black ants in numbers large enough to be visible from orbit like a spreading stain - before answering with the might of his Legion. They would be the hammer. The Xth deployed in full armored might in a single massed spearhead, comprised in the main of heavy Malcador, Mauler and Land Raider tanks. In the shadow of these armored giants, the Legion’s squads and dreadnoughts formed in close and disciplined ranks. Moving forward as a single, slow-moving mass, lashing out the relentless torrent of firepower, the Legion went on in unison like some immense harvesting machine, destroying everything in their path.  
@@ -67,7 +25,7 @@ After days of near-continuous fighting, the waves of the alien assault grew fewe
 
 The Xth developing strategies were studied and indeed copied by several other Legions, such as the IVth and XIIIth in the campaign against the Krooked Klaw Orks and thereafter. Very quickly, with its victories and developing tactics, the Xth Legion was forging an identity for itself in battle, and a name ‘storm walkers’ had been coined for them by the Urhsan who had come to view them with an almost superstitious awe.  
 
-### Rediscovery of Ferrus Manus
+### 1.4. Rediscovery of Ferrus Manus
 In a short span of years after the sundering of the Krooked-Klaw empire, news came that the Xth Legion Primarch was found on a cold, merciless world named Medusa. The Primarch of the Iron Hands, who had taken unto himself the name of Ferrus Manus, was among the first of the Emperor’s lost sons to be discovered and, like Horus and Russ before him, had risen to become a warlord in his own right on the world on which he had been cast.  
 
 Medusa was a cold, barren realm, driven for countless generations to incessant warfare through privation and hardship, but like much of Old Terra before the ascension of the Emperor, while its culture had regressed into barbarity and darkness, it had maintained a great deal of mechanical and technological lore. So it was that Ferrus Manus’ transition from planetary warlord to general of the Great Crusade was a swift one, aided by his evident hunger for the task set before him and the uncompromising intelligence and diligent application of his greater calling he displayed.  
@@ -78,41 +36,41 @@ From the beginning, it was clear Ferrus Manus would prove a harsh but constant o
 
 Building on the talents and tactics of the Xth Legion had already displayed, Ferrus Manus and the Iron Hands excelled at high-intensity warfare both against technologically advanced opponents and xenos species such as the Orks. As a consequence of this, the Legion’s common opponents in battle often included intransigent human factions who actively resisted unification and had retained some fragment of the technological might of the lost Dark Age of Technology. In such conflicts it was common,  due the strategic necessity, for the Iron Hands to fight closely alongside elements of the Mechanicum and the Titan Legions, with whom a cultural relationship inherited from Medusa was shared, and over the years of battle these ties and allegiance grew.
 
-#### The Medusan Inheritance
+#### 1.4.1. The Medusan Inheritance
 
-##### Ferrus Manus — The Medusan Inheritance
+##### 1.4.1.1. Ferrus Manus — The Medusan Inheritance
 
 Medusa, the rise of the Gorgon and the forging of the Iron Hands
 
-##### Medusa: The Ruins of Ancient Power
+##### 1.4.1.2. Medusa: The Ruins of Ancient Power
 
 Medusa, the fourth planet of the Sthenelus system in the outer Segmentum Obscurus, was a cold, barely habitable world several times larger than Terra. During the Dark Age of Technology, its mineral wealth had made it a place of considerable importance, remembered by both Mars and Old Earth even after the Age of Strife. Ancient machines had mined its rare ores, while the colossal Telstarax orbital ring transported its resources into space. When a Mechanicum Warp-runner rediscovered Medusa more than a year ahead of the main expeditionary fleets, it encountered a devastated system littered with wrecked ships, shattered planetoids, dust and still-active ancient defences. The ruined Telstarax hung above a surface scarred by exhausted mines, immense craters and near-constant tectonic upheaval. Yet amid the desolation, the vessel detected functioning reactors, vast mobile machines and scattered human survivors. Most importantly, it discovered a Primarch.
 
-##### The Techno-Barbarian Clans
+##### 1.4.1.3. The Techno-Barbarian Clans
 
 The origins of Medusa’s inhabitants are uncertain. Genetic evidence suggests that several distinct populations survived there, including possible descendants of Dark Age settlers, shipwrecked crews and pre-Navigator Mechanicum expeditions launched during the Age of Strife. The hostile climate, unstable geology and scarcity of native life forced them into a nomadic existence, as entire mountain ranges and seas could change within a season. Their society retained fragments of the Machine Cult and uneven knowledge of weapons, cybernetics and engineering, but little of its former civilisation. The largest clans lived aboard enormous fortified land-crawlers derived partly from ancient mining and harvesting STC designs, sending out raiders and foragers to seize resources and wage perpetual war against their neighbours. Survival depended on strength, and slavery and killing were commonplace. Although historians compared Medusa to Vulkan’s home world of Nocturne, their societies were profoundly different despite their similarly harsh environments.
 
-##### The Gorgon and the Wyrm Asirnoth
+##### 1.4.1.4. The Gorgon and the Wyrm Asirnoth
 
 Ferrus Manus rarely spoke of his formative years, and much of what is known comes from Medusan folklore rather than reliable records. According to those traditions, his arrival shattered Karaashi, the Pinnacle of Black Ice, in the northern polar regions, far from the inhabited clan territories. These forbidden lands were believed to harbour restless dead and ancient iron-skinned monsters. Legends describe the young Primarch wandering the north, overcoming storm giants and destroying monstrous machines left buried beneath the ice. The most famous account concerns Asirnoth, a seemingly deathless great wyrm whose quicksilver-like skin permanently coated the Primarch’s hands and forearms during its death throes, giving rise to his common name, Ferrus Manus.
 
-##### Warlord, Inventor and Teacher
+##### 1.4.1.5. Warlord, Inventor and Teacher
 
 Known as the Gorgon, Ferrus emerged from the forbidden regions and imposed his authority upon the scattered clans. The Medusans regarded him as a living god, but he neither demanded nor encouraged worship; obedience was what mattered, and resistance was crushed. Unlike a ruler seeking to civilise his subjects through peace, Ferrus deliberately allowed inter-clan warfare to continue. He exchanged his inventions with the Iron-Fathers, the priest-shamans responsible for the clans’ spiritual and technological needs, in return for the ancient knowledge they had preserved. His teachings enabled the clans to manufacture superior weapons and stronger machines, intensifying their struggle to survive. He also led their bravest warriors into sealed underground vaults and buried fragments of ancient machine-works in search of metal and salvage. There they confronted degenerate mutants, decaying cyborgs and surviving engines of forgotten ages. By the Emperor’s arrival, Ferrus had become Medusa’s warlord, sage and demigod. Tradition holds that he was expecting the Emperor and already suspected the purpose for which he had been created.
 
-##### Forging the Iron Hands
+##### 1.4.1.6. Forging the Iron Hands
 
 Upon assuming command of the Terran-founded X Legion, Ferrus established Medusa as its principal base and forcibly merged the Legion with the native clan society. Chapters became Clans, and Terran Space Marines displaced the existing secular and spiritual leaders through force. The Iron Hands thus became the dominant Medusan caste, while the population’s traditional struggle acquired a new purpose: proving that its children deserved a place in the Legion. Imperial Compliance did not end hardship, conflict or superstition, because Ferrus intended these conditions to eliminate the weak and produce physically resilient, warlike and psychologically suitable recruits. To compensate for Medusa’s small population, he imposed a perpetual tithe of strong adolescent males on resistant human worlds conquered by the Iron Hands. Selected by itinerant Mechanicum priests, these youths were sent to Medusa to live among the clans, survive their trials and potentially become Legion aspirants upon reaching maturity. In this way, the Gorgon ensured that the ruthless survival culture of his adopted world would shape successive generations of the X Legion.
 
-### Later Great Crusade
+### 1.5. Later Great Crusade
 As the years passed, Iron Hands also gained an increasingly belligerent reputation with their fellow Legions as lacking both patience with others and subtlety of action, both in the person of their Primarch and the character of the Legion’s rank and file. Iron Hands’ ruthlessness in battle and their seemingly callous indifference to the price of victory made them conquerors, not liberators. It is also consequently true that Ferrus Manus and his Legion cared little for the minutiae of the Great Crusade, they saw their task as a clear one: to expand the borders of the Imperium and destroy its enemies. When once asked about his Legion’s role in the Great Crusade, Ferrus Manus said: “Make war and move on, and again, and again, until nothing breathes which stands against us. Everything else is sophistry and pretty lies.”  
 
 As the Great Crusade progressed, the Iron Hands Legion was in constant service at the front line of expansion, both at the head of its own battle groups, compliance and extermination taskforces, and wielded as a part of larger Expeditionary fleets, fighting alongside other Legions where needed. After more than a century under its Primarch’s command, the victories of the Iron Hands could not easily be counted and, indeed, it is believed many of its battles went unrecorded, as the Legion itself became increasingly insular in many ways, and uninterested in sharing the details of its independent operations in anything but the most perfunctory way. To the wider Imperium it presented a cold, brutal façade; the Legion as a calculating, prideful and powerful engine of war that did not stoop to deal with petty concerns or affairs of state. Such secrets the Iron Hands Legion did keep, it kept well.  
 
-### Dawn of Heresy
+### 1.6. Dawn of Heresy
 Iron Hands’ fleet was badly injured by the Emperor’s Children treachery, but whose Primarch, Ferrus Manus, was also proceeding to the Istvaan System at best speed with the warriors of his chosen Avernii clan. At the time of events on Istvaan III were taking place, the major part of the Legion was under the direct command of their Primarch, forming a 52nd Expeditionary Fleet.
 
-### Istvaan V
+### 1.7. Istvaan V
 For Ferrus Manus, the absence of the Traitor Legions’ fleets in the Istvaan system was not so much a cause of suspicion as it was an opportunity that should not be wasted. Through the bungled attempt of Fulgrim and his Emperor’s Children to sway Manus to the Traitor’s cause and the flight of the ‘Eisenstein’ escaping the betrayal at Istvaan III, the Imperium had been made aware of the Warmaster’s plot long before the arch-traitor had been ready, and to the grim mind of the master of Iron Hands, it was an error for which the enemy would be made to pay.  
 
 The decision for immediate and all-out attack upon the Traitors positions on the planet was taken by Ferrus Manus. As senior battle-leader among his fellow brothers, the darkly aggrieved master of the Iron Hands would brook no delay. Some surviving reports make note of the Ferrus Manus overriding Vulkan’s counsel of caution to await the bulk of the Loyalists before mounting the attack, and taking Corax’s silence for agreement. His warlike intelligence formulating a hundred possible scenarios of attack and defence already, then refining them further as the data from Ad Temperesta intelligence had been received.  
@@ -139,15 +97,15 @@ It is known that some Clans re-organised a council of Iron-Fathers on Medusa to 
 
 - Ferrus Manus' death at Isstvan V left the Iron Hands fragmented into scattered forces. Survivors under Autek Mor launched independent retaliatory actions, while detachments following Shadrak Meduson gradually joined a loosely coordinated resistance.
 
-### Scouring of the Cyclops Cluster [006–007.M31]
+### 1.8. Scouring of the Cyclops Cluster [006–007.M31]
 
 - The Death Guard fleet assaulting Dominica Minor included the captured Iron Hands battle barge *Winter's Oath*.
 
-### Retaliation at Gethsamaine [after 007.M31]
+### 1.9. Retaliation at Gethsamaine [after 007.M31]
 
 - Autek Mor and Clan Morragul arrived aboard *Red Talon*, destroyed orbital defences, executed collaborators, devastated industrial infrastructure and planted atomic devices beneath five major cities on the traitor-held world.
 
-### Assault on Bodt [008.M31]
+### 1.10. Assault on Bodt [008.M31]
 
 Autek Mor was a Terran-born Iron Hands warlord and Iron-Father of Clan Morragul, a formation composed largely of outcasts and warriors who struggled to conform to the Legion's rigid traditions. Having earned command by killing his clan's previous leader, Mor remained an outsider even under Ferrus Manus. His clan was held in orbital reserve during the Isstvan V Dropsite Massacre, sparing most of his warriors from the initial slaughter. Arriving aboard his flagship, the Red Talon, Mor discovered the Loyalist fleet in ruins and learned of Ferrus Manus' death. Despite attempting to break through the Traitor blockade, he was ultimately forced to withdraw with his surviving ships.
 
@@ -189,7 +147,7 @@ The destruction of Bodt in 008.M31 left the World Eaters' recruitment world a vo
 
 Although Mor had already guaranteed Bodt's destruction by redirecting its moon, he risked thousands of warriors to recover a mysterious stasis casket bearing the insignia of the Emperor's Terran gene-wrights. Its contents remain unknown, but some historians speculate that Mor intended to use forbidden genetic technology to transform or expand Clan Morragul beyond the established limitations of the Legiones Astartes. His true ambitions remain uncertain, reinforcing his reputation as a ruthless warlord whose power rested as much on dangerous secrets as on military strength.
 
-### Fragmented Legion Operations [007–010.M31]
+### 1.11. Fragmented Legion Operations [007–010.M31]
 
 The Iron Hands were shattered by the death of Ferrus Manus at Isstvan V. Their Legion fragmented into independent warfleets, many joining Shadrak Meduson's Shattered Legions or fighting under Autek Mor. Others pursued campaigns of vengeance against the Traitors at Gagia, Sacrissan, and Agromis.
 
@@ -205,18 +163,198 @@ The Shattered Legions depended heavily on strong commanders capable of uniting w
 
 Most Shattered Legion formations numbered several hundred Astartes, although some reached approximately 2,000 warriors, commonly drawn from three different Legions. Their organisation varied considerably, and isolation from regular supply lines forced them to rely on whatever equipment and specialist units they possessed, including formations such as Iron Hands Medusan Immortals or Salamanders Pyroclasts. This adaptability made their attacks difficult to predict, while combining different Legions' fighting doctrines often produced unusually effective battlefield tactics. Similar formations also emerged among the Traitors, including isolated detachments continuing earlier orders and disgraced warriors sent on near-suicidal missions against Loyalist survivors. Thus, both sides fielded independent, mixed-Legion forces throughout the Horus Heresy.
 
-### Battle of Perditus [009.M31]
+### 1.12. Battle of Perditus [009.M31]
 
 One notable confrontation was the Battle of Perditus in 009.M31, where the 98th Clan Company of the Iron Hands intercepted a Death Guard force led by its First Company near a forbidden Mechanicum research facility. The Death Guard sought an artefact believed capable of calming the Ruinstorm, whose power had engulfed the Ultima Segmentum less than two years earlier. The two Legions fought for more than a month before Lion El'Jonson intervened, ordering both forces to withdraw. According to Iron Hands accounts, the Dark Angels subsequently seized the artefact, considering it essential for navigating the Warp during the Ruinstorm.
 
-## Names
+### 1.13. Historical context and the wider war
+
+#### 1.13.1. The Age of Darkness — Dispersed Legions and Blackshields
+
+Many Space Marine detachments were consequently forced to fight independently, often without orders from their Primarchs. These small formations conducted raids, assassinations, and defensive campaigns that became known as the Shadow Wars.
+
+The Shattered Legions emerged from the survivors of Isstvan V. Iron Hands, Salamanders, and Raven Guard remnants combined into irregular forces. Shadrak Meduson of the Iron Hands united elements of all three Legions and led a destructive campaign of vengeance against Horus' forces.
+
+The Shattered Legions' campaign of vengeance gradually evolved into a brutal shadow war fought far behind enemy lines. Initially targeting communications, supply routes, and strategic installations, these scattered Astartes formations increasingly engaged one another in bitter battles driven by personal hatred and revenge.
+
+Their formations rarely exceeded a thousand warriors, generally operating from captured warships or small strike cruisers. Leadership depended heavily on powerful individuals capable of uniting warriors from different backgrounds, sometimes even from formerly hostile Legions.
+
+Other Blackshield groups were responsible for atrocities on an even greater scale. The Umbral Hundred devastated twelve systems in the Chonma Sector during 011.M31, while the Company of the Sundered established its own dominion at Boras Minor.
+
+A particularly mysterious category consisted of Space Marines who actively rebelled against their own Primarchs, abandoning their Legion's identity to fight their former brothers. Their numbers and origins remain largely unknown.
+
+#### 1.13.2. Dispersed Legion Forces [007–010.M31]
+
+Between 007.M31 and 010.M31, the Ruinstorm fragmented the Legiones Astartes across the galaxy. Although most Legions continued fighting under their Primarchs, countless detached formations lost contact with their commanders and were forced to operate independently, sometimes without knowing which side their Legion had joined.
+
+The Death Guard accompanied the main Traitor advance alongside the Sons of Horus. Their forces repeatedly clashed with Shadrak Meduson's raiders, who attacked Traitor positions and supply lines. Some Death Guard detachments deliberately committed atrocities against civilian worlds to lure isolated Loyalists into battle.
+
+The Salamanders suffered catastrophic losses at Isstvan V and believed Vulkan dead. Some survivors returned to Nocturne, while others fought alongside the Iron Hands and Raven Guard. The Legion would require generations to recover sufficiently for conventional campaigns.
+
+The Alpha Legion remained one of the most mysterious forces of the Heresy. Following Chondax, elements of the XXth Legion specialised in hunting Loyalist Shattered Legions through espionage, infiltration, and disinformation, undermining isolated Loyalist forces without relying primarily on direct confrontation.
+
+Together, these campaigns reveal a galaxy-wide war fought by fragmented Legions, where many Space Marines operated far beyond their Primarchs' immediate control, pursuing independent campaigns of survival, vengeance, and destruction.
+
+#### 1.13.3. Chronology of the Great Betrayal and Age of Darkness
+
+006.M31: The Isstvan V Dropsite Massacre. Eight Legions were ordered to crush Horus' rebellion, but four were secretly loyal to the Warmaster. The second wave betrayed the first, nearly annihilating the Iron Hands, Salamanders, and Raven Guard. Ferrus Manus was killed, while the other two Loyalist Primarchs were lost amid the slaughter.
+
+008.M31: The Destruction of Bodt. Autek Mor of the Iron Hands led an independent Loyalist force against the World Eaters' recruitment world. Following a brutal battle, he devastated its surface, permanently severing an important source of new World Eaters Legionaries.
+
+#### 1.13.4. The Imperium and the Warp
+
+Captain Morturg offered another possibility: Mortarion may eventually have regretted his decision and longed for the earlier Great Crusade, when he had fought alongside Ferrus Manus against humanity's enemies. Nevertheless, the chronicler questions whether such regrets could excuse the atrocities already committed by the Death Guard.
+
+## 2. Legion Structure
+
+The Iron Hands legion was a highly structured military force, with numerous tactical and strategic divisions of power and organisation within its ranks. The Legion was deliberately composed from a series of interlocking components, each with its own specialisation, duties and chain of command, beholden only to itself and immediate superiors. Each of these components, be they Legionary squad, armoured vehicle squadron or support elements, came together first as companies. Each company was a part of a larger grouping with its own independent command, support, logistical network, armoury and ships. These formations were referred to as Orders and were superficially equivalent to a specialized battalion in general Legiones Astartes terms, but far more concrete in makeup and isolated in operation. In battle each Order was given a specific task which it was expected to fulfil without needing assistance and succeed it would at any cost. Orders were often formed from large single Clan grouping, and sometimes units from different clans fought together within them, often as rivals for glory and achievement.  
+
+Clans were notionally the Iron Hands’ equivalent of the chapters of other Legions, but were in practice of distinct character, being patterned to a larger extent on the Medusal feudal system and were linked to planet’s nomadic barbarian populations as recruiting bases. These Clans were in fact ‘pocket Legions’, fully self-sufficient and self-supplied, and each had a single Chieftain or Iron Lord to rule them by Primarch-given right.  
+
+The level of integration and strength the Iron Hands Legion’s system manifested was extraordinary if somewhat inflexible. Whether deployed as a single company or a full Legion in scale, it was a crushing leviathan when in action; extraordinarily difficult to stop, but also at times brutally intractable and slow to change course through its single-minded pursuit of its starting objectives. This was Ferrus Manus’ deliberate intention, and as part of that design he invested authority and initiative with the few, not the many.  
+
+Within the Iron Hands Legion, command carried with in the power of both life and death; Each Shield-Centurion was empowered to enact at will both reward and preferment, as well as immediate punishment - including execution, over any Legionary beneath, without any recourse, hearing or trial. Likewise, at the higher echelons of the Legion, an Iron-Captain had the same rights over their War Leaders and other subordinate officers within their Order, and the ranks beneath them, Iron-Lord over Iron-Captains in their Clan, and so on.  
+
+Clan is commanded by the Iron Lord with retinue of Iron-Captains;  
+Iron-Captain commands the Order with his War Leaders;  
+War Leader is basically a Company Captain, Company is divided into Squads, each led by Shield-Centurion.  
+
+The Iron Hands Legion known to maintain a particularly extensive and sophisticated arsenal of war engines - tanks, armoured vehicles and Dreadnoughts - the equal of any Legion save perhaps for Perturabo’s IV. Thanks to long-standing ties with the Mechanicum and the technological aptitude displayed by many in their ranks, they possessed access to numerous cybernetic implant systems seldom seen outside the Machine Cult, and they were also able to widely reproduce and maintain large stockpiles of grav-weapons, conversion beams and laser-destroyer systems, and other arcane and esoteric machines of death. This range of materiel extended both to extensive numbers of servitors, and advanced super-heavy tanks like Fellblade. In addition, battle-automata and troops from the Mechanicum were preferred by the Iron Hands Legion for strategic support when available as the Legion was largely dismissive of most Imperial Army units as unfit for frontline work. It is also worthy of note that the Iron Hands Legion and its master Ferrus Manus was at the forefront of the introduction of a number of weapons systems and armour patterns, such as Stormbreaker pattern thunder hammer and Indomitus Terminator Armor.  
+The strength of the Iron Hands pseudo-feudal system of organisation created a highly disciplined and motivated force which both despised and punished failure and weakness, and rewarded and glorified strength, accomplishment and success. The most competent and strong-willed rose quickly within the ranks, others quickly weeded out. It also had the effect of not inconsiderable friction and direct competition between the Clans, both to attain glory and praise in their Primarch’s eyes and to outdo each other in battle. The most successful Clans were favoured by their Primarch with a greater proportion of recruits and resources. For the rest the message was clear - it was a matter of the survival of the fittest; adapt, grow strong, overcome - or fail and wither to destruction.  
+
+At the outset of the Horus Heresy, the Iron Hands Legion is commonly estimated to have had an operational strength just in excess of 113 000 Legiones Astartes, with a huge operating reserve of wargear and supplies, and a diverse fleet with several capital ships. This placed the Iron Hands within the mid-tier of Legion strengths recorded at this date by their numbers alone.  
+
+### 2.1. The Keys of Hel
+The Iron Hands’ obsession with strength and elimination of weakness led them to revere the machine and distrust the failings inherent in flesh. To them their Emperor-augmented bodies were neither more nor less than a living machine of blood and gristle made for war, a machine which could be repaired and improved upon as opportunity allowed and need commanded.  
+
+The Legion favoured cybernetic replacements, allowing for fallen or injured Astartes to get back in the fight with frightening speed. As a result no Iron Hands who had served in battle for any length of time was wholly without augmentation, and such implants were marks of honour, and often improved and augmented away from the battle’s pressing need. Some of the most veteran among the Iron Hands went so far that they were little more than machines cradling shreds of their former humanity. To be interred within a Dreadnought body and therefore be allowed to fight for their Primarch and the great cause of unifying humanity forever was the highest honour any could aspire to.  
+
+But there were limits to what even Ferrus Manus would countenance and certain mysteries of cybermancy such as true rites of cybernetic resurrection remained prescribed as nightmare sciences of the Dark Age of Technology. Such elements [for example, Agesine Protocols, the Eight Sleepers, Sarcosan Formulae], during the Great Crusade, were seized and suppressed by their Primarch’s order, being put beyond reach but not destroyed.  
+
+After the death of Ferrus Manus, however, some saw virtue in what had once been forbidden and, it is said, turned the Keys of Hel.
+
+### 2.2. Military doctrine and tactics
+
+Observed Strategic Tendencies: Armoured and high-intensity Warfare, Line Breaker Attacks, Planetary Pacification and Suppression Campaigns, Anti-material Operations.  
+
+Domains: Medusa, sixteen other systems, numerous independently operated outpost way-stations and holdfasts established - full number and position remains unknown.
+
+### 2.3. Great Crusade and early Heresy wargear
+
+Equipment reference for the Legiones Astartes during this period.
+
+#### 2.3.1. Ranged Weapons
+
+Archaeotech Pistol — Rare sidearms surviving from Old Night, prized for exceptional firepower and craftsmanship. Designs range from micro-atomic projectile weapons to exotic energy pistols drawing power from a planetary magnetosphere. Usually entrusted to Imperial agents and senior Legion warriors.
+
+Combi-bolter — Two standard bolters coupled to fire together. Developed for the Terminator armour project, this bulky but effective prototype became increasingly widespread by the Heresy.
+
+Conversion Beam Weapons — Ancient energy weapons that induce subatomic implosion, increasing in power with distance until the beam becomes unstable. Their complexity, calibration and reactor demands restrict them chiefly to siege and starship-breaching specialists such as Techmarines and Mechanicum Destructors. Heavy versions can equip suitably powered vehicles, including Contemptor Dreadnoughts.
+
+Graviton Weapons — Poorly understood relics that manipulate gravity to incapacitate enemies and damage machinery. Especially useful aboard starships or in zero gravity, where avoiding secondary explosions is valuable. Powerful settings can injure even armoured targets. Graviton guns and cannons are variants of this family.
+
+Grenade Harness — An auxiliary fragmentation weapon mounted on Terminator armour, intended to disrupt enemies as the wearer charges into close combat.
+
+Needle Pistol — A silent, sophisticated assassin’s sidearm favoured by the Terran Courts before Unification. The finest examples combine a subtle laser strike with a venomous projectile, allowing them to threaten exceptionally resilient targets.
+
+Phosphex Bombs & Medusa Shells — A rare, corrosive incendiary substance that produces a white-green, movement-seeking flame in contact with air. It attacks flesh and metal, is notoriously difficult to extinguish and leaves severe contamination. Issued as bombs and heavy artillery shells, phosphex remained a weapon of last resort.
+
+Plasma Weaponry (Crusade Era) — The early Imperium possessed more sophisticated plasma technology than later ages, although it remained hazardous. Rare variants included the Plasma Blaster, Phased-Plasma Fusil and Executioner Cannon, all destined to become virtually unknown in later millennia.
+
+Rad Grenades & Rad Missiles — Specialised radiological weapons, normally reserved for dangerous xenoforms. Their radiation and contamination weaken survivors as well as killing outright. Rad missiles originated in the gene-war anarchy of Old Night.
+
+Breacher Charge — A powerful, cumbersome siege explosive used at close quarters to destroy armoured emplacements, fortifications and barricades.
+
+Reaper Autocannon — A compact, rapid-firing support weapon developed for Tactical Dreadnought Armour. Its substantial recoil requires the stabilising mass and strength of a Terminator suit.
+
+Rotor Cannon — A motor-driven, multi-barrelled stub weapon favoured by the Imperial Army and adopted by some Legions. Its projectiles are less powerful than bolts, but its immense volume of fire suits lightly armoured hordes and fleshy xenoforms. The prototype assault cannon represents a more powerful development of this principle.
+
+Shroud Bombs — Canisters that generate dense grey smoke and electromagnetic interference, concealing troops from both visual observation and electronic sensors.
+
+Volkite Weapons — Powerful heat-ray weapons dating to the Age of Strife. They burn organic matter with violent secondary effects and deliver exceptional lethality for their size. Difficult production and the Crusade’s growing demands led to their replacement by the more practical Terran bolter; by the Heresy, volkites were largely confined to specialised units. Variants include the Serpenta, Charger, Caliver and Culverin.
+
+#### 2.3.2. Special-Issue Bolter Munitions
+
+Tempest Bolt Shells — Fragmentation ammunition that showers targets with shrapnel at the expense of effective range.
+
+Kraken Bolt Shells — Enhanced adamantine-core ammunition with superior penetration and range, used by Seeker squads. Its production cost prevents general issue.
+
+Scorpius Bolt Shells — Rare, individually crafted munitions employing a guided penetrator with a destructive thermal effect against armour. Temperamental and manually loaded, they are produced by Legion Techmarines.
+
+#### 2.3.3. Close Combat Weapons
+
+Charnabal Sabre — An elegant weapon descended from Terran duelling societies and assassin cults of the Age of Strife. Its intricate forged blade rewards speed and dexterity rather than brute force. Favoured by some Legion officers over power weapons, while others regard it as decadent.
+
+Combat Blades — A broad category of melee weapons reflecting each Legion’s traditions, ranging from chain-bayonets to adamantine gladii and heavy Thule-alloy battle-axes.
+
+Digital Lasers — Miniaturised xenos weapons concealed in rings, gauntlets, sword hilts or helmets. Their extremely short range makes them especially suited to surprise strikes during close combat.
+
+Lascutter — An unwieldy industrial cutting tool designed for armoured bulkheads and stubborn ores. Its concentrated laser arc makes it a potent improvised weapon in siege warfare.
+
+Paragon Blade — A rare category of exceptionally lethal mastercrafted weapons or ancient relics, often finely balanced two-handed power weapons, but sometimes exotic chain weapons or mysterious sickle swords from death worlds near the Halo Stars.
+
+Servo-arm — A heavy industrial manipulator often linked directly to the nervous system of a Techmarine or Magos Adept. Primarily a repair and maintenance tool, it can also deliver crushing blows in melee.
+
+#### 2.3.4. Armour & Battlefield Equipment
+
+Artificer Armour — Superior power armour fashioned by Mechanicum master craftsmen. Often decorated with intricate markings, it may incorporate archaic designs and exceptional protective technologies.
+
+Augury Scanner — A sensor used to detect hidden or approaching enemies, including the electro-gravitic disturbances that precede teleportation.
+
+Cameleoline — A refractive material that blends with surrounding colours. Woven into cloaks or applied to armour, it aids concealment and covert operations.
+
+Cognis-signum — An integrated array of sensors, cogitators, communications and telemetry that allows a warrior to process and coordinate battlefield information with remarkable speed.
+
+Combat Shields & Boarding Shields — Personal defensive field generators housed in wrist-mounted bucklers or larger shields. Boarding shields are especially suited to Breacher squads fighting in confined starship corridors or sieges; both offer less protection than the emerging prototype storm shield.
+
+Legion Vexilla & Standard — Battlefield banners and icons that embody the identity, traditions and achievements of squads, Companies and Chapters. They act as rallying points and symbols of Legion honour.
+
+Narthecium — Specialised medical and alchemical equipment carried by Legion Apothecaries to sustain wounded battle-brothers during combat.
+
+Nuncio-vox — A communications and targeting beacon usually integrated into a modified power armour backpack. It links dispersed forces with nearby troops and orbiting vessels, assisting reinforcement and fire-support coordination.
+
+Power Armour — The signature armour of the Legiones Astartes, combining composite plating, an electro-fibre musculature, internal power systems, sensors and environmental seals. Descended from Unification-era technology and refined with Mechanicum expertise, it included the widespread Crusade and Maximus patterns; Iron armour was particularly favoured for siege and close assault.
+
+Refractor Fields & Iron Halos — Rare personal field generators that deflect physical and energy impacts. Their power demands and mobility requirements limit their protection. Usually incorporated into armour or amulets and awarded to officers and honoured champions.
+
+Cyber-familiar — A semi-autonomous servant such as a servo-skull, mek-spider or lesser haemonculite, linked to its operator’s neural control. It extends the senses and capabilities of Techmarines and Mechanicum adepts.
+
+Terminator Armour (Tactical Dreadnought Armour) — Developed for heavy assault and space-hulk combat, drawing partly on the shielded industrial suits of Mechanicum Solar Adepts. Its powerful exoskeleton and internal energy supply provide remarkable protection at the cost of bulk. Indomitus, Tartaros and Saturnine patterns were developed during the late Great Crusade and were largely comparable in function.
+
+Cataphractii Terminator Armour — An early, exceptionally well-protected pattern with slab-like ceramite shoulder plates housing additional shield generators. The strain on its exoskeleton reduces mobility, contributing to its decline in some Legions by the Heresy.
+
+#### 2.3.5. Mobility & Heavy Weapon Support
+
+Legion Space Marine Bike — Used for reconnaissance, pursuit and shock assaults. Patterns include the ancient Iron Shadow and the Wyvern, originally developed on distant human worlds and strengthened and armoured for Astartes use.
+
+Legion Space Marine Jetbike — Rare, fast combat machines using compact grav-repeller motors manufactured at only a handful of Imperial sources.
+
+Suspensor Web — A sophisticated device that partially offsets the weight of a portable heavy weapon, allowing more mobile employment at the expense of effective range.
+
+## 3. Legion Heraldry and Colors
+
+## 4. Legion Warriors
+
+Morkarch was an Iron Hands survivor of the Isstvan V Dropsite Massacre, one of the few warriors of Clan Vurgaan to escape after being outflanked by World Eaters and Death Guard forces. He joined Raven Guard survivors and escaped aboard their Stormbird before leaving the system on the Iron Hands strike cruiser Sisypheum.
+
+Morkarch subsequently fought alongside Iron Hands, Raven Guard, and Salamanders survivors, hunting Traitor scouting vessels along the southern reaches of Segmentum Obscurus. His force eventually established contact with other Shattered Legion groups, coordinating a campaign of vengeance spanning half the galaxy.
+
+Morkarch was killed during an operation against the Mechanicum world of Cavor Sarta, destroyed by an unfamiliar war machine created by the Traitor Mechanicum in captured forge facilities.
+
+He retained his Mk III power armour from Isstvan V, although his destroyed left arm had been replaced with Mk IV components. This technically difficult modification required the expertise of Iron Hands Techmarines because the two armour marks were normally incompatible.
+
+The Medusan Immortals were Iron Hands warriors who had suffered defeat and been saved from death, only to be sent back into battle to redeem their failures. Their numbers increased dramatically after Isstvan V, when the Legion lost Ferrus Manus and much of its leadership. Unlike traditional Immortals, those of Clan Morragul retained their clan affiliation and fought alongside their brothers, seeking redemption through service.
+
+During the assault on Tredecimmia, one such Immortal participated in a heavy assault aboard a Mastodon transport, tasked with breaking through World Eaters auxiliary lines before the XII Legion could counterattack. He bore extensive cybernetic modifications, unusual shoulder armour reinforcement studs, and the red talon insignia of Clan Morragul, marking a significant departure from the traditional practice of stripping Immortals of their clan heraldry.
+
+### 4.1. Names
+
 - Squads - Trenguit, Demetae
 - Orders - Quarii, Primii
 - Ironwrought Veur, 1st Squad, Devastator Company, Order Tredecimii, Clan Morragul
 
-## Character Candidates
+## 5. Reading List
 
-## Reading List
 - [ ] 5. Fulgrim
 - [ ] 20.2. Feat of Iron (The Primarchs)
 - [ ] 23. Angel Exterminatus

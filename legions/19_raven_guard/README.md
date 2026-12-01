@@ -1,52 +1,16 @@
 # Raven Guard
 
-## Legion Structure
+## 1. Legion Chronicles
 
-The XIXth Legion followed a conventional hierarchy of chapters, battalions, companies, and squads, but favoured small, independent company-level operations. Commanders delegated considerable authority to subordinate officers, allowing them to make tactical decisions without awaiting orders from higher command. This decentralised approach originated from the Xeric tribes’ traditions of unconventional warfare against numerically superior enemies. Raven Guard units were tightly coordinated, self-sufficient, and capable of operating independently for extended periods, surviving on local resources and supplies captured from defeated foes.
+### 1.1. Origins of the Legiones Astartes
 
-As the XIXth Legion expanded, it incorporated the full range of Astartes war machines, including heavy tanks, artillery, assault vehicles, and fleet assets. Despite this versatility, the Raven Guard continued to favour rapid strikes, flanking manoeuvres, mobility, and stealth over conventional frontal assaults. Reconnaissance remained central to the Legion’s doctrine. The XIXth fielded unusually large numbers of reconnaissance squads, and every Legionary received training in scouting and infiltration. Consequently, the distinction between Tactical and Reconnaissance squads became increasingly blurred, with both frequently employing similar tactics and specialised equipment.
+The first warriors of the Legiones Astartes went to war in grey armour, unadorned save for the Emperor's thunder strike symbol. The armour they wore was not new, but the same partially powered armour that had evolved o n Old Earth and was worn by the elite of both the Emperor's armies and the techno-barbarian tribes that had fought against him. 
 
-The Raven Guard employed unusually large numbers of Moritats, solitary warriors whose extreme brutality distinguished them even among the ruthless Xeric veterans. These Legionaries willingly undertook suicidal missions, often serving as assassins and saboteurs with little expectation of survival. Much of the Legion’s covert warfare remained deliberately concealed from Imperial historians. Remembrancers were generally permitted to document victories only after the fighting had ended, preventing them from witnessing the Raven Guard’s actual methods. Consequently, the true extent of the Legion’s assassination and sabotage operations remains unknown.
+Some of this 'Thunder Armour', first named for the Thunder Regiments that were the Legions forebears, was newly forged, but the Emperor's warsmiths also took or cannibalised many suits from the armouries and corpses of conquered foes. As if to mark a break from the wars of the past the armour was cast in storm cloud grey, and bore only the thunderbolt and lightning marks of Imperial unity.
 
-Following the Council of Nikaea, the Raven Guard formally disbanded its Librarius and prohibited the use of psychic powers, although Corvus Corax’s attendance at the Council remains unrecorded. Most former Librarians were reassigned to conventional combat roles, while some may have joined Seeker squads or served as Vigilators and Moritats. Whether these warriors secretly continued using their psychic abilities during unrecorded operations remains unknown. Most are believed to have subsequently perished during the Dropsite Massacre at the Urgall Depression on Isstvan V.
+Over time Legions gained their own marks of distinction and character, and names — Emperor-given in some cases — came to replace numbers, with many Space Marine companies seeking to single themselves out from their brother Legions. Battle honours were accumulated and the effect of each Legion’s character worked upon them, so that as the Legions expanded to conquer the galaxy, storm cloud grey became granite, silver, viridian, iron, sable, gold, ocean, ash or ice, and by the time of the Triumph at Ullanor, the grey Legions of unity were gone, lost to history.
 
-Corvus Corax formalised the Raven Guard’s combat doctrines around the guerrilla warfare tactics he had developed during the Lycaean Uprising. These principles of stealth, mobility, and precision strikes closely matched the XIXth Legion’s existing methods, allowing for a relatively smooth transition under his leadership. Corax also systematically replaced senior Terran officers with warriors from Deliverance, including former comrades who had fought alongside him against the slaver-lords of Lycaeus and subsequently become Space Marines. Following the devastating Battle of Gate Forty-Two, Deliverance-born Legionaries dominated the Raven Guard’s leadership, with only a handful of Terran veterans retaining senior command positions.
-
-Corvus Corax maintained a relatively decentralised command structure, encouraging honest advice from his officers and rejecting the excessive reverence demanded by many other Primarchs. During the Lycaean Uprising, his followers insisted he accept a personal bodyguard despite his objections. These warriors later joined the Raven Guard as an elite honour guard known as the Shadow Wardens, who protected Corax while remaining largely unseen. The Shadow Wardens were renowned for their constant vigilance, yet Corax himself was the only individual capable of consistently evading their watch, inspiring the saying that he could “slip his own shadow.”
-
-Corvus Corax frequently operated alone or alongside small groups of elite Raven Guard known as the Mor Deythan, or Shadowmasters, whose stealth abilities closely resembled his own. This approach reflected his experience during the Lycaean Uprising, where small, independent cells had proven more effective than conventional forces. Unlike most Primarchs, Corax personally conducted reconnaissance and deep infiltration missions, leaving his officers to command the main army. Often, the larger force served as a diversion, drawing enemy attention while Corax penetrated their defences and delivered a decisive strike against their leadership or most vulnerable positions.
-
-Following the Isstvan III atrocity, Rogal Dorn informed Corvus Corax of Horus’ betrayal, prompting the Raven Guard to abandon their campaign in the Thetos-Groton system and immediately prepare for war. Corax divided his Legion to protect Deliverance from a possible counterattack. Approximately 1,000 Raven Guard, accompanied by the Therion Cohort, returned to defend their homeworld. Their commanders were selected by lottery, as none wished to miss the confrontation with the Traitors. Just under 80,000 Raven Guard departed for Isstvan V, unaware of the devastating betrayal awaiting them.
-
-Several small Raven Guard detachments remained beyond the Imperium’s frontiers, operating independently or alongside Rogue Traders. Among them was a fleet commanded by Shade Lord Arkhas Fal, the Legion’s former leader, whom Corax had sent into exile. Their ultimate fate remains unknown, and Corax apparently made no attempt to recall them. The Raven Guard committed nearly their entire strength to Isstvan V, believing they would fight alongside six loyal brother Legions. Instead, the Dropsite Massacre devastated their ranks, and the subsequent 98-day struggle reduced them to barely 4,000 Legionaries, including those stationed on Deliverance. For the first time, the Raven Guard faced near-extinction, with their future uncertain.
-
-## Legion Stratagems
-
-Named for a Terran avian seen by many cultures as the herald of fate and messenger of death, the Raven Guard have served the Emperor faithfully throughout the glories of the Unification and the Great Crusade. From its earliest days, the warriors of the XIXth Legion were known as cunning and patient hunters, adept at biding their time until the moment to strike was at hand. When the Legion was united with its Primarch – Corvus Corax, the Raven Lord, the Deliverer, theirs was a form of warfare exemplifying speed, stealth and precision which was codified into their doctrine, and under the ivory-skinned, shadow-eyed and sable-haired Primarch, the XIXth carved its name in the annals of the Great Crusade. As the tragic histories of our age recount, however, the Legion's glories were to be scattered upon the black sands of Isstvan V, and the Imperium almost shorn of one of its greatest champions.
-
-Observed Strategic Tendencies: Rapid Deployment Operations, Strategic Interdiction Operations, Reconnaissance in Force, Guerilla Actions, Low-collateral Damage Imperative Compliance Operations
-
-Domains: Deliverance, Kiavahr and associated system realm
-
-## Legion Armory
-
-## Legion Heraldry and Colors
-
-## Legion Warriors
-
-Apothecary Norn was a Raven Guard survivor of the Isstvan V massacre. He had belonged to the 4th Battalion of the 5th Chapter, a formation almost destroyed by the Gal Vorbak, and escaped only because he was evacuated aboard an overloaded Iron Hands Thunderhawk to the X Legion ship Ion-side. Afterward he became part of the scattered Loyalist survivors who gathered at Aeteria, where he represented the Raven Guard Apothecarion. He also witnessed the destruction of the Iron Hands flagship Crown of Flame at Oqueth Minor by Tybalt Marr’s hunter-killer force, an event that hardened his resolve to follow Shadrak Meduson in the war against the Traitors.
-
-The profile then places him at the opening of the Battle of Arrisak, where he served aboard the Raven Guard strike cruiser Plutonian Shore as the senior Apothecary, marked by the red stripe on his Mark VI helm. He is shown carrying the full suite of Apothecarion equipment, and his skill was tested brutally in that battle when a massive plasma fire swept through twenty decks of the ship, killing 300 Legionaries from four different Legions and horribly wounding another 500.
-
-Legionary Kirhane was one of only thirteen survivors of the Raven Guard's 7th Chapter, informally known as the Stormcrows, following the Isstvan V Dropsite Massacre. During the early fighting, a Traitor autocannon severed his left leg below the knee, leaving him confined to a medical encampment as the massacre unfolded. Despite his injuries, Kirhane escaped by piloting the Salamanders Thunderhawk Ohidoran, whose original crew had returned to the battlefield to die alongside their brothers, allowing wounded Loyalists to flee. The Thunderhawk reached the cruiser Warlock, which managed to break through the orbital fighting and escape into the Warp.
-
-The Warlock endured a seven-month journey through increasingly dangerous Warp currents before finally reaching Baal, where the Blood Angels' remaining defenders still upheld their loyalty to the Emperor. Although the world offered Kirhane and the other survivors sanctuary from Horus' armies, it could provide little relief from the trauma of Isstvan V.
-
-Alvarex Maun: Wargear: Artificer armour, Power sword, Bolt pistol, Nightfall pattern strato-vox
-
-## Legion Chronicles
-
-### Unification Wars and Early Great Crusade
+### 1.2. Unification Wars and Early Great Crusade
 
 The XIXth Legion, later known as the Raven Guard, may have been created to serve as the Emperor’s hidden hand, specialising in hunting rebels, suppressing resistance, and eliminating enemies who refused Imperial rule. Unlike the Imperial Fists or Ultramarines, its intended role was covert and punitive warfare. Drawing upon the traditions of its techno-savage Terran recruits, the early Legion excelled at reconnaissance, infiltration, and precision strikes. Its warriors carefully studied enemy positions before launching sudden, devastating assaults from unexpected directions, destroying their targets swiftly rather than engaging in prolonged battles.
 
@@ -58,7 +22,7 @@ The XIXth Legion participated in the conquest of central Asia during the Unifica
 
 Following its victories during the Unification Wars, the XIXth Legion was deployed to the Jovian region to eliminate xenos forces occupying Imperial settlements. During the Scouring of Lysithea, the Legion successfully exterminated the aliens but suffered severe casualties, including the deaths of many human settlers. The campaign left a disturbing legacy. Numerous surviving Raven Guard veterans were recalled by the Emperor’s gene-forges and never returned, suggesting that something extraordinary had occurred. The battle’s true horrors remain unknown. Survivors commemorated Lysithea with a distinctive Jovian rune marked with the numeral X, later preserved on Raven Guard Dreadnoughts. Among them was Shade-Captain Vholtari, whose injuries led to his interment in a Furibundus Dreadnought. He continued serving for decades before finally dying in battle at Gate Forty-Two.
 
-### Great Crusade and Rediscovery of Corvus Corax
+### 1.3. Great Crusade and Rediscovery of Corvus Corax
 
 The XIXth Legion spent nearly two centuries without its Primarch, during which it developed a close military relationship with Horus and his Luna Wolves. Horus recognised the Legion’s exceptional capabilities and frequently requested its support during the opening campaigns of the Great Crusade. The two Legions developed highly complementary tactics. While the Luna Wolves launched overwhelming frontal assaults, the XIXth infiltrated enemy territory, blocked escape routes, and eliminated retreating forces. Survivors were relentlessly hunted, while captives remained under Raven Guard supervision until they accepted Imperial Compliance. The XIXth became a feared instrument of Imperial conquest, capable of transitioning instantly from patient observation to ruthless violence. Worlds that resisted faced swift, often unseen attacks, while those that peacefully accepted Imperial rule were spared the Legion’s devastating intervention.
 
@@ -76,18 +40,18 @@ The Battle of Gate Forty-Two became the Raven Guard’s darkest hour before the 
 
 The Battle of Gate Forty-Two had an important political consequence for the Raven Guard. Most of the Terran officers who had served under Horus before Corax’s arrival were killed, effectively eliminating the Warmaster’s remaining influence within the Legion. Many of these veterans had also belonged to the secret warrior lodges, whose influence later helped spread rebellion throughout other Legions. Their deaths largely eradicated these organisations from the Raven Guard. Some critics accused Corax of deliberately sacrificing his Terran veterans to consolidate his authority and reshape the Legion according to his own ideals. Whether intentional or not, the outcome helped protect the Raven Guard from the internal corruption that would eventually consume many of their brother Legions.
 
-### Istvaan System Compliance
+### 1.4. Istvaan System Compliance
 Brought Istvaan III to Compliance under Corax command.
 
 The black-hulled strike cruisers and gunships of XIXth Legion attacked without warning from the planetary night, systemically destroying Istvaan III’s limited military infrastructure and taking charge of its seats of governance, turning senate into bombed-out ruin and those that had led their world to deny the Imperial Truth, were either dead or in chains.
 
-### Dawn of the Heresy
+### 1.5. Dawn of the Heresy
 
 Following the Isstvan III atrocity, Rogal Dorn informed Corvus Corax of Horus’ betrayal, prompting the Raven Guard to abandon their campaign in the Thetos-Groton system and immediately prepare for war. Corax divided his Legion to protect Deliverance from a possible counterattack. Approximately 1,000 Raven Guard, accompanied by the Therion Cohort, returned to defend their homeworld. Their commanders were selected by lottery, as none wished to miss the confrontation with the Traitors. Just under 80,000 Raven Guard departed for Isstvan V, unaware of the devastating betrayal awaiting them.
 
 Several small Raven Guard detachments remained beyond the Imperium’s frontiers, operating independently or alongside Rogue Traders. Among them was a fleet commanded by Shade Lord Arkhas Fal, the Legion’s former leader, whom Corax had sent into exile. Their ultimate fate remains unknown, and Corax apparently made no attempt to recall them. The Raven Guard committed nearly their entire strength to Isstvan V, believing they would fight alongside six loyal brother Legions. Instead, the Dropsite Massacre devastated their ranks, and the subsequent 98-day struggle reduced them to barely 4,000 Legionaries, including those stationed on Deliverance. For the first time, the Raven Guard faced near-extinction, with their future uncertain.
 
-### Istvaan V
+### 1.6. Istvaan V
 Raven Guard recon ship, Ad Temperesta, was the first to break the real-space at the edge of the system. Scanning and remaining unseen, it journeyed on a wide orbit of Istvaan’s star.  
 
 The Raven Guard infiltrator’s reconnaissance had been thorough, identifying the vast majority of the Traitor’s activity planet-side as being confined to an area called Urgall Depression, with fresh bastions and defence lines raised by the Traitors, using the eroded alien battlements as their foundations.  
@@ -100,7 +64,7 @@ After 3 hours of battle, Salamanders and Raven Guard began to fall back to regro
 
 - After a 98-day struggle following the Dropsite Massacre, Corvus Corax escaped Isstvan V, reached Terra with surviving Raven Guard and then returned to Deliverance to rebuild the Legion.
 
-### Aftermath of Istvaan V
+### 1.7. Aftermath of Istvaan V
 
 In the aftermath of the Dropsite Massacre on Isstvan V, the surviving Loyalist Legions reacted differently to their devastating betrayal. The Salamanders continued fighting against overwhelming odds, sacrificing most of their remaining warriors. The Iron Hands, enraged by the death of their Primarch Ferrus Manus, were consumed by hatred and vengeance. The Raven Guard, however, chose a different path. Guided by their surviving Primarch Corvus Corax, they withdrew from open battle into the shadows, prioritising survival over futile resistance. This decision ultimately saved the Raven Guard from destruction.
 
@@ -162,21 +126,21 @@ The Traitor Mechanicum began systematically incinerating vast regions of Isstvan
 
 On the ninety-eighth day after the Dropsite Massacre, Corvus Corax finally ordered the remaining 3,000 Raven Guard to make their last stand at the edge of the Gular Salt Plains. Surrounded by overwhelming World Eaters forces and with no possibility of further retreat, the Legion prepared to fight to the death rather than surrender or betray its oaths. Their determination reflected the legacy of the Lycaean Uprising, where resistance against impossible odds had forged the Raven Guard’s identity. Angron personally led the World Eaters’ final charge, and the first enemy shots struck the Raven Guard as Corax issued what appeared to be his last orders. However, just as the Traitors closed in, a fleet of black-winged aircraft suddenly descended from the skies, unleashing devastating firepower against the exposed World Eaters. The unexpected aerial assault shattered Angron’s attack and saved the Raven Guard from certain annihilation. After ninety-eight days of relentless warfare, the surviving Legionaries were finally rescued and evacuated from Isstvan V, escaping the world Horus had intended to become their tomb.
 
-### Battle of Port Maw [008.M31]
+### 1.8. Battle of Port Maw [008.M31]
 
 - Before Port Maw fell, defensive codes were repeatedly changed partly because Raven Guard vessels had earlier received access. Two modified Dagon-class cruisers bearing damaged Raven Guard heraldry later served as expendable vanguard ships before Horus' *Vengeful Spirit* (their crews are not identified in the notes).
 
-### Loyalist Counter-Invasion of Numinal
+### 1.9. Loyalist Counter-Invasion of Numinal
 
 - A Raven Guard Javelin Attack Speeder and two Imperial Fists Javelins assaulted Dark Mechanicum war machines, helping loyalist troops advance.
 
-### Fragmented Legion Operations [007–010.M31]
+### 1.10. Fragmented Legion Operations [007–010.M31]
 
 The Raven Guard began rebuilding under Corax, who introduced accelerated recruitment into his experimental Raptor companies, although many recruits proved unstable. While the main Legion attacked worlds that had joined Horus, several dozen smaller groups apparently continued independent raiding campaigns.
 
 Corvus Corax pursued experimental accelerated recruitment to rebuild the devastated XIX Legion, forming Raptor companies. Many of the recruits were unstable, and other Raven Guard detachments operated independently throughout the ensuing civil war.
 
-### Ashen Claws in the Nostramo Sector [017.M31]
+### 1.11. Ashen Claws in the Nostramo Sector [017.M31]
 
 The documents investigate a mystery from the Scouring: the disappearance of roughly 30,000 Night Lords from the Nostramo Sector. In 017.M31, Loyalist forces arrived expecting a major confrontation but discovered abandoned fortresses, destroyed warships, and massacred VIII Legion garrisons. At the fortress-moon Tenebor, Blood Angels investigators found hundreds of dead Night Lords, apparently killed by unidentified Astartes wearing black-and-red armour and using ancient Legion weaponry. Similar mysterious heraldry was later discovered among Astartes remains on the ruined hive world of Cairn.
 
@@ -190,9 +154,178 @@ The collapse of the Nostramo Sector was partly caused by the Ashen Claws, a rene
 
 However, the Ashen Claws were not solely responsible for Nostramo's destruction. Increasing xenos incursions from the Ghoul Stars and bitter infighting among the leaderless Night Lords had already weakened the sector. The Ashen Claws exploited this instability, devastating Night Lords strongholds and plundering supplies. Following the sector's collapse, the High Lords of Terra declared Nostramo and neighbouring regions forbidden to most Imperial vessels. The ultimate fate of the Ashen Claws remains unknown, and they may still survive somewhere beyond Imperial control.
 
-## Character Candidates
+### 1.12. Historical context and the wider war
 
-## Reading List
+#### 1.12.1. The Age of Darkness — Dispersed Legions and Blackshields
+
+Many Space Marine detachments were consequently forced to fight independently, often without orders from their Primarchs. These small formations conducted raids, assassinations, and defensive campaigns that became known as the Shadow Wars.
+
+The Shattered Legions emerged from the survivors of Isstvan V. Iron Hands, Salamanders, and Raven Guard remnants combined into irregular forces. Shadrak Meduson of the Iron Hands united elements of all three Legions and led a destructive campaign of vengeance against Horus' forces.
+
+The Shattered Legions' campaign of vengeance gradually evolved into a brutal shadow war fought far behind enemy lines. Initially targeting communications, supply routes, and strategic installations, these scattered Astartes formations increasingly engaged one another in bitter battles driven by personal hatred and revenge.
+
+Their formations rarely exceeded a thousand warriors, generally operating from captured warships or small strike cruisers. Leadership depended heavily on powerful individuals capable of uniting warriors from different backgrounds, sometimes even from formerly hostile Legions.
+
+During the Battle of the Ultinian Rings, a Blackshield force led by Raven Guard Strike-Centurion Morkan Sayle ambushed Sons of Horus troops under Tybalt Marr. The fighting destabilised a sky-hive containing approximately 100,000 colonists, sending it crashing into Ultinia 7. Morkan was presumed dead, although rumours of his survival persisted.
+
+Other Blackshield groups were responsible for atrocities on an even greater scale. The Umbral Hundred devastated twelve systems in the Chonma Sector during 011.M31, while the Company of the Sundered established its own dominion at Boras Minor.
+
+A particularly mysterious category consisted of Space Marines who actively rebelled against their own Primarchs, abandoning their Legion's identity to fight their former brothers. Their numbers and origins remain largely unknown.
+
+#### 1.12.2. Dispersed Legion Forces [007–010.M31]
+
+Between 007.M31 and 010.M31, the Ruinstorm fragmented the Legiones Astartes across the galaxy. Although most Legions continued fighting under their Primarchs, countless detached formations lost contact with their commanders and were forced to operate independently, sometimes without knowing which side their Legion had joined.
+
+The Salamanders suffered catastrophic losses at Isstvan V and believed Vulkan dead. Some survivors returned to Nocturne, while others fought alongside the Iron Hands and Raven Guard. The Legion would require generations to recover sufficiently for conventional campaigns.
+
+Together, these campaigns reveal a galaxy-wide war fought by fragmented Legions, where many Space Marines operated far beyond their Primarchs' immediate control, pursuing independent campaigns of survival, vengeance, and destruction.
+
+#### 1.12.3. Chronology of the Great Betrayal and Age of Darkness
+
+006.M31: The Isstvan V Dropsite Massacre. Eight Legions were ordered to crush Horus' rebellion, but four were secretly loyal to the Warmaster. The second wave betrayed the first, nearly annihilating the Iron Hands, Salamanders, and Raven Guard. Ferrus Manus was killed, while the other two Loyalist Primarchs were lost amid the slaughter.
+
+#### 1.12.4. The Shattered Legions
+
+The Shattered Legions emerged from the Isstvan V Dropsite Massacre, where the Iron Hands, Salamanders, and Raven Guard were nearly annihilated by the betrayal of the Word Bearers, Night Lords, Iron Warriors, and Alpha Legion. Survivors escaped aboard scattered warships, often forming mixed groups of warriors from all three Legions. Some attempted to return to their home worlds, while others remained together, united by their shared losses and determination to fight Horus.
+
+The Ruinstorm subsequently created countless other isolated Astartes formations across the galaxy. Some had no knowledge of their Primarchs' allegiances, while others deliberately rejected both sides and continued following their original orders. Unlike Meduson's coordinated forces, many pursued independent objectives, particularly vengeance, sometimes fighting throughout the Heresy and into the Great Scouring. Even without a unified strategy, their actions frequently disrupted major military operations and influenced the wider civil war.
+
+## 2. Legion Structure
+
+The XIXth Legion followed a conventional hierarchy of chapters, battalions, companies, and squads, but favoured small, independent company-level operations. Commanders delegated considerable authority to subordinate officers, allowing them to make tactical decisions without awaiting orders from higher command. This decentralised approach originated from the Xeric tribes’ traditions of unconventional warfare against numerically superior enemies. Raven Guard units were tightly coordinated, self-sufficient, and capable of operating independently for extended periods, surviving on local resources and supplies captured from defeated foes.
+
+As the XIXth Legion expanded, it incorporated the full range of Astartes war machines, including heavy tanks, artillery, assault vehicles, and fleet assets. Despite this versatility, the Raven Guard continued to favour rapid strikes, flanking manoeuvres, mobility, and stealth over conventional frontal assaults. Reconnaissance remained central to the Legion’s doctrine. The XIXth fielded unusually large numbers of reconnaissance squads, and every Legionary received training in scouting and infiltration. Consequently, the distinction between Tactical and Reconnaissance squads became increasingly blurred, with both frequently employing similar tactics and specialised equipment.
+
+The Raven Guard employed unusually large numbers of Moritats, solitary warriors whose extreme brutality distinguished them even among the ruthless Xeric veterans. These Legionaries willingly undertook suicidal missions, often serving as assassins and saboteurs with little expectation of survival. Much of the Legion’s covert warfare remained deliberately concealed from Imperial historians. Remembrancers were generally permitted to document victories only after the fighting had ended, preventing them from witnessing the Raven Guard’s actual methods. Consequently, the true extent of the Legion’s assassination and sabotage operations remains unknown.
+
+Following the Council of Nikaea, the Raven Guard formally disbanded its Librarius and prohibited the use of psychic powers, although Corvus Corax’s attendance at the Council remains unrecorded. Most former Librarians were reassigned to conventional combat roles, while some may have joined Seeker squads or served as Vigilators and Moritats. Whether these warriors secretly continued using their psychic abilities during unrecorded operations remains unknown. Most are believed to have subsequently perished during the Dropsite Massacre at the Urgall Depression on Isstvan V.
+
+Corvus Corax formalised the Raven Guard’s combat doctrines around the guerrilla warfare tactics he had developed during the Lycaean Uprising. These principles of stealth, mobility, and precision strikes closely matched the XIXth Legion’s existing methods, allowing for a relatively smooth transition under his leadership. Corax also systematically replaced senior Terran officers with warriors from Deliverance, including former comrades who had fought alongside him against the slaver-lords of Lycaeus and subsequently become Space Marines. Following the devastating Battle of Gate Forty-Two, Deliverance-born Legionaries dominated the Raven Guard’s leadership, with only a handful of Terran veterans retaining senior command positions.
+
+Corvus Corax maintained a relatively decentralised command structure, encouraging honest advice from his officers and rejecting the excessive reverence demanded by many other Primarchs. During the Lycaean Uprising, his followers insisted he accept a personal bodyguard despite his objections. These warriors later joined the Raven Guard as an elite honour guard known as the Shadow Wardens, who protected Corax while remaining largely unseen. The Shadow Wardens were renowned for their constant vigilance, yet Corax himself was the only individual capable of consistently evading their watch, inspiring the saying that he could “slip his own shadow.”
+
+Corvus Corax frequently operated alone or alongside small groups of elite Raven Guard known as the Mor Deythan, or Shadowmasters, whose stealth abilities closely resembled his own. This approach reflected his experience during the Lycaean Uprising, where small, independent cells had proven more effective than conventional forces. Unlike most Primarchs, Corax personally conducted reconnaissance and deep infiltration missions, leaving his officers to command the main army. Often, the larger force served as a diversion, drawing enemy attention while Corax penetrated their defences and delivered a decisive strike against their leadership or most vulnerable positions.
+
+Following the Isstvan III atrocity, Rogal Dorn informed Corvus Corax of Horus’ betrayal, prompting the Raven Guard to abandon their campaign in the Thetos-Groton system and immediately prepare for war. Corax divided his Legion to protect Deliverance from a possible counterattack. Approximately 1,000 Raven Guard, accompanied by the Therion Cohort, returned to defend their homeworld. Their commanders were selected by lottery, as none wished to miss the confrontation with the Traitors. Just under 80,000 Raven Guard departed for Isstvan V, unaware of the devastating betrayal awaiting them.
+
+Several small Raven Guard detachments remained beyond the Imperium’s frontiers, operating independently or alongside Rogue Traders. Among them was a fleet commanded by Shade Lord Arkhas Fal, the Legion’s former leader, whom Corax had sent into exile. Their ultimate fate remains unknown, and Corax apparently made no attempt to recall them. The Raven Guard committed nearly their entire strength to Isstvan V, believing they would fight alongside six loyal brother Legions. Instead, the Dropsite Massacre devastated their ranks, and the subsequent 98-day struggle reduced them to barely 4,000 Legionaries, including those stationed on Deliverance. For the first time, the Raven Guard faced near-extinction, with their future uncertain.
+
+### 2.1. Military doctrine and tactics
+
+Named for a Terran avian seen by many cultures as the herald of fate and messenger of death, the Raven Guard have served the Emperor faithfully throughout the glories of the Unification and the Great Crusade. From its earliest days, the warriors of the XIXth Legion were known as cunning and patient hunters, adept at biding their time until the moment to strike was at hand. When the Legion was united with its Primarch – Corvus Corax, the Raven Lord, the Deliverer, theirs was a form of warfare exemplifying speed, stealth and precision which was codified into their doctrine, and under the ivory-skinned, shadow-eyed and sable-haired Primarch, the XIXth carved its name in the annals of the Great Crusade. As the tragic histories of our age recount, however, the Legion's glories were to be scattered upon the black sands of Isstvan V, and the Imperium almost shorn of one of its greatest champions.
+
+Observed Strategic Tendencies: Rapid Deployment Operations, Strategic Interdiction Operations, Reconnaissance in Force, Guerilla Actions, Low-collateral Damage Imperative Compliance Operations
+
+Domains: Deliverance, Kiavahr and associated system realm
+
+### 2.2. Great Crusade and early Heresy wargear
+
+Equipment reference for the Legiones Astartes during this period.
+
+#### 2.2.1. Ranged Weapons
+
+Archaeotech Pistol — Rare sidearms surviving from Old Night, prized for exceptional firepower and craftsmanship. Designs range from micro-atomic projectile weapons to exotic energy pistols drawing power from a planetary magnetosphere. Usually entrusted to Imperial agents and senior Legion warriors.
+
+Combi-bolter — Two standard bolters coupled to fire together. Developed for the Terminator armour project, this bulky but effective prototype became increasingly widespread by the Heresy.
+
+Conversion Beam Weapons — Ancient energy weapons that induce subatomic implosion, increasing in power with distance until the beam becomes unstable. Their complexity, calibration and reactor demands restrict them chiefly to siege and starship-breaching specialists such as Techmarines and Mechanicum Destructors. Heavy versions can equip suitably powered vehicles, including Contemptor Dreadnoughts.
+
+Graviton Weapons — Poorly understood relics that manipulate gravity to incapacitate enemies and damage machinery. Especially useful aboard starships or in zero gravity, where avoiding secondary explosions is valuable. Powerful settings can injure even armoured targets. Graviton guns and cannons are variants of this family.
+
+Grenade Harness — An auxiliary fragmentation weapon mounted on Terminator armour, intended to disrupt enemies as the wearer charges into close combat.
+
+Needle Pistol — A silent, sophisticated assassin’s sidearm favoured by the Terran Courts before Unification. The finest examples combine a subtle laser strike with a venomous projectile, allowing them to threaten exceptionally resilient targets.
+
+Phosphex Bombs & Medusa Shells — A rare, corrosive incendiary substance that produces a white-green, movement-seeking flame in contact with air. It attacks flesh and metal, is notoriously difficult to extinguish and leaves severe contamination. Issued as bombs and heavy artillery shells, phosphex remained a weapon of last resort.
+
+Plasma Weaponry (Crusade Era) — The early Imperium possessed more sophisticated plasma technology than later ages, although it remained hazardous. Rare variants included the Plasma Blaster, Phased-Plasma Fusil and Executioner Cannon, all destined to become virtually unknown in later millennia.
+
+Rad Grenades & Rad Missiles — Specialised radiological weapons, normally reserved for dangerous xenoforms. Their radiation and contamination weaken survivors as well as killing outright. Rad missiles originated in the gene-war anarchy of Old Night.
+
+Breacher Charge — A powerful, cumbersome siege explosive used at close quarters to destroy armoured emplacements, fortifications and barricades.
+
+Reaper Autocannon — A compact, rapid-firing support weapon developed for Tactical Dreadnought Armour. Its substantial recoil requires the stabilising mass and strength of a Terminator suit.
+
+Rotor Cannon — A motor-driven, multi-barrelled stub weapon favoured by the Imperial Army and adopted by some Legions. Its projectiles are less powerful than bolts, but its immense volume of fire suits lightly armoured hordes and fleshy xenoforms. The prototype assault cannon represents a more powerful development of this principle.
+
+Shroud Bombs — Canisters that generate dense grey smoke and electromagnetic interference, concealing troops from both visual observation and electronic sensors.
+
+Volkite Weapons — Powerful heat-ray weapons dating to the Age of Strife. They burn organic matter with violent secondary effects and deliver exceptional lethality for their size. Difficult production and the Crusade’s growing demands led to their replacement by the more practical Terran bolter; by the Heresy, volkites were largely confined to specialised units. Variants include the Serpenta, Charger, Caliver and Culverin.
+
+#### 2.2.2. Special-Issue Bolter Munitions
+
+Tempest Bolt Shells — Fragmentation ammunition that showers targets with shrapnel at the expense of effective range.
+
+Kraken Bolt Shells — Enhanced adamantine-core ammunition with superior penetration and range, used by Seeker squads. Its production cost prevents general issue.
+
+Scorpius Bolt Shells — Rare, individually crafted munitions employing a guided penetrator with a destructive thermal effect against armour. Temperamental and manually loaded, they are produced by Legion Techmarines.
+
+#### 2.2.3. Close Combat Weapons
+
+Charnabal Sabre — An elegant weapon descended from Terran duelling societies and assassin cults of the Age of Strife. Its intricate forged blade rewards speed and dexterity rather than brute force. Favoured by some Legion officers over power weapons, while others regard it as decadent.
+
+Combat Blades — A broad category of melee weapons reflecting each Legion’s traditions, ranging from chain-bayonets to adamantine gladii and heavy Thule-alloy battle-axes.
+
+Digital Lasers — Miniaturised xenos weapons concealed in rings, gauntlets, sword hilts or helmets. Their extremely short range makes them especially suited to surprise strikes during close combat.
+
+Lascutter — An unwieldy industrial cutting tool designed for armoured bulkheads and stubborn ores. Its concentrated laser arc makes it a potent improvised weapon in siege warfare.
+
+Paragon Blade — A rare category of exceptionally lethal mastercrafted weapons or ancient relics, often finely balanced two-handed power weapons, but sometimes exotic chain weapons or mysterious sickle swords from death worlds near the Halo Stars.
+
+Servo-arm — A heavy industrial manipulator often linked directly to the nervous system of a Techmarine or Magos Adept. Primarily a repair and maintenance tool, it can also deliver crushing blows in melee.
+
+#### 2.2.4. Armour & Battlefield Equipment
+
+Artificer Armour — Superior power armour fashioned by Mechanicum master craftsmen. Often decorated with intricate markings, it may incorporate archaic designs and exceptional protective technologies.
+
+Augury Scanner — A sensor used to detect hidden or approaching enemies, including the electro-gravitic disturbances that precede teleportation.
+
+Cameleoline — A refractive material that blends with surrounding colours. Woven into cloaks or applied to armour, it aids concealment and covert operations.
+
+Cognis-signum — An integrated array of sensors, cogitators, communications and telemetry that allows a warrior to process and coordinate battlefield information with remarkable speed.
+
+Combat Shields & Boarding Shields — Personal defensive field generators housed in wrist-mounted bucklers or larger shields. Boarding shields are especially suited to Breacher squads fighting in confined starship corridors or sieges; both offer less protection than the emerging prototype storm shield.
+
+Legion Vexilla & Standard — Battlefield banners and icons that embody the identity, traditions and achievements of squads, Companies and Chapters. They act as rallying points and symbols of Legion honour.
+
+Narthecium — Specialised medical and alchemical equipment carried by Legion Apothecaries to sustain wounded battle-brothers during combat.
+
+Nuncio-vox — A communications and targeting beacon usually integrated into a modified power armour backpack. It links dispersed forces with nearby troops and orbiting vessels, assisting reinforcement and fire-support coordination.
+
+Power Armour — The signature armour of the Legiones Astartes, combining composite plating, an electro-fibre musculature, internal power systems, sensors and environmental seals. Descended from Unification-era technology and refined with Mechanicum expertise, it included the widespread Crusade and Maximus patterns; Iron armour was particularly favoured for siege and close assault.
+
+Refractor Fields & Iron Halos — Rare personal field generators that deflect physical and energy impacts. Their power demands and mobility requirements limit their protection. Usually incorporated into armour or amulets and awarded to officers and honoured champions.
+
+Cyber-familiar — A semi-autonomous servant such as a servo-skull, mek-spider or lesser haemonculite, linked to its operator’s neural control. It extends the senses and capabilities of Techmarines and Mechanicum adepts.
+
+Terminator Armour (Tactical Dreadnought Armour) — Developed for heavy assault and space-hulk combat, drawing partly on the shielded industrial suits of Mechanicum Solar Adepts. Its powerful exoskeleton and internal energy supply provide remarkable protection at the cost of bulk. Indomitus, Tartaros and Saturnine patterns were developed during the late Great Crusade and were largely comparable in function.
+
+Cataphractii Terminator Armour — An early, exceptionally well-protected pattern with slab-like ceramite shoulder plates housing additional shield generators. The strain on its exoskeleton reduces mobility, contributing to its decline in some Legions by the Heresy.
+
+#### 2.2.5. Mobility & Heavy Weapon Support
+
+Legion Space Marine Bike — Used for reconnaissance, pursuit and shock assaults. Patterns include the ancient Iron Shadow and the Wyvern, originally developed on distant human worlds and strengthened and armoured for Astartes use.
+
+Legion Space Marine Jetbike — Rare, fast combat machines using compact grav-repeller motors manufactured at only a handful of Imperial sources.
+
+Suspensor Web — A sophisticated device that partially offsets the weight of a portable heavy weapon, allowing more mobile employment at the expense of effective range.
+
+## 3. Legion Heraldry and Colors
+
+## 4. Legion Warriors
+
+Apothecary Norn was a Raven Guard survivor of the Isstvan V massacre. He had belonged to the 4th Battalion of the 5th Chapter, a formation almost destroyed by the Gal Vorbak, and escaped only because he was evacuated aboard an overloaded Iron Hands Thunderhawk to the X Legion ship Ion-side. Afterward he became part of the scattered Loyalist survivors who gathered at Aeteria, where he represented the Raven Guard Apothecarion. He also witnessed the destruction of the Iron Hands flagship Crown of Flame at Oqueth Minor by Tybalt Marr’s hunter-killer force, an event that hardened his resolve to follow Shadrak Meduson in the war against the Traitors.
+
+The profile then places him at the opening of the Battle of Arrisak, where he served aboard the Raven Guard strike cruiser Plutonian Shore as the senior Apothecary, marked by the red stripe on his Mark VI helm. He is shown carrying the full suite of Apothecarion equipment, and his skill was tested brutally in that battle when a massive plasma fire swept through twenty decks of the ship, killing 300 Legionaries from four different Legions and horribly wounding another 500.
+
+Legionary Kirhane was one of only thirteen survivors of the Raven Guard's 7th Chapter, informally known as the Stormcrows, following the Isstvan V Dropsite Massacre. During the early fighting, a Traitor autocannon severed his left leg below the knee, leaving him confined to a medical encampment as the massacre unfolded. Despite his injuries, Kirhane escaped by piloting the Salamanders Thunderhawk Ohidoran, whose original crew had returned to the battlefield to die alongside their brothers, allowing wounded Loyalists to flee. The Thunderhawk reached the cruiser Warlock, which managed to break through the orbital fighting and escape into the Warp.
+
+The Warlock endured a seven-month journey through increasingly dangerous Warp currents before finally reaching Baal, where the Blood Angels' remaining defenders still upheld their loyalty to the Emperor. Although the world offered Kirhane and the other survivors sanctuary from Horus' armies, it could provide little relief from the trauma of Isstvan V.
+
+Alvarex Maun: Wargear: Artificer armour, Power sword, Bolt pistol, Nightfall pattern strato-vox
+
+## 5. Reading List
+
 - [ ] 16.6. The Face of Treachery (Age of Darkness)
 - [ ] 18. Deliverance Lost
 - [ ] 22.5. Raven's Flight (Shadows of Treachery)

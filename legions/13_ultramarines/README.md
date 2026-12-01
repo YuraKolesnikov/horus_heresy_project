@@ -1,144 +1,16 @@
 # Ultramarines
 
-## Legion Structure
+## 1. Legion Chronicles
 
-From its earliest days, the XIIIth Legion adhered closely to the Emperor's Principia Bellicosa. Its structure consisted of standardised companies of approximately 1,000 Space Marines, grouped into Chapters of ten companies each.
+### 1.1. Origins of the Legiones Astartes
 
-Unlike many other Legions, the XIIIth preserved this organisational system, regarding it as an honoured tradition. After his discovery, Roboute Guilliman refined and expanded the structure rather than replacing it.
+The first warriors of the Legiones Astartes went to war in grey armour, unadorned save for the Emperor's thunder strike symbol. The armour they wore was not new, but the same partially powered armour that had evolved o n Old Earth and was worn by the elite of both the Emperor's armies and the techno-barbarian tribes that had fought against him. 
 
-Guilliman also developed the Legion's practice of studying and adapting other Legions' tactics. He systematically analysed their battlefield successes, identifying effective methods and improving them through careful planning and experimentation.
+Some of this 'Thunder Armour', first named for the Thunder Regiments that were the Legions forebears, was newly forged, but the Emperor's warsmiths also took or cannibalised many suits from the armouries and corpses of conquered foes. As if to mark a break from the wars of the past the armour was cast in storm cloud grey, and bore only the thunderbolt and lightning marks of Imperial unity.
 
-His determination to surpass the original practitioners occasionally created friction with other Primarchs, who resented Guilliman's conviction that even their greatest military achievements could be improved upon.
+Over time Legions gained their own marks of distinction and character, and names — Emperor-given in some cases — came to replace numbers, with many Space Marine companies seeking to single themselves out from their brother Legions. Battle honours were accumulated and the effect of each Legion’s character worked upon them, so that as the Legions expanded to conquer the galaxy, storm cloud grey became granite, silver, viridian, iron, sable, gold, ocean, ash or ice, and by the time of the Triumph at Ullanor, the grey Legions of unity were gone, lost to history.
 
-The Ultramarines favoured tactical versatility and overwhelming force, deliberately maintaining relatively few specialised companies. Instead, specialist equipment and weaponry were distributed throughout the Legion.
-
-Every company was designed to operate independently in virtually any combat environment. Chapters maintained balanced formations of tactical and assault troops, armoured vehicles, artillery, gunships, and transports. When combined, these forces could multiply their effectiveness through coordinated operations.
-
-As the XIIIth Legion expanded into numerous independent Crusade fleets, standardisation became increasingly important. Guilliman prioritised reliable, easily manufactured equipment that could be produced in enormous quantities, supplementing it with local designs where necessary.
-
-This emphasis on flexible, self-sufficient formations and efficient logistics would profoundly influence Space Marine organisation after the Horus Heresy.
-
-Although the Ultramarines generally favoured balanced, versatile formations, several Chapters maintained highly specialised capabilities.
-
-The 4th Chapter, known as the Aurorans, specialised in armoured warfare, operating approximately five times as many armoured vehicles as a standard Ultramarines Chapter.
-
-The 22nd Chapter, known as Nemesis, retained strong Terran traditions and unusually large numbers of Destroyer Marines. It was among the few Ultramarines formations regularly assigned to Exterminatus operations.
-
-Guilliman personally disliked the destructive weaponry employed by Destroyer units, believing that rendering conquered territory uninhabitable undermined the purpose of conquest and liberation.
-
-Nevertheless, unlike Vulkan, he never prohibited such weapons entirely. Guilliman recognised that extreme circumstances might require phosphex, oxygen-destroying weapons, or carbosilic cascades, and refused to deprive his Legion of these options.
-
-The Aurorans and Nemesis Chapters demonstrated that Guilliman's commitment to standardisation still allowed specialised forces when they offered a clear strategic advantage.
-
-The Suzerain Invictarus were among the Ultramarines' most prestigious elite formations, serving as the personal retinues of Ultramar's five Tetrarchs. They combined three responsibilities: battlefield honour guards, defenders of their assigned territories, and enforcers of Imperial law.
-
-Their strength varied considerably between Tetrarchs. Tetrarch Amyntas commanded several thousand Suzerains to maintain order around the troubled worlds of Iax, while Tetrarch Eikos Lamiad maintained only 100, relying partly on the powerful Mechanicum forces defending Konor.
-
-Other Invictarii served throughout the Legion's veteran formations and command hierarchy, gaining leadership experience and preparing for higher responsibilities. However, only a small proportion of Ultramarines veterans and officers belonged to this elite organisation.
-
-The Vigil Opertii formed Ultramar's covert internal security service. Operating under the authority of the Invictarus, they suppressed internal threats and supervised the defence militias of the Five Hundred Worlds.
-
-Their operatives were primarily augmented humans who had failed to qualify for service as Space Marines, but remained capable of serving the Imperium in other capacities.
-
-Unlike conventional Ultramarines, the Vigil Opertii specialised in discreet operations where the presence of a Space Marine would attract unwanted attention. Their methods may have been inspired by the covert organisations of other Legions, although they operated under a strict code of conduct.
-
-Together, the Suzerain Invictarus and Vigil Opertii demonstrated how Guilliman integrated military command, civil administration, and internal security into the governance of Ultramar.
-
-The Ultramarines operated under a rigid but highly flexible command hierarchy, with clearly defined responsibilities for every Legionary.
-
-Roboute Guilliman held supreme command, determining the Legion's strategic objectives and personally directing whichever fleet or war zone he occupied.
-
-Beneath him, 25 Chapter Masters each commanded approximately 10,000 Space Marines, supported by senior officers known as the Legatii. Every Chapter contained ten companies of roughly 1,000 Legionaries, each led by a Captain responsible for combat operations, training, and readiness.
-
-Although some Chapters preserved heraldry and traditions from the original Terran-born War-born, Guilliman gradually standardised the entire Legion. By the end of the Great Crusade, all formations followed essentially the same organisational structure.
-
-With approximately 250,000 Legionaries across 25 Chapters, the Ultramarines functioned as a single cohesive military force. Their integrated command system allowed them to assemble enormous armies for major campaigns or divide seamlessly into smaller, independently operating detachments.
-
-This combination of standardisation, discipline, and operational flexibility was central to the XIIIth Legion's extraordinary military effectiveness.
-
-Ultramar's military administration operated separately from the XIIIth Legion's crusading command structure. While Chapter Masters and Captains led the Legion's expeditionary armies, five Tetrarchs governed and defended the realm itself.
-
-Each Tetrarch was appointed by Guilliman as the military ruler of one of Ultramar's five principal worlds, exercising authority over its surrounding sub-sector. Guilliman personally ruled Macragge and Ultramar's core worlds, although his seneschal handled much of their daily administration during his campaigns.
-
-The Legatii held ranks equivalent to Legion Praetors and commanded specialised formations outside the regular Chapter structure. Their responsibilities included directing Ultramar's garrison forces and leading the Tetrarchs' elite Suzerain Invictarus retinues.
-
-Other Legatii controlled vital institutions of Ultramar: one commanded the twin Evocatii Chapters and the training world of Armatura, ensuring a continuous supply of recruits, while another oversaw the Vigil Opertii, Ultramar's powerful and feared internal security organisation.
-
-This parallel hierarchy allowed Guilliman to conduct distant conquests while maintaining effective military control, recruitment, and internal order throughout the Five Hundred Worlds.
-
-Despite being the largest Space Marine Legion, the Ultramarines possessed a comparatively modest naval fleet. Roboute Guilliman preferred to rely on the Imperial Armada for major fleet engagements and large-scale orbital bombardments, while maintaining Legion vessels optimised for planetary invasions and close assault.
-
-The Ultramarines operated fewer than 30–35 heavy capital ships, most of them ageing vessels dating back to the early Great Crusade. Several had been lost in battle, including their original flagship during the Osiris Cluster disaster. Only a handful of newer battleships had been added under Guilliman, notably two powerful Gloriana-class vessels.
-
-The majority of the Legion's fleet consisted of cruisers, smaller battle barges, strike cruisers, frigates, and fast patrol craft, many manufactured in Ultramar's own shipyards.
-
-This composition provided exceptional flexibility for transporting and deploying the Legion's numerous Chapters, but limited its strength in major naval engagements.
-
-In overall fleet tonnage and firepower, the Ultramarines ranked only in the middle tier of the Legions, considerably behind the Imperial Fists in destructive power and the Death Guard in their number of heavy capital ships.
-
-Guilliman deliberately prioritised planetary warfare and operational mobility over naval supremacy, relying on cooperation with the Imperial Armada to compensate for his Legion's relatively limited heavy warship strength.
-
-Before the Battle of Calth, Guilliman recalled 20 of the Ultramarines' 25 Chapters, concentrating approximately 200,000 Space Marines and vast supporting forces for the planned Ghaslakh Crusade. Fourteen Chapters assembled at Saturn before proceeding to Calth.
-
-The betrayal inflicted catastrophic losses on the XIIIth Legion. Of the approximately 200,000 Ultramarines deployed, no more than 40,000 are estimated to have escaped the Calth system. Many others were killed, wounded, or trapped beneath the planet's irradiated surface.
-
-Five Chapters were spared the initial massacre:
-
-7th Chapter: Fighting a dangerous Khrave infestation in the Eastern Fringe.
-
-10th Chapter: Operating too far away on the north-eastern frontier to be recalled.
-
-19th, 24th and 25th Chapters: Stationed across Ultramar, with the latter two belonging to the Evocatii training organisation.
-
-The Ultramarines fleet suffered equally devastating losses. Much of its capital ship and cruiser strength was destroyed, missing, or rendered unfit for combat, leaving the Legion heavily dependent on smaller vessels for transport and defence.
-
-Guilliman immediately began rebuilding his naval strength, appropriating available Imperial Armada warships, modifying them for Space Marine operations, and prioritising the capture of enemy vessels through boarding actions.
-
-The speed of this recovery was extraordinary, demonstrating the organisational resilience that would allow the Ultramarines to remain a formidable military force despite the catastrophe at Calth.
-
-...Ultramarines had already been the first to breach the mark of 100,000 Space Marines...
-
-## Legion Stratagems
-
-Observed Strategic Tendencies: Mass Assault, Targeted Decimation, Planetary Interdiction, Liberation and Limited Theatre Compliance Campaigns.
-
-Domains: The Realm of Ultramar (a semi-autonomous administrative region of the Ultima Segmentum, accorded full rights of governance and muster by decree of the Emperor, comprising a division popularly known as the Five Hundred Worlds). Primary Legion headquarters centred on the world of Macragge (strategic command and primary armoury), secondary Legion establishments at Armatura (Legion training and indoctrination hub), Konor (forge and secondary armoury) and Calth (fleet base, under re-construction and expansion at the outbreak of the Heresy). Several outpost stations and their attendant colonies established beyond the borders of Ultramar during the Great Crusade (Honorum, Ulixis, Gathis Secondus, etc).
-
-At the outbreak of the Horus Heresy, the Ultramarines were among the Imperium's most powerful military forces, numbering approximately 250,000 Space Marines and controlling the vast realm of Ultramar. Their greatest strength lay in their exceptional recruitment, training, and logistical infrastructure, which allowed the XIIIth Legion to recover from losses that might permanently cripple other Legions. This immense military potential made the Ultramarines a primary target of Horus' conspiracy, culminating in the devastating betrayal at Calth. Yet the Legion's celebrated reputation concealed a more complicated history. Its rise to power involved secrets deliberately withheld from Imperial records, as well as strained and sometimes openly antagonistic relationships with other Space Marine Legions. These unresolved rivalries and hidden events would ultimately contribute to the tragedy at Calth and influence the wider Horus Heresy.
-
-## Legion Armory
-
-## Legion Heraldry and Colors
-
-## Legion Warriors
-
-Ultramarines Iconography and Armour
-
-This one’s armour, like the craft it emerged from, was a deep and beautiful cobalt, trimmed with bronze so polished it gleamed close to gold. Its eyes were slanted red slits in a stoic facemask.
-
-Legionary Peleos of the Ultramarines 7th Chapter participated in the final campaign against the xenos Osiran Psybrids, serving with the Eurydice Retribution Taskforce aboard the warship Thunder of Hera. Peleos fought in the second wave of a boarding assault against an alien nomad-ship, advancing behind the 1st Chapter's Terminators. His company planted demolition charges that played a crucial role in the vessel's destruction. He wore mid-production Mk II power armour manufactured on Mars, bearing Veteran Tactical Legionary insignia and a marksmanship honour awarded ten years earlier during the Uttaus Compliance.
-
-Legionary Naevius of the Ultramarines 112th Company was recruited from Orpheus Prime, having distinguished himself in the ritual games of his world's annual tribal levy. At the Battle of Calth, he had served in the XIIIth Legion for four years. Following devastating losses during the Word Bearers' betrayal, Sergeant Anchise rallied the survivors of the 112th Company. Naevius fought alongside his sergeant throughout the advance on Lanshear. Naevius wore Mk IV Maximus power armour, issued upon his induction, with the XIIIth Legion numeral on his left knee and Tactical Squad insignia on his right shoulder. After the massacre, Anchise reorganised his surviving warriors according to their individual skills and experience, abandoning conventional squad distinctions to create a more effective fighting force.
-
-Legionary Varinius was an experienced Ultramarines warrior of the 9th Chapter, serving in a Breacher squad aboard the battle barge Phaunos. His combat achievements had earned him consideration for promotion to a Veteran Tactical squad. Varinius specialised in shipboard security and counter-boarding warfare, having distinguished himself during the Hydras Reach campaign in 001.M31. During the Battle of Calth, Varinius and his squad successfully repelled three separate Word Bearers boarding assaults against the Phaunos. He wore late-production Mk III Iron Armour and carried a veteran Breacher shield. Its markings identified the Phaunos as flagship of the 402nd Ultramarines Flotilla and Varinius as a member of the 9th Chapter. An honour insignia on his right knee commemorated his expertise in void warfare.
-
-Legionary Sarervan was a veteran of the Ultramarines Invictarii, having served for thirty years and earned Roboute Guilliman's personal approval. Considered a promising future commander, he served in the command squad of Captain Teutona. During the Battle of Calth, Captain Teutona was killed by frenzied Traitor auxiliaries. Sarervan assumed command of the surviving Ultramarines and led their desperate resistance for another six hours, until the fall of the Dainhold Manufactoria. As an Invictarii, Sarervan wore elaborately decorated Mk IV Maximus artificer armour, combining heraldic traditions from Macragge and ancient Terra. His armour displayed victory laurels, Ultramar's Ultima symbol, the lightning bolts and raptor head of Terran Unification, and the Imperial eagle, reflecting both his elite status and the Legion's heritage.
-
-Centurion Lucius Cassian was a distinguished Ultramarines officer and former member of the Invictarus Suzerains, having served in the Primarch's honour guard on three occasions and fought in twelve battles.
-
-Recognised by Marius Gage as a promising commander, Cassian had been selected by Guilliman to lead the 213th Company, although he would never learn of his intended promotion. During the Battle of Calth, Cassian fought aboard the Macragge's Honour. He rallied several dozen Legionaries and naval armsmen to defend the flagship's starboard primary enginarium against a horde of daemons. Cassian and his warriors were killed, but their sacrifice saved the vital enginarium, helping preserve the flagship. He wore artificer-crafted Mk IV Maximus power armour, decorated with insignia commemorating his service among the Invictarus Suzerains. His helmet crest identified his rank as Centurion.
-
-Legionary Klion was a veteran of the Ultramarines 13th Chapter, having served for 45 years, including almost a decade fighting xenos threats along the borders of Ultramar's Prohibited Zone. Klion had suffered injuries so severe that he was repeatedly considered for Dreadnought interment. However, his Chapter's isolation forced its Apothecaries to rely on extensive surgery and prolonged recovery, allowing him to return to active service each time. He wore Cataphractii Terminator armour, which he had used for nearly ten years and which was restored to almost pristine condition before the Calth muster. During the Battle of Calth, Klion suffered another near-fatal wound, but this time at the hands of fellow Space Marines rather than xenos, marking a bitter turning point in his long military career.
-
-Legionary Solon was the standard bearer of the 3rd Battalion of the Ultramarines 11th Chapter, earning the honour after ten years of frontline service. His armour displayed several distinctions, including a laurel-and-skull emblem indicating his appointment by a Chapter Master and a personal marking commemorating his previous service in Veteran Tactical squads. During the Battle of Calth, Solon fought at Sylator, where his heavily outnumbered battalion faced the thousands-strong 199th Thorion Yeomanry, a Traitor militia formation serving the Word Bearers. Even when the enemy revealed grotesque mutations and unleashed Warp powers, Solon held his ground, carrying the battalion's standard and inspiring his brothers to continue fighting. His unwavering courage helped the Ultramarines defend Sylator, despite overwhelming numbers and supernatural threats.
-
-Apothecary Theon was stationed at his Chapter's command post near the Bay of Lisko when the Word Bearers launched their betrayal at Calth. As Calth Veridian Anchor was destroyed, Theon and his fellow Apothecaries abandoned their orbital transport and prepared to treat the casualties caused by falling wreckage. Within an hour, the landing zone was devastated, with thousands of Ultramarines, Imperial soldiers, and civilians killed or wounded. Despite being unable to save most casualties, Theon served courageously and recovered the progenoid glands of dozens of fallen Legionaries, preserving their gene-seed for future generations of Ultramarines. He wore modified Mk IV power armour with specialised medical equipment and several honours awarded by Legion High Command. Its ceremonial marbled finish demonstrated that the Ultramarines had not anticipated combat when the betrayal began.
-
-Legionary Kletos was a veteran Destroyer Marine of the Ultramarines 22nd Chapter, known as Nemesis, stationed in the highlands of Thracius during the Calth muster. The Nemesis Chapter specialised in unconventional weapons and tactics, including the devastating weaponry employed by Destroyer squads. Its formations were deliberately stationed away from Calth's population centres because of their hazardous equipment. Kletos wore mid-production Mk II Crusade Armour with predominantly black Destroyer heraldry. His left shoulder bore a veteran's laurel, while his right displayed the distinctive three-pointed Destroyer insignia. The Terran Raptor emblem at his waist identified him as a Terran-born veteran of the early Great Crusade. His unusual forearm markings belonged to a heraldic tradition observed among Destroyer units of the Ultramarines, Emperor's Children, and Raven Guard.
-
-## Legion Chronicles
-
-### Early Great Crusade — Origins of the XIII Legion
+### 1.2. Early Great Crusade — Origins of the XIII Legion
 
 During the early Great Crusade, the XIIIth Legion numbered approximately 8,000 Space Marines and participated in the Emperor's campaigns to reclaim the Segmentum Solar. They distinguished themselves during the Liberation of Diurnus, the destruction of the Scorvidian xenos empire, and independent conquests of worlds such as Lorin Sigma, Sekel's Landing, and Ne'deble.
 
@@ -166,7 +38,7 @@ The XIIIth deliberately retained its numerical designation rather than adopting 
 
 Their greatest test, however, was still approaching, one that would challenge both their developing military doctrine and their pride.
 
-### Septus XII and the Osiran Psybrids
+### 1.3. Septus XII and the Osiran Psybrids
 
 By 833.M30, the XIIIth Legion had grown to approximately 33,000 Space Marines, operating primarily through the autonomous 11th Expeditionary Fleet.
 
@@ -204,7 +76,7 @@ The mysterious enemy, now designated the Osiran Psybrids, had vanished. The Impe
 
 Under Marius Gage, the XIIIth Legion reclaimed the cluster and swore vengeance against the Psybrids. However, the defeat had deeply damaged the Legion's confidence. Its warriors became increasingly withdrawn, pursuing victories with relentless determination while avoiding the recognition they had once sought.
 
-### Rediscovery of Roboute Guilliman and the Five Hundred Worlds
+### 1.4. Rediscovery of Roboute Guilliman and the Five Hundred Worlds
 
 The Legion's greatest hope was reunion with its missing Primarch. Unknown to its warriors, the Emperor had already discovered evidence of Roboute Guilliman's existence more than two years before the disaster at Septus.
 
@@ -248,7 +120,7 @@ Ultramar had meanwhile grown into the Five Hundred Worlds, effectively forming a
 
 This extraordinary strength ultimately made Guilliman and his Legion an unavoidable target for Horus. The Warmaster needed the Ultramarines neutralised, while Lorgar sought revenge for Monarchia. Together, these ambitions would culminate in the betrayal at Calth.
 
-### The Prohibited Zone of Ultramar
+### 1.5. The Prohibited Zone of Ultramar
 
 The 12th Expeditionary Fleet discovered a mysterious forbidden region beyond Ultramar, containing numerous resource-rich paradise worlds resembling Eldar Maiden Worlds. However, Navigators and Astropaths detected an ancient darkness and an enormous disturbance in the Warp, possibly originating from an event even older than the Fall of the Eldar.
 
@@ -264,16 +136,16 @@ Roboute Guilliman later assumed responsibility for enforcing the quarantine, est
 
 The worlds remain uninhabited and strictly forbidden, their mysterious human-killing plague still posing an existential threat to Imperial exploration and settlement.
 
-### Dawn of Horus Heresy
+### 1.6. Dawn of Horus Heresy
 He (Horus) commanded the Primarchs Lion El’Jonson, Sanguinius and Roboute Guilliman to muster their Legions in preparation for a series of missions in the Signus Cluster and Veridian systems, each in dangerous and cut-off regions of space.» (While preparing for striking Istvaan III)
 
-### Betrayal at Calth
+### 1.7. Betrayal at Calth
 
 - Horus diverted almost the entire XIII Legion toward the Eastern Fringe under the pretext of fighting the Orks of the Ghaslakh Empire. The Word Bearers betrayed the Ultramarines at Calth, severing reliable communication with Terra.
 
-### Battle of Calth [007.M31]
+### 1.8. Battle of Calth [007.M31]
 
-#### The Shadow War before Calth
+#### 1.8.1. The Shadow War before Calth
 
 Ultramar, ruled by Roboute Guilliman and defended by the XIIIth Legion, was one of the Imperium’s greatest military and industrial strongholds. Comprising over 500 worlds, it possessed enormous manufacturing capacity, hundreds of Imperial Army regiments, and one of the largest Space Marine Legions.
 
@@ -287,7 +159,7 @@ Guilliman gathered his scattered forces at Saturn before departing for Calth, mo
 
 The Word Bearers arrived at Calth only after most Ultramarines had assembled, having participated in the atrocities at Isstvan. The stage was now set for one of the most devastating betrayals of the Horus Heresy.
 
-#### Battle for Calth Near-Space
+#### 1.8.2. Battle for Calth Near-Space
 
 The Battle of Calth began with the mysterious capture of the Campanile, an ageing Imperial fleet auxiliary vessel, in the outer reaches of the Veridia System. Its entire crew disappeared or was killed, and the ship fell under the control of an unknown Warp-related force, possibly as part of a ritual orchestrated by Lorgar.
 
@@ -355,7 +227,7 @@ The conversation ended in a horrifying supernatural attack. Lorgar's hololithic 
 
 With Guilliman apparently lost and the bridge of the Macragge's Honour devastated, the Ultramarines suffered another catastrophic blow to their command structure.
 
-#### Betrayal on Calth
+#### 1.8.3. Betrayal on Calth
 
 The massacre on Calth's surface was a carefully orchestrated genocide, planned years before the Word Bearers' arrival. Rather than a spontaneous act of revenge, the attack formed part of a deliberate campaign serving the Legion's increasingly sinister objectives.
 
@@ -421,7 +293,7 @@ During the later Scouring, the Unmarked were frequently assigned separate operat
 
 Many were among the first formations separated during the Second Founding, preserving traditions and attitudes closer to those of the Ultramarines before the Horus Heresy.
 
-#### Battle for the Macragge's Honour
+#### 1.8.4. Battle for the Macragge's Honour
 
 The daemonic explosion aboard the Macragge's Honour tore open its bridge and hurled Roboute Guilliman into the void. The Primarch was caught in the creature's writhing remains as he was violently expelled through the breached hull.
 
@@ -491,7 +363,7 @@ Guilliman's return transformed the Ultramarines' morale. His warriors eventually
 
 For the first time since the betrayal began, the XIIIth Legion had reason to believe it could survive the Battle of Calth.
 
-#### Ashes of Calth
+#### 1.8.5. Ashes of Calth
 
 Despite suffering devastating losses, the Ultramarines began organising a coordinated resistance across Calth. The Word Bearers controlled orbital space, most strategic objectives, and the major cities, but their obsession with ritual slaughter and seemingly pointless destruction gave the XIIIth Legion valuable opportunities to regroup.
 
@@ -521,7 +393,7 @@ The Flayed Hand then deployed 200 fresh Cataphractii Terminators against the exh
 
 The defenders were ultimately annihilated. By dawn, only their corpses remained, mounted on the manufactoria walls as gruesome trophies by the victorious Word Bearers.
 
-#### Battle of Ithraca
+#### 1.8.6. Battle of Ithraca
 
 The Battle of Ithraca was one of the most devastating engagements of the Battle of Calth, foreshadowing the supernatural horrors that would engulf the Imperium during the Horus Heresy.
 
@@ -675,7 +547,7 @@ Every remaining Titan of Legio Praesagius was lost at Ithraca. Their sacrifice n
 
 The Battle of Ithraca ended in a catastrophic Loyalist defeat, but the True Messengers' final resistance preserved thousands of warriors who would carry the memory of their sacrifice into the wider Horus Heresy.
 
-#### Calth — Epilogue
+#### 1.8.7. Calth — Epilogue
 
 By the twentieth hour of the Battle of Calth, the Ultramarines faced near-annihilation, yet continued fighting both in orbit and on the surface. Guilliman, First Chapter Master Marius Gage, and Captain Remus Ventanus emerged as key figures in organising the Legion's recovery.
 
@@ -711,9 +583,9 @@ Before departing, Guilliman swore to return and liberate Calth, recognising that
 
 The Ultramarines had survived the attempt to annihilate them, but the Shadow Crusade against Ultramar had only begun.
 
-### The Ultima Taskforce
+### 1.9. The Ultima Taskforce
 
-#### The Ultima Taskforce
+#### 1.9.1. The Ultima Taskforce
 
 Following the catastrophic Battle of Calth, Roboute Guilliman recognised that the Ultramarines were dangerously unprepared for the supernatural weapons employed by the Word Bearers. Although he had previously obeyed the Emperor's restrictions on psychic warfare, the devastation demonstrated that conventional military doctrine alone could not counter the growing Daemonic threat.
 
@@ -723,13 +595,13 @@ Drawing upon captured Word Bearers, their knowledge of forbidden rituals, and th
 
 Eventually, widespread supernatural disturbances forced the taskforce to relocate to a concealed laboratory on Prandium, where its members received greater resources and continued their research into weaponising captured Warp entities. The ultimate fate of the Ultima Taskforce remains uncertain, although later Imperial accounts suggest that its activities were eventually suppressed or concealed.
 
-### Shadow Crusade
+### 1.10. Shadow Crusade
 
 - Lorgar and Angron attacked Guilliman's Ultramarines in the Shadow Crusade. The Ruinstorm and the surrounding campaigns isolated the Legion; Guilliman eventually came to believe Terra had fallen.
 
-### Sanguinius and Imperium Secundus
+### 1.11. Sanguinius and Imperium Secundus
 
-##### Sanguinius and Imperium Secundus
+#### 1.11.1. Sanguinius and Imperium Secundus
 
 Following their costly victory at Signus, Sanguinius and the Blood Angels travelled toward Ultramar, where Roboute Guilliman was establishing what would become Imperium Secundus. The IX Legion had escaped annihilation, but thousands of its warriors had died, and the survivors carried the psychological and spiritual consequences of their encounter with Chaos.
 
@@ -737,15 +609,294 @@ The chronicler presents Guilliman's ambitions with considerable suspicion. His a
 
 This respite could not heal the Legion's deeper wounds. The curse awakened at Signus remained within the Blood Angels, and neither their kinship with the Ultramarines nor further victories could eradicate it. Eventually, Sanguinius departed Ultramar for Terra, where the final confrontation of the Heresy awaited at the Eternity Gate.
 
-### Fragmented Legion Operations [007–010.M31]
+### 1.12. Fragmented Legion Operations [007–010.M31]
 
 The Ultramarines spent much of 007–008.M31 defending Ultramar against Angron and Lorgar. However, detached XIIIth Legion forces remained stationed on distant worlds such as Molech or accompanied Rogue Trader expeditionary fleets. Some operated independently until contact with Guilliman could be restored.
 
 Ultramarines Assault-Captain Roscius led an independent company which captured a Sons of Horus strike cruiser at Plutol and subsequently operated it against traitors. Knights-Errant Tylos Rubio joined Malcador's clandestine force after renouncing the Edict of Nikaea.
 
-## Character Candidates
+### 1.13. Historical context and the wider war
 
-## Reading List
+#### 1.13.1. The Age of Darkness — Dispersed Legions and Blackshields
+
+By 007.M31, Horus had largely neutralised the major Loyalist Legions. The Imperial Fists under Rogal Dorn were defending Terra, the Ultramarines had suffered catastrophic losses at Calth, and the Blood Angels, White Scars, and Dark Angels were scattered or isolated. Lorgar's Ruinstorm made communication and reinforcement between distant Legion forces almost impossible.
+
+Many Space Marine detachments were consequently forced to fight independently, often without orders from their Primarchs. These small formations conducted raids, assassinations, and defensive campaigns that became known as the Shadow Wars.
+
+Ultramarines Assault-Captain Roscius became a notable commander of these independent forces. His company captured a Sons of Horus strike cruiser at Plutol, subsequently using it against the Death Guard and Traitor Mechanicum. He eventually commanded over 3,000 Legionaries drawn from as many as four Legions, conducting raids against Traitor supply lines before his last recorded action at Duthovan.
+
+The Shattered Legions' campaign of vengeance gradually evolved into a brutal shadow war fought far behind enemy lines. Initially targeting communications, supply routes, and strategic installations, these scattered Astartes formations increasingly engaged one another in bitter battles driven by personal hatred and revenge.
+
+Their formations rarely exceeded a thousand warriors, generally operating from captured warships or small strike cruisers. Leadership depended heavily on powerful individuals capable of uniting warriors from different backgrounds, sometimes even from formerly hostile Legions.
+
+Other Blackshield groups were responsible for atrocities on an even greater scale. The Umbral Hundred devastated twelve systems in the Chonma Sector during 011.M31, while the Company of the Sundered established its own dominion at Boras Minor.
+
+A particularly mysterious category consisted of Space Marines who actively rebelled against their own Primarchs, abandoning their Legion's identity to fight their former brothers. Their numbers and origins remain largely unknown.
+
+#### 1.13.2. Dispersed Legion Forces [007–010.M31]
+
+Between 007.M31 and 010.M31, the Ruinstorm fragmented the Legiones Astartes across the galaxy. Although most Legions continued fighting under their Primarchs, countless detached formations lost contact with their commanders and were forced to operate independently, sometimes without knowing which side their Legion had joined.
+
+Together, these campaigns reveal a galaxy-wide war fought by fragmented Legions, where many Space Marines operated far beyond their Primarchs' immediate control, pursuing independent campaigns of survival, vengeance, and destruction.
+
+#### 1.13.3. Chronology of the Great Betrayal and Age of Darkness
+
+007.M31: The Calth Conjunction. The Word Bearers betrayed the Ultramarines during their supposed joint muster against the Orks. Their true objective was a ritual involving the Veridia star, creating the Ruinstorm, which divided the galaxy and severely disrupted Warp travel and communication.
+
+007–008.M31: The Shadow Crusade. Lorgar and Angron invaded Ultramar, devastating the Five Hundred Worlds and attempting to destroy Guilliman's power base while drawing Loyalist forces away from Terra.
+
+007–017.M31: The Underworld War. The surviving Ultramarines and Word Bearers continued fighting beneath Calth's devastated surface. The subterranean conflict lasted ten years, ending with the elimination of the remaining Traitors.
+
+#### 1.13.4. Strategic Situation after the Dropsite Massacre [006–007.M31]
+
+The Word Bearers and World Eaters were assigned one of Horus' most important objectives: the destruction of Ultramar. Their devastating campaigns across the eastern Imperium were intended to eliminate Roboute Guilliman's realm, one of the strongest remaining centres of Loyalist resistance.
+
+#### 1.13.5. The Imperium and the Warp
+
+The collapse of Imperial authority encouraged further catastrophes. Refugee fleets brought together followers of previously isolated religious cults, sometimes combining fragments of ancient rituals into dangerous new practices. The collective terror of entire populations resonated within the Warp, contributing to widespread Daemonic incursions. Cultists and rebels rose against Imperial governors, while long-suppressed xenos powers seized the opportunity to reclaim territory. Among the threats that resurfaced were the Unspeakable King and the horrors associated with Du'Maash. Quarantined alien civilisations discovered that their Imperial blockades had disappeared, while other hostile species expanded into abandoned Imperial territories. With surviving records fragmentary, later historians could not always distinguish genuine Daemonic attacks from the depredations of newly resurgent xenos.
+
+The Imperium's defenders were overwhelmed by the scale of the catastrophe. Following Isstvan, Calth, Signus, and other devastating engagements, the Legiones Astartes had been divided and scattered across the galaxy. Surviving Loyalist formations conducted guerrilla campaigns against the Traitors but could rarely halt their advance. The Imperial Army was similarly fractured, its forces either fighting one another or responding to countless desperate requests for reinforcement. Planetary garrisons struggled to contain refugee movements, while mistrust between neighbouring systems increasingly replaced cooperation.
+
+Such incidents progressively weakened the boundaries between reality and the Warp. Repeated Daemonic manifestations and the activation of forbidden technoarcana created new breaches across the galaxy, allowing the Ruinstorm to expand and increasingly manifest under its own power. Each confrontation with the supernatural, whether intended to contain or exploit it, risked strengthening the very forces threatening the Imperium.
+
+Together, these developments reveal three fundamentally different responses to the Warp during the Heresy: Lorgar sought spiritual union with its powers, Horus and the Alpha Legion attempted to exploit them as instruments of war, while Guilliman reluctantly studied them to defend humanity against their influence.
+
+Looking back, the chronicler identifies numerous moments when humanity's fate might have been fundamentally altered. Had Guilliman learned of Isstvan before Calth, Sanguinius escaped the catastrophe of Signus, Magnus obeyed the Edict of Nikaea, or Jaghatai Khan received greater recognition from the Emperor, the Heresy might have unfolded differently. Similarly, the Alpha Legion might have used its forbidden knowledge to save the Imperium rather than follow Horus and the mysterious Outsider. The chronicler even raises the disturbing possibility that a swift victory for Horus might have spared humanity the endless suffering that followed. Yet these possibilities remain nothing more than the desperate speculation of survivors burdened by grief and guilt.
+
+In the aftermath of the Siege, Terra was largely abandoned by its superhuman defenders, who departed to hunt the fleeing Traitors. Rogal Dorn remained consumed by grief and anger, struggling to rebuild the devastated Imperium while clinging to the Emperor's shattered dream. Roboute Guilliman, whose Legion had not fought on Terra during the Siege, instead concentrated on cultivating relationships with the emerging Imperial leadership and shaping the political narrative of the coming age. The chronicler viewed both Primarchs with suspicion, regarding their conduct as evidence of the weaknesses inherent in the Emperor's creations. The people of Terra had learned to fear their supposed protectors, yet continued placing their hopes in the Primarchs rather than the ordinary humans who had endured the Siege and sacrificed so much.
+
+Most troubling was the fear that the future rulers of Terra would suppress the lessons of the Heresy, concealing uncomfortable truths and perpetuating the ignorance that had contributed to the Imperium's downfall. Even the surviving chroniclers, armed with knowledge of the Emperor's mistakes and the true nature of Chaos, could no longer be certain that humanity possessed the means to escape its fate.
+
+The Emperor's dream of an enlightened and united humanity had died, leaving an Imperium that might survive for millennia but would never truly recover what it had lost.
+
+## 2. Legion Structure
+
+From its earliest days, the XIIIth Legion adhered closely to the Emperor's Principia Bellicosa. Its structure consisted of standardised companies of approximately 1,000 Space Marines, grouped into Chapters of ten companies each.
+
+Unlike many other Legions, the XIIIth preserved this organisational system, regarding it as an honoured tradition. After his discovery, Roboute Guilliman refined and expanded the structure rather than replacing it.
+
+Guilliman also developed the Legion's practice of studying and adapting other Legions' tactics. He systematically analysed their battlefield successes, identifying effective methods and improving them through careful planning and experimentation.
+
+His determination to surpass the original practitioners occasionally created friction with other Primarchs, who resented Guilliman's conviction that even their greatest military achievements could be improved upon.
+
+The Ultramarines favoured tactical versatility and overwhelming force, deliberately maintaining relatively few specialised companies. Instead, specialist equipment and weaponry were distributed throughout the Legion.
+
+Every company was designed to operate independently in virtually any combat environment. Chapters maintained balanced formations of tactical and assault troops, armoured vehicles, artillery, gunships, and transports. When combined, these forces could multiply their effectiveness through coordinated operations.
+
+As the XIIIth Legion expanded into numerous independent Crusade fleets, standardisation became increasingly important. Guilliman prioritised reliable, easily manufactured equipment that could be produced in enormous quantities, supplementing it with local designs where necessary.
+
+This emphasis on flexible, self-sufficient formations and efficient logistics would profoundly influence Space Marine organisation after the Horus Heresy.
+
+Although the Ultramarines generally favoured balanced, versatile formations, several Chapters maintained highly specialised capabilities.
+
+The 4th Chapter, known as the Aurorans, specialised in armoured warfare, operating approximately five times as many armoured vehicles as a standard Ultramarines Chapter.
+
+The 22nd Chapter, known as Nemesis, retained strong Terran traditions and unusually large numbers of Destroyer Marines. It was among the few Ultramarines formations regularly assigned to Exterminatus operations.
+
+Guilliman personally disliked the destructive weaponry employed by Destroyer units, believing that rendering conquered territory uninhabitable undermined the purpose of conquest and liberation.
+
+Nevertheless, unlike Vulkan, he never prohibited such weapons entirely. Guilliman recognised that extreme circumstances might require phosphex, oxygen-destroying weapons, or carbosilic cascades, and refused to deprive his Legion of these options.
+
+The Aurorans and Nemesis Chapters demonstrated that Guilliman's commitment to standardisation still allowed specialised forces when they offered a clear strategic advantage.
+
+The Suzerain Invictarus were among the Ultramarines' most prestigious elite formations, serving as the personal retinues of Ultramar's five Tetrarchs. They combined three responsibilities: battlefield honour guards, defenders of their assigned territories, and enforcers of Imperial law.
+
+Their strength varied considerably between Tetrarchs. Tetrarch Amyntas commanded several thousand Suzerains to maintain order around the troubled worlds of Iax, while Tetrarch Eikos Lamiad maintained only 100, relying partly on the powerful Mechanicum forces defending Konor.
+
+Other Invictarii served throughout the Legion's veteran formations and command hierarchy, gaining leadership experience and preparing for higher responsibilities. However, only a small proportion of Ultramarines veterans and officers belonged to this elite organisation.
+
+The Vigil Opertii formed Ultramar's covert internal security service. Operating under the authority of the Invictarus, they suppressed internal threats and supervised the defence militias of the Five Hundred Worlds.
+
+Their operatives were primarily augmented humans who had failed to qualify for service as Space Marines, but remained capable of serving the Imperium in other capacities.
+
+Unlike conventional Ultramarines, the Vigil Opertii specialised in discreet operations where the presence of a Space Marine would attract unwanted attention. Their methods may have been inspired by the covert organisations of other Legions, although they operated under a strict code of conduct.
+
+Together, the Suzerain Invictarus and Vigil Opertii demonstrated how Guilliman integrated military command, civil administration, and internal security into the governance of Ultramar.
+
+The Ultramarines operated under a rigid but highly flexible command hierarchy, with clearly defined responsibilities for every Legionary.
+
+Roboute Guilliman held supreme command, determining the Legion's strategic objectives and personally directing whichever fleet or war zone he occupied.
+
+Beneath him, 25 Chapter Masters each commanded approximately 10,000 Space Marines, supported by senior officers known as the Legatii. Every Chapter contained ten companies of roughly 1,000 Legionaries, each led by a Captain responsible for combat operations, training, and readiness.
+
+Although some Chapters preserved heraldry and traditions from the original Terran-born War-born, Guilliman gradually standardised the entire Legion. By the end of the Great Crusade, all formations followed essentially the same organisational structure.
+
+With approximately 250,000 Legionaries across 25 Chapters, the Ultramarines functioned as a single cohesive military force. Their integrated command system allowed them to assemble enormous armies for major campaigns or divide seamlessly into smaller, independently operating detachments.
+
+This combination of standardisation, discipline, and operational flexibility was central to the XIIIth Legion's extraordinary military effectiveness.
+
+Ultramar's military administration operated separately from the XIIIth Legion's crusading command structure. While Chapter Masters and Captains led the Legion's expeditionary armies, five Tetrarchs governed and defended the realm itself.
+
+Each Tetrarch was appointed by Guilliman as the military ruler of one of Ultramar's five principal worlds, exercising authority over its surrounding sub-sector. Guilliman personally ruled Macragge and Ultramar's core worlds, although his seneschal handled much of their daily administration during his campaigns.
+
+The Legatii held ranks equivalent to Legion Praetors and commanded specialised formations outside the regular Chapter structure. Their responsibilities included directing Ultramar's garrison forces and leading the Tetrarchs' elite Suzerain Invictarus retinues.
+
+Other Legatii controlled vital institutions of Ultramar: one commanded the twin Evocatii Chapters and the training world of Armatura, ensuring a continuous supply of recruits, while another oversaw the Vigil Opertii, Ultramar's powerful and feared internal security organisation.
+
+This parallel hierarchy allowed Guilliman to conduct distant conquests while maintaining effective military control, recruitment, and internal order throughout the Five Hundred Worlds.
+
+Despite being the largest Space Marine Legion, the Ultramarines possessed a comparatively modest naval fleet. Roboute Guilliman preferred to rely on the Imperial Armada for major fleet engagements and large-scale orbital bombardments, while maintaining Legion vessels optimised for planetary invasions and close assault.
+
+The Ultramarines operated fewer than 30–35 heavy capital ships, most of them ageing vessels dating back to the early Great Crusade. Several had been lost in battle, including their original flagship during the Osiris Cluster disaster. Only a handful of newer battleships had been added under Guilliman, notably two powerful Gloriana-class vessels.
+
+The majority of the Legion's fleet consisted of cruisers, smaller battle barges, strike cruisers, frigates, and fast patrol craft, many manufactured in Ultramar's own shipyards.
+
+This composition provided exceptional flexibility for transporting and deploying the Legion's numerous Chapters, but limited its strength in major naval engagements.
+
+In overall fleet tonnage and firepower, the Ultramarines ranked only in the middle tier of the Legions, considerably behind the Imperial Fists in destructive power and the Death Guard in their number of heavy capital ships.
+
+Guilliman deliberately prioritised planetary warfare and operational mobility over naval supremacy, relying on cooperation with the Imperial Armada to compensate for his Legion's relatively limited heavy warship strength.
+
+Before the Battle of Calth, Guilliman recalled 20 of the Ultramarines' 25 Chapters, concentrating approximately 200,000 Space Marines and vast supporting forces for the planned Ghaslakh Crusade. Fourteen Chapters assembled at Saturn before proceeding to Calth.
+
+The betrayal inflicted catastrophic losses on the XIIIth Legion. Of the approximately 200,000 Ultramarines deployed, no more than 40,000 are estimated to have escaped the Calth system. Many others were killed, wounded, or trapped beneath the planet's irradiated surface.
+
+Five Chapters were spared the initial massacre:
+
+7th Chapter: Fighting a dangerous Khrave infestation in the Eastern Fringe.
+
+10th Chapter: Operating too far away on the north-eastern frontier to be recalled.
+
+19th, 24th and 25th Chapters: Stationed across Ultramar, with the latter two belonging to the Evocatii training organisation.
+
+The Ultramarines fleet suffered equally devastating losses. Much of its capital ship and cruiser strength was destroyed, missing, or rendered unfit for combat, leaving the Legion heavily dependent on smaller vessels for transport and defence.
+
+Guilliman immediately began rebuilding his naval strength, appropriating available Imperial Armada warships, modifying them for Space Marine operations, and prioritising the capture of enemy vessels through boarding actions.
+
+The speed of this recovery was extraordinary, demonstrating the organisational resilience that would allow the Ultramarines to remain a formidable military force despite the catastrophe at Calth.
+
+...Ultramarines had already been the first to breach the mark of 100,000 Space Marines...
+
+### 2.1. Military doctrine and tactics
+
+Observed Strategic Tendencies: Mass Assault, Targeted Decimation, Planetary Interdiction, Liberation and Limited Theatre Compliance Campaigns.
+
+Domains: The Realm of Ultramar (a semi-autonomous administrative region of the Ultima Segmentum, accorded full rights of governance and muster by decree of the Emperor, comprising a division popularly known as the Five Hundred Worlds). Primary Legion headquarters centred on the world of Macragge (strategic command and primary armoury), secondary Legion establishments at Armatura (Legion training and indoctrination hub), Konor (forge and secondary armoury) and Calth (fleet base, under re-construction and expansion at the outbreak of the Heresy). Several outpost stations and their attendant colonies established beyond the borders of Ultramar during the Great Crusade (Honorum, Ulixis, Gathis Secondus, etc).
+
+At the outbreak of the Horus Heresy, the Ultramarines were among the Imperium's most powerful military forces, numbering approximately 250,000 Space Marines and controlling the vast realm of Ultramar. Their greatest strength lay in their exceptional recruitment, training, and logistical infrastructure, which allowed the XIIIth Legion to recover from losses that might permanently cripple other Legions. This immense military potential made the Ultramarines a primary target of Horus' conspiracy, culminating in the devastating betrayal at Calth. Yet the Legion's celebrated reputation concealed a more complicated history. Its rise to power involved secrets deliberately withheld from Imperial records, as well as strained and sometimes openly antagonistic relationships with other Space Marine Legions. These unresolved rivalries and hidden events would ultimately contribute to the tragedy at Calth and influence the wider Horus Heresy.
+
+### 2.2. Great Crusade and early Heresy wargear
+
+Equipment reference for the Legiones Astartes during this period.
+
+#### 2.2.1. Ranged Weapons
+
+Archaeotech Pistol — Rare sidearms surviving from Old Night, prized for exceptional firepower and craftsmanship. Designs range from micro-atomic projectile weapons to exotic energy pistols drawing power from a planetary magnetosphere. Usually entrusted to Imperial agents and senior Legion warriors.
+
+Combi-bolter — Two standard bolters coupled to fire together. Developed for the Terminator armour project, this bulky but effective prototype became increasingly widespread by the Heresy.
+
+Conversion Beam Weapons — Ancient energy weapons that induce subatomic implosion, increasing in power with distance until the beam becomes unstable. Their complexity, calibration and reactor demands restrict them chiefly to siege and starship-breaching specialists such as Techmarines and Mechanicum Destructors. Heavy versions can equip suitably powered vehicles, including Contemptor Dreadnoughts.
+
+Graviton Weapons — Poorly understood relics that manipulate gravity to incapacitate enemies and damage machinery. Especially useful aboard starships or in zero gravity, where avoiding secondary explosions is valuable. Powerful settings can injure even armoured targets. Graviton guns and cannons are variants of this family.
+
+Grenade Harness — An auxiliary fragmentation weapon mounted on Terminator armour, intended to disrupt enemies as the wearer charges into close combat.
+
+Needle Pistol — A silent, sophisticated assassin’s sidearm favoured by the Terran Courts before Unification. The finest examples combine a subtle laser strike with a venomous projectile, allowing them to threaten exceptionally resilient targets.
+
+Phosphex Bombs & Medusa Shells — A rare, corrosive incendiary substance that produces a white-green, movement-seeking flame in contact with air. It attacks flesh and metal, is notoriously difficult to extinguish and leaves severe contamination. Issued as bombs and heavy artillery shells, phosphex remained a weapon of last resort.
+
+Plasma Weaponry (Crusade Era) — The early Imperium possessed more sophisticated plasma technology than later ages, although it remained hazardous. Rare variants included the Plasma Blaster, Phased-Plasma Fusil and Executioner Cannon, all destined to become virtually unknown in later millennia.
+
+Rad Grenades & Rad Missiles — Specialised radiological weapons, normally reserved for dangerous xenoforms. Their radiation and contamination weaken survivors as well as killing outright. Rad missiles originated in the gene-war anarchy of Old Night.
+
+Breacher Charge — A powerful, cumbersome siege explosive used at close quarters to destroy armoured emplacements, fortifications and barricades.
+
+Reaper Autocannon — A compact, rapid-firing support weapon developed for Tactical Dreadnought Armour. Its substantial recoil requires the stabilising mass and strength of a Terminator suit.
+
+Rotor Cannon — A motor-driven, multi-barrelled stub weapon favoured by the Imperial Army and adopted by some Legions. Its projectiles are less powerful than bolts, but its immense volume of fire suits lightly armoured hordes and fleshy xenoforms. The prototype assault cannon represents a more powerful development of this principle.
+
+Shroud Bombs — Canisters that generate dense grey smoke and electromagnetic interference, concealing troops from both visual observation and electronic sensors.
+
+Volkite Weapons — Powerful heat-ray weapons dating to the Age of Strife. They burn organic matter with violent secondary effects and deliver exceptional lethality for their size. Difficult production and the Crusade’s growing demands led to their replacement by the more practical Terran bolter; by the Heresy, volkites were largely confined to specialised units. Variants include the Serpenta, Charger, Caliver and Culverin.
+
+#### 2.2.2. Special-Issue Bolter Munitions
+
+Tempest Bolt Shells — Fragmentation ammunition that showers targets with shrapnel at the expense of effective range.
+
+Kraken Bolt Shells — Enhanced adamantine-core ammunition with superior penetration and range, used by Seeker squads. Its production cost prevents general issue.
+
+Scorpius Bolt Shells — Rare, individually crafted munitions employing a guided penetrator with a destructive thermal effect against armour. Temperamental and manually loaded, they are produced by Legion Techmarines.
+
+#### 2.2.3. Close Combat Weapons
+
+Charnabal Sabre — An elegant weapon descended from Terran duelling societies and assassin cults of the Age of Strife. Its intricate forged blade rewards speed and dexterity rather than brute force. Favoured by some Legion officers over power weapons, while others regard it as decadent.
+
+Combat Blades — A broad category of melee weapons reflecting each Legion’s traditions, ranging from chain-bayonets to adamantine gladii and heavy Thule-alloy battle-axes.
+
+Digital Lasers — Miniaturised xenos weapons concealed in rings, gauntlets, sword hilts or helmets. Their extremely short range makes them especially suited to surprise strikes during close combat.
+
+Lascutter — An unwieldy industrial cutting tool designed for armoured bulkheads and stubborn ores. Its concentrated laser arc makes it a potent improvised weapon in siege warfare.
+
+Paragon Blade — A rare category of exceptionally lethal mastercrafted weapons or ancient relics, often finely balanced two-handed power weapons, but sometimes exotic chain weapons or mysterious sickle swords from death worlds near the Halo Stars.
+
+Servo-arm — A heavy industrial manipulator often linked directly to the nervous system of a Techmarine or Magos Adept. Primarily a repair and maintenance tool, it can also deliver crushing blows in melee.
+
+#### 2.2.4. Armour & Battlefield Equipment
+
+Artificer Armour — Superior power armour fashioned by Mechanicum master craftsmen. Often decorated with intricate markings, it may incorporate archaic designs and exceptional protective technologies.
+
+Augury Scanner — A sensor used to detect hidden or approaching enemies, including the electro-gravitic disturbances that precede teleportation.
+
+Cameleoline — A refractive material that blends with surrounding colours. Woven into cloaks or applied to armour, it aids concealment and covert operations.
+
+Cognis-signum — An integrated array of sensors, cogitators, communications and telemetry that allows a warrior to process and coordinate battlefield information with remarkable speed.
+
+Combat Shields & Boarding Shields — Personal defensive field generators housed in wrist-mounted bucklers or larger shields. Boarding shields are especially suited to Breacher squads fighting in confined starship corridors or sieges; both offer less protection than the emerging prototype storm shield.
+
+Legion Vexilla & Standard — Battlefield banners and icons that embody the identity, traditions and achievements of squads, Companies and Chapters. They act as rallying points and symbols of Legion honour.
+
+Narthecium — Specialised medical and alchemical equipment carried by Legion Apothecaries to sustain wounded battle-brothers during combat.
+
+Nuncio-vox — A communications and targeting beacon usually integrated into a modified power armour backpack. It links dispersed forces with nearby troops and orbiting vessels, assisting reinforcement and fire-support coordination.
+
+Power Armour — The signature armour of the Legiones Astartes, combining composite plating, an electro-fibre musculature, internal power systems, sensors and environmental seals. Descended from Unification-era technology and refined with Mechanicum expertise, it included the widespread Crusade and Maximus patterns; Iron armour was particularly favoured for siege and close assault.
+
+Refractor Fields & Iron Halos — Rare personal field generators that deflect physical and energy impacts. Their power demands and mobility requirements limit their protection. Usually incorporated into armour or amulets and awarded to officers and honoured champions.
+
+Cyber-familiar — A semi-autonomous servant such as a servo-skull, mek-spider or lesser haemonculite, linked to its operator’s neural control. It extends the senses and capabilities of Techmarines and Mechanicum adepts.
+
+Terminator Armour (Tactical Dreadnought Armour) — Developed for heavy assault and space-hulk combat, drawing partly on the shielded industrial suits of Mechanicum Solar Adepts. Its powerful exoskeleton and internal energy supply provide remarkable protection at the cost of bulk. Indomitus, Tartaros and Saturnine patterns were developed during the late Great Crusade and were largely comparable in function.
+
+Cataphractii Terminator Armour — An early, exceptionally well-protected pattern with slab-like ceramite shoulder plates housing additional shield generators. The strain on its exoskeleton reduces mobility, contributing to its decline in some Legions by the Heresy.
+
+#### 2.2.5. Mobility & Heavy Weapon Support
+
+Legion Space Marine Bike — Used for reconnaissance, pursuit and shock assaults. Patterns include the ancient Iron Shadow and the Wyvern, originally developed on distant human worlds and strengthened and armoured for Astartes use.
+
+Legion Space Marine Jetbike — Rare, fast combat machines using compact grav-repeller motors manufactured at only a handful of Imperial sources.
+
+Suspensor Web — A sophisticated device that partially offsets the weight of a portable heavy weapon, allowing more mobile employment at the expense of effective range.
+
+## 3. Legion Heraldry and Colors
+
+## 4. Legion Warriors
+
+Ultramarines Iconography and Armour
+
+This one’s armour, like the craft it emerged from, was a deep and beautiful cobalt, trimmed with bronze so polished it gleamed close to gold. Its eyes were slanted red slits in a stoic facemask.
+
+Legionary Peleos of the Ultramarines 7th Chapter participated in the final campaign against the xenos Osiran Psybrids, serving with the Eurydice Retribution Taskforce aboard the warship Thunder of Hera. Peleos fought in the second wave of a boarding assault against an alien nomad-ship, advancing behind the 1st Chapter's Terminators. His company planted demolition charges that played a crucial role in the vessel's destruction. He wore mid-production Mk II power armour manufactured on Mars, bearing Veteran Tactical Legionary insignia and a marksmanship honour awarded ten years earlier during the Uttaus Compliance.
+
+Legionary Naevius of the Ultramarines 112th Company was recruited from Orpheus Prime, having distinguished himself in the ritual games of his world's annual tribal levy. At the Battle of Calth, he had served in the XIIIth Legion for four years. Following devastating losses during the Word Bearers' betrayal, Sergeant Anchise rallied the survivors of the 112th Company. Naevius fought alongside his sergeant throughout the advance on Lanshear. Naevius wore Mk IV Maximus power armour, issued upon his induction, with the XIIIth Legion numeral on his left knee and Tactical Squad insignia on his right shoulder. After the massacre, Anchise reorganised his surviving warriors according to their individual skills and experience, abandoning conventional squad distinctions to create a more effective fighting force.
+
+Legionary Varinius was an experienced Ultramarines warrior of the 9th Chapter, serving in a Breacher squad aboard the battle barge Phaunos. His combat achievements had earned him consideration for promotion to a Veteran Tactical squad. Varinius specialised in shipboard security and counter-boarding warfare, having distinguished himself during the Hydras Reach campaign in 001.M31. During the Battle of Calth, Varinius and his squad successfully repelled three separate Word Bearers boarding assaults against the Phaunos. He wore late-production Mk III Iron Armour and carried a veteran Breacher shield. Its markings identified the Phaunos as flagship of the 402nd Ultramarines Flotilla and Varinius as a member of the 9th Chapter. An honour insignia on his right knee commemorated his expertise in void warfare.
+
+Legionary Sarervan was a veteran of the Ultramarines Invictarii, having served for thirty years and earned Roboute Guilliman's personal approval. Considered a promising future commander, he served in the command squad of Captain Teutona. During the Battle of Calth, Captain Teutona was killed by frenzied Traitor auxiliaries. Sarervan assumed command of the surviving Ultramarines and led their desperate resistance for another six hours, until the fall of the Dainhold Manufactoria. As an Invictarii, Sarervan wore elaborately decorated Mk IV Maximus artificer armour, combining heraldic traditions from Macragge and ancient Terra. His armour displayed victory laurels, Ultramar's Ultima symbol, the lightning bolts and raptor head of Terran Unification, and the Imperial eagle, reflecting both his elite status and the Legion's heritage.
+
+Centurion Lucius Cassian was a distinguished Ultramarines officer and former member of the Invictarus Suzerains, having served in the Primarch's honour guard on three occasions and fought in twelve battles.
+
+Recognised by Marius Gage as a promising commander, Cassian had been selected by Guilliman to lead the 213th Company, although he would never learn of his intended promotion. During the Battle of Calth, Cassian fought aboard the Macragge's Honour. He rallied several dozen Legionaries and naval armsmen to defend the flagship's starboard primary enginarium against a horde of daemons. Cassian and his warriors were killed, but their sacrifice saved the vital enginarium, helping preserve the flagship. He wore artificer-crafted Mk IV Maximus power armour, decorated with insignia commemorating his service among the Invictarus Suzerains. His helmet crest identified his rank as Centurion.
+
+Legionary Klion was a veteran of the Ultramarines 13th Chapter, having served for 45 years, including almost a decade fighting xenos threats along the borders of Ultramar's Prohibited Zone. Klion had suffered injuries so severe that he was repeatedly considered for Dreadnought interment. However, his Chapter's isolation forced its Apothecaries to rely on extensive surgery and prolonged recovery, allowing him to return to active service each time. He wore Cataphractii Terminator armour, which he had used for nearly ten years and which was restored to almost pristine condition before the Calth muster. During the Battle of Calth, Klion suffered another near-fatal wound, but this time at the hands of fellow Space Marines rather than xenos, marking a bitter turning point in his long military career.
+
+Legionary Solon was the standard bearer of the 3rd Battalion of the Ultramarines 11th Chapter, earning the honour after ten years of frontline service. His armour displayed several distinctions, including a laurel-and-skull emblem indicating his appointment by a Chapter Master and a personal marking commemorating his previous service in Veteran Tactical squads. During the Battle of Calth, Solon fought at Sylator, where his heavily outnumbered battalion faced the thousands-strong 199th Thorion Yeomanry, a Traitor militia formation serving the Word Bearers. Even when the enemy revealed grotesque mutations and unleashed Warp powers, Solon held his ground, carrying the battalion's standard and inspiring his brothers to continue fighting. His unwavering courage helped the Ultramarines defend Sylator, despite overwhelming numbers and supernatural threats.
+
+Apothecary Theon was stationed at his Chapter's command post near the Bay of Lisko when the Word Bearers launched their betrayal at Calth. As Calth Veridian Anchor was destroyed, Theon and his fellow Apothecaries abandoned their orbital transport and prepared to treat the casualties caused by falling wreckage. Within an hour, the landing zone was devastated, with thousands of Ultramarines, Imperial soldiers, and civilians killed or wounded. Despite being unable to save most casualties, Theon served courageously and recovered the progenoid glands of dozens of fallen Legionaries, preserving their gene-seed for future generations of Ultramarines. He wore modified Mk IV power armour with specialised medical equipment and several honours awarded by Legion High Command. Its ceremonial marbled finish demonstrated that the Ultramarines had not anticipated combat when the betrayal began.
+
+Legionary Kletos was a veteran Destroyer Marine of the Ultramarines 22nd Chapter, known as Nemesis, stationed in the highlands of Thracius during the Calth muster. The Nemesis Chapter specialised in unconventional weapons and tactics, including the devastating weaponry employed by Destroyer squads. Its formations were deliberately stationed away from Calth's population centres because of their hazardous equipment. Kletos wore mid-production Mk II Crusade Armour with predominantly black Destroyer heraldry. His left shoulder bore a veteran's laurel, while his right displayed the distinctive three-pointed Destroyer insignia. The Terran Raptor emblem at his waist identified him as a Terran-born veteran of the early Great Crusade. His unusual forearm markings belonged to a heraldic tradition observed among Destroyer units of the Ultramarines, Emperor's Children, and Raven Guard.
+
+## 5. Reading List
+
 - [ ] 16.1. Rules of Engagement (Age of Darkness)
 - [ ] 19. Know No Fear
 - [ ] 24. Betrayer

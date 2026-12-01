@@ -1,84 +1,16 @@
 # Alpha Legion
 
-## Legion Structure
+## 1. Legion Chronicles
 
-The Alpha Legion’s internal organisation remains deeply mysterious and contradictory. Some accounts describe an extremely hierarchical structure governed by layers of secrecy, while others portray a surprisingly egalitarian Legion in which warriors could freely contribute to strategic discussions regardless of rank. Despite these conflicting reports, the Alpha Legion consistently emphasised collective discipline, coordination, and unity of purpose. Alpharius designed his Legion around flexible battlefield tactics that demanded exceptional cooperation and the ability to adapt rapidly to changing circumstances. This philosophy began during recruitment and training. Aspirants were trained and tested as cohesive units rather than individuals, with each warrior’s survival dependent on the success of his comrades. Their trials were exceptionally dangerous and deliberately designed to be impossible to overcome alone, requiring intelligence, teamwork, and absolute mutual reliance.
+### 1.1. Origins of the Legiones Astartes
 
-The Alpha Legion excelled at espionage, sabotage, infiltration, and assassination, using these methods to cripple enemies before launching decisive assaults. Unlike Legions that relied on attrition or static defences, the Alpha Legion avoided prolonged warfare whenever possible, preferring to fight on its own terms. Despite its preference for covert operations, the Legion was exceptionally dangerous in open battle. Drawing inspiration from commanders such as Horus and Sanguinius, its warriors demonstrated remarkable adaptability, coordination, and mastery of complex manoeuvres. Their formations operated almost like a single organism, responding fluidly to changing battlefield conditions. The Alpha Legion’s organisational structure was equally flexible and unconventional. Although outwardly resembling standard Legion formations established by the Principia Belicosa, its internal hierarchy appears to have been far more specialised and adaptable. Individual Legionaries could be reassigned to different roles or positions according to operational needs, suggesting a command system built around tactical flexibility rather than rigid ranks.
+The first warriors of the Legiones Astartes went to war in grey armour, unadorned save for the Emperor's thunder strike symbol. The armour they wore was not new, but the same partially powered armour that had evolved o n Old Earth and was worn by the elite of both the Emperor's armies and the techno-barbarian tribes that had fought against him. 
 
-The Alpha Legion maintained an exceptionally fluid organisational structure, constantly reorganising its companies, battalions, and chapters, sometimes designated as Harrows, Cohorts, Hosts, or Instruments. Unit numbers, personnel, and resources were frequently reassigned, even during active campaigns, making the Legion’s true strength, deployments, and intentions almost impossible for allies or enemies to determine. This deliberate ambiguity extended to the identities and appearances of individual Legionaries. Some accounts describe Alpha Legion warriors exhibiting unusual physical similarities, while others suggest considerable genetic diversity. Reports also mention unnatural grey skin, unusual pigmentation, and shimmering serpentine tattoos. The origins of these characteristics remain unknown. Possible explanations include surgical alterations, advanced implantation procedures, psychological conditioning, or forbidden technologies. Whether Legionaries willingly underwent such modifications—or were even aware of them—remains another mystery surrounding the XXth Legion.
+Some of this 'Thunder Armour', first named for the Thunder Regiments that were the Legions forebears, was newly forged, but the Emperor's warsmiths also took or cannibalised many suits from the armouries and corpses of conquered foes. As if to mark a break from the wars of the past the armour was cast in storm cloud grey, and bore only the thunderbolt and lightning marks of Imperial unity.
 
-The Alpha Legion maintained an exceptionally diverse arsenal, allowing it to conduct everything from armoured assaults and artillery warfare to precision strikes and close-quarters combat. Its extensive military resources were partly supplied by Forge Worlds such as Lucius, Incadion, and Phaeton, with Horus personally facilitating some arrangements to strengthen the Legion’s loyalty. The Legion also possessed rare and experimental equipment unavailable to most other Legions, suggesting access to secret technologies and independent procurement networks. A notable example was the Corvus-Alpha power armour, a unique variant resembling Corvus-pattern armour, already in use by the Dropsite Massacre and the First Battle of Paramar. Evidence suggests the Alpha Legion may have stolen early design schematics and developed its own version without Mechanicum involvement. Long before the Horus Heresy, the Alpha Legion had apparently established independent manufacturing capabilities and a vast network of concealed supply depots and weapons caches, both inside and beyond Imperial territory. These preparations allowed it to operate independently of conventional Imperial logistics, although the full extent of its hidden infrastructure remains unknown.
+Over time Legions gained their own marks of distinction and character, and names — Emperor-given in some cases — came to replace numbers, with many Space Marine companies seeking to single themselves out from their brother Legions. Battle honours were accumulated and the effect of each Legion’s character worked upon them, so that as the Legions expanded to conquer the galaxy, storm cloud grey became granite, silver, viridian, iron, sable, gold, ocean, ash or ice, and by the time of the Triumph at Ullanor, the grey Legions of unity were gone, lost to history.
 
-The Alpha Legion favoured mobility, deception, and concentrated firepower, typically opening engagements with reconnaissance and infiltration units before rapidly deploying fast armour, mechanised infantry, and close air support. Through coordinated attacks from multiple directions, feints, and ambushes, they exposed enemy weaknesses before delivering decisive blows with shock troops, heavy armour, and artillery. The Legion maintained numerous specialised formations, often equipped with rare or experimental weaponry. Among these were autonomous units known as Splinters, which operated independently on secret missions, sometimes without the knowledge of allied forces or even other Alpha Legion detachments. Their objectives frequently took precedence over their own survival. The Alpha Legion also specialised in elite assassination and sabotage units. Its Seeker and Reconnaissance squads targeted high-value enemies, while the feared Headhunters, also known as Effrit, conducted precision strikes behind enemy lines. Destroyer squads and covert operatives received similar recognition within the Legion, reflecting its preference for small, highly trained formations capable of inflicting disproportionate damage.
-
-The Lernaean were among the Alpha Legion’s most formidable shock assault formations, consisting primarily of elite Terminator units, but sometimes including breacher squads and Dreadnoughts. Equipped with advanced teleportation systems, conversion beam weapons, and phase-field generators, they specialised in rapidly isolating and destroying the enemy’s strongest frontline troops and most valuable battlefield assets. Their overwhelming brutality was deliberately intended to shatter enemy morale as well as their defences. The Legion also maintained several mysterious specialised formations, including the Rhatosthaen, Shayatan, Quaryn, and Echidna, whose exact purposes remain unknown. Another designation, Chrythsaor, may have referred to the Alpha Legion’s Librarius or its wider intelligence network. The Legion apparently maintained extensive psychic and intelligence capabilities before the Council of Nikaea. Although Alpharius outwardly complied with the Council’s restrictions on battle-psykers, this obedience ended during the Horus Heresy.
-
-The Alpha Legion relied extensively on human and augmented-human operatives, unlike most Legions that primarily used Imperial Army forces for conventional military support. These agents were trained in espionage, infiltration, and sabotage, subjected to psychological conditioning and sometimes enhanced through surgical or biochemical modifications. They operated individually or in compartmentalised cells, often unaware of one another’s identities or even their true masters. Known as the Sparatoi, these operatives infiltrated human worlds long before the Alpha Legion arrived, spreading misinformation, encouraging rebellion, manipulating insurgent groups, and sabotaging infrastructure. Their objective was to destabilise entire societies, leaving them vulnerable to conquest. During the Legion’s assault, they launched coordinated sabotage and diversionary attacks, frequently sacrificing their own lives. By the outbreak of the Horus Heresy, the Sparatoi network had already penetrated the Imperium’s civilian population and military institutions. Unconfirmed reports even suggested that Alpha Legion Space Marines had secretly infiltrated other Legions, impersonating their warriors and operating undetected within their ranks.
-
-The Alpha Legion maintained a highly decentralised and flexible command structure, combining strict discipline with considerable independence at every level. Authority was determined by expertise rather than rank alone, with specialists such as siege masters exercising absolute control within their fields. Individual units operated as autonomous cells, expected to demonstrate initiative and adapt independently while pursuing the Legion’s wider objectives. This system gave the Alpha Legion exceptional battlefield coordination and responsiveness. Alpha Legion commanders rarely sought personal glory or direct confrontation. Instead, they observed battles from a distance, analysing developments and intervening only when their decisions or personal actions could inflict maximum damage. One of the Legion’s most distinctive command titles was Harrowmaster, also known as Iharuk. These commanders exercised overall authority over Alpha Legion forces within a war zone, constantly adapting strategies and coordinating complex operations. Their exceptional battlefield control earned considerable respect, even among Legions that otherwise distrusted them. The Alpha Legion also employed shifting ranks and titles, sometimes imitating other Legions’ command structures. The true identities of its Harrowmasters remained largely concealed, with even their recorded names potentially representing aliases or identities shared by multiple warriors.
-
-The Alpha Legion’s true strength at the outbreak of the Horus Heresy remains uncertain. Contemporary estimates placed its numbers at 120,000–130,000 Legionaries, while lower assessments suggested around 90,000. However, evidence of numerous simultaneous operations across distant regions indicates that its actual strength may have reached 180,000 Space Marines, potentially making it one of the largest Legions. The Legion possessed extensive stocks of advanced military equipment, including Maximus and Tartaros-pattern armour, Sicaran battle tanks, plasma weapons, conversion beam weapons, and specialised munitions. Its large and diverse fleet favoured fast cruisers, intermediate warships, and escorts over heavy capital ships, reflecting its preference for mobility and flexible operations. There were also unproven suspicions that the Alpha Legion employed captured xenos vessels and incorporated forbidden alien technology into its warships. Remarkably, the Alpha Legion appeared capable of rapidly replacing its losses throughout the Horus Heresy. While other Legions steadily declined in strength, the XXth seemed to grow stronger despite suffering serious defeats. Its hidden recruitment networks, manufacturing capabilities, and concealed reserves made its true military potential almost impossible to assess, perfectly reflecting its symbol: the Hydra, growing new heads whenever one was severed.
-
-## Legion Stratagems
-
-The Alpha Legion, the XXth Legion of the Legiones Astartes, was shrouded in secrecy, deception, and contradiction from its very foundation. Its true origins, purpose, and activities were deliberately concealed with the apparent approval of the Emperor himself, making any reliable reconstruction of its history extraordinarily difficult. This secrecy gradually concealed a darker transformation within the Legion. Its growing fascination with manipulation, covert warfare, and destruction became increasingly dangerous, particularly after Horus became Warmaster. The Alpha Legion evolved into an unpredictable and autonomous force that neither the Emperor nor Horus could fully control. Much of the Alpha Legion’s history remains uncertain, reconstructed from fragmented intelligence, eyewitness accounts, and contradictory evidence. Even testimony from its own warriors is unreliable, deliberately obscured by lies and misdirection. Its true nature remains hidden beneath layers of deception.
-
-Observed Strategic Tendencies: Surprise Assault, Sabotage, Infiltration, Insurgency and Counter-Insurgency Warfare, Multi-vector Attack, Interplanetary Pursuit and Decimation Campaigns, and Deep-range Raiding Operations.
-
-Domains: Unknown / Unconfirmed
-
-### The Confessions of the Hydra
-
-#### The Confessions of the Hydra
-
-Much of the available evidence concerning the Alpha Legion's relationship with the Warp originated from the testimony of an unidentified Legionary who surrendered to the VI Legion shortly after the Siege of Terra. Recorded under the designation LXX and subsequently executed for treason, the prisoner revealed that the Alpha Legion had secretly continued studying and employing psychic powers despite the restrictions established at Nikaea.
-
-According to his testimony, Alpha Legion operatives infiltrated Warrior Lodges within several Traitor Legions, particularly those influenced by the Word Bearers and Sons of Horus. Their objective was to gather intelligence about Daemonic summoning, binding, possession, ritual symbols, and the extraction of supernatural power through sacrifice. Some agents experimented directly with these practices, although many died or disappeared. Unlike the Word Bearers, however, the Alpha Legion regarded the Warp primarily as a weapon and source of intelligence rather than an object of worship. Even after learning of the Chaos Gods, most apparently continued approaching supernatural forces through calculation and experimentation, accepting the risks as part of their clandestine operations.
-
-The testimony also described dangerous experiments involving direct exposure to the Immaterium. In one incident, several Alpha Legionaries entered the Warp without protection; most perished, but two reportedly survived through a form of Daemonic symbiosis, emerging with unnatural abilities. Other operatives studied possession and summoning rituals before returning to share their discoveries with their Primarch. These accounts suggest that the Alpha Legion had developed considerable expertise in forbidden psychic practices while publicly maintaining a reputation for conventional covert warfare.
-
-## Legion Armory
-
-## Legion Heraldry and Colors
-
-Heraldry, names
-
-## Legion Warriors
-
-This unidentified Alpha Legion warrior served under Strike Master Ijax during the Pale Stars campaign, fighting the Dark Brotherhood Blackshields at Optera V and VII, White Scars at Sidaiva, and Blood Angels of the 121st Company at Mirdath II/c. His identity was deliberately obscured by contradictory armour transponder signals, and his last recorded appearance was at Phargos Rex, two days before Warp storms consumed the system. His ultimate fate remains unknown.
-
-He wore modified Mk IV power armour with distinctive Alpha Legion artificer components, decorated with three-headed hydra symbols but almost no tactical markings to conceal his unit affiliation. A green stripe on his helmet suggests he held the rank of sergeant.
-
-Alpha Legion Veteran Tactical Legionary
-
-This unidentified Alpha Legion warrior served under Strike Master Ijax during the Pale Stars campaign, participating in the ambush at the Conclave of Optera and subsequent fighting against mixed Loyalist forces in the Kyro System. His last recorded engagement was against White Scars commanded by Niron at Phargos Rex, shortly before a Warp storm consumed the entire system. His survival remains unknown.
-
-He wore power armour later classified as production Mk V, with a bronze-faced helmet suggesting possible membership in a Legion command squad. However, his actual rank and position remain uncertain due to the Alpha Legion's deliberate use of misleading heraldry and tactical insignia.
-
-The Alpha Legion assault force reportedly consisted of over 100 Terminators equipped with at least five different armour patterns and organised into three distinct battlefield roles. One unidentified strike leader commanded a demi-squad wearing the older Cataphractii pattern, whose superior protection compensated for its reduced mobility. The assault proved exceptionally costly. By the third hour of fighting in the confined Zone Mortalis environment, the attackers had suffered approximately 70% casualties. The heavily armoured strike leader survived until this stage before ultimately being disintegrated by Mechanicum Myrmidon Destructors.
-
-An Alpha Legionary was observed wearing prototype Mk VI power armour, a highly unusual discovery since the Raven Guard were believed to be the only Legion possessing this experimental pattern at the time. The armour bore the Lernaean Hydra emblem and the ancient Alpha-Omega symbol of the XXth Legion. These markings suggest that the warrior may have been a veteran from the Legion’s earliest days, before its reunification with Alpharius.
-
-### Fifth Column — The Hetenborg Hill Massacre
-
-ALPHA LEGION WARRIORS
-
-#### Alpha Legion Fifth Column — The Hetenborg Hill Massacre
-
-During the final stages of the Chondax Cleansing, the Alpha Legion deployed operatives of its Fifth Column, disguising them as White Scars to infiltrate and betray Imperial forces. One such Legionary participated in the Hetenborg Hill Massacre on Eshmun, the third planet of Chondax's mid-system belt. His armour had been hastily repainted white, with battle damage exposing the Alpha Legion's turquoise beneath. The imitation Chogorian glyphs and tribal markings were crude but convincing enough at a distance.
-
-The massacre began when the 42nd Seraphine Guard Regiment, commanded by Colonel Naeth, crossed the desert and discovered a vast crater inhabited by Orks at Hetenborg Hill. Naeth requested reinforcements from nearby White Scars formations, and two apparent Brotherhoods responded. The first arrived on jetbikes to support the Imperial Army, while the second positioned itself on the opposite ridge, its commander signalling readiness.
-
-Confident that both flanks were secured, the Seraphine Guard and their White Scars allies charged into the Orks. However, once the Imperial forces were committed to close combat, the promised support from the second Brotherhood never arrived. Instead, Alpha Legion warriors appeared along the surrounding ridge, aiming their weapons at the Imperial troops rather than the Orks.
-
-The incident exemplified the Alpha Legion's strategy of deception during the Chondax campaign: exploiting the distinctive appearance of the White Scars to infiltrate Imperial formations, manipulate their battlefield decisions, and expose them to devastating ambushes.
-
-The supplied account ends as the Alpha Legion reveals itself; it does not establish the final fate of Colonel Naeth or the 42nd Seraphine Guard.
-
-## Legion Chronicles
-
-### Unification Wars and Secret Origins
+### 1.2. Unification Wars and Secret Origins
 
 The Alpha Legion’s secrecy originated at its very creation, near the end of the Unification Wars. Its gene-seed and development were subjected to exceptional security, even by the Emperor’s standards. Alongside the XVIIIth (Salamanders) and VIth (Space Wolves) Legions, the XXth was established largely in isolation from the other proto-Legions, apparently to fulfil highly specialised purposes known only to the Emperor. These three Legions were sometimes collectively referred to as the “Trefoil”, their unusual origins and separation from their brothers fostering lasting suspicion. While the Salamanders eventually overcame this distrust, the Alpha Legion became increasingly secretive and enigmatic. The Emperor’s original intentions for the XXth Legion remain unknown, including its earliest missions and the purpose behind its unusual development. This mystery would only deepen as the Alpha Legion evolved into one of the Imperium’s most unpredictable military forces.
 
@@ -96,7 +28,7 @@ The mysterious “Ghost Legion” conducted rare but highly secretive operations
 
 The exact date of the Alpha Legion’s emergence as an openly recognised military force remains disputed. Some Imperial records place it shortly before the Farinatus Extermination, while others suggest it first appeared during the Third Rangdan Genocides, a discrepancy of approximately thirty sidereal years. Regardless, the XXth was the last Legion to receive official recognition and the last to reunite with its Primarch. Under its mysterious Primarch, the Alpha Legion quickly developed a reputation for exceptional discipline, organisation, and coordination. Its warriors operated with remarkable unity, prioritising collective objectives over individual achievement and combining rapid, overwhelming assaults with sophisticated sabotage, ambushes, assassinations, and psychological warfare. Despite its effectiveness, the Alpha Legion remained secretive and deliberately distant from its brother Legions, even during joint campaigns. Its preference for deception and manipulation created an atmosphere of distrust, with other Imperial forces increasingly perceiving something sinister beneath its disciplined exterior.
 
-### Great Crusade — Emergence of the Alpha Legion
+### 1.3. Great Crusade — Emergence of the Alpha Legion
 
 The Alpha Legion’s name carried deliberate symbolism and possible contradictions. Although the XXth was the last Legion created, “Alpha” traditionally signified “the first” or “the beginning,” while also suggesting supremacy and ambition. Its Primarch’s name, Alpharius, reinforced this symbolism, potentially expressing the Legion’s belief in its own exceptional status. The Legion’s early use of the combined Alpha and Omega symbols, known as the Aeternus, represented unity, continuity, and indestructibility. These symbols also carried ancient associations with serpents, knowledge, power, secrecy, and deception. The Hydra eventually became the Alpha Legion’s dominant emblem, representing a mythical serpent that grew two heads for every one severed. Together, these symbols reflected the Legion’s layered identity: ambition, resilience, hidden knowledge, manipulation, and the ever-present threat of destruction.
 
@@ -114,46 +46,46 @@ By the final years of the Great Crusade, the Alpha Legion had developed a reputa
 
 When the Horus Heresy began, Alpharius and approximately 50,000 Alpha Legionaries were stationed at Lucius, having recently returned from campaigns beyond the north-eastern Galactic fringe. Their apparent isolation from Imperial affairs convinced Rogal Dorn that they remained loyal, prompting him to include them in the punitive expedition against Horus at Isstvan V. In reality, the Alpha Legion had already established an extensive network of spies, infiltrators, and saboteurs throughout the Imperium. Its participation in the Dropsite Massacre exposed its allegiance to Horus, while unconfirmed accounts even suggested Alpharius had helped plan the betrayal. The Legion's clandestine operations would subsequently devastate countless Imperial worlds, causing billions of deaths. Yet even Horus never fully trusted Alpharius or believed he could control the Alpha Legion once unleashed, a suspicion that later events would prove justified.
 
-#### The Alpharius Enigma
+#### 1.3.1. The Alpharius Enigma
 
-##### The Head of the Serpent
+##### 1.3.1.1. The Head of the Serpent
 
 The Alpharius Enigma • Identity, character and four conflicting origins
 
-##### The Primarch of Paradoxes
+##### 1.3.1.2. The Primarch of Paradoxes
 
 Of the Primarchs who fought in the Horus Heresy, Alpharius is among the least understood. Alpha Legion warriors repeatedly assumed his name and identity, even before allied Legions and representatives of the Imperial Court and Warmaster. Some accounts suggest that the XX Legion possessed more than one Primarch, or that Alpharius could somehow appear in multiple places simultaneously; others associate these mysteries with the three-headed hydra. Reports describe him either as indistinguishable from his Legionaries or as a towering figure in ornate hydra-decorated armour, wielding a double-headed spear. His strategic abilities were compared with those of Perturabo and Guilliman, and his extraordinary learning was accompanied by a cold, vigilant intellect. He apparently sought little fellowship with his brothers except perhaps Horus, although reports place him on Terra and Caliban at various times. His commanders enjoyed exceptional independence while remaining united in purpose, a contradiction that reflected the character of their Primarch.
 
-##### 1. The Encounter with Horus
+##### 1.3.1.3. The Encounter with Horus
 
 A tale circulated privately within the Imperial Court claims that Alpharius ruled a confederation of human systems. Its inferior fleet defeated an isolated Luna Wolves battleship through deception, provoking Horus into a pursuit marked by repeated ambushes. During an attack on his flagship, a lone intruder reached Horus’ command chamber and overcame his bodyguards. Rather than killing the attacker, Horus recognised him as his brother Alpharius.
 
-##### 2. The Dead World of the Mandragoran Stars
+##### 1.3.1.4. The Dead World of the Mandragoran Stars
 
 A version extracted from an Alpha Legion Centurion captured by the Legio Custodes after the Fall of Seraphina places the infant Primarch on a nameless dead world near the Mandragoran Stars, amid the ruins of a civilisation destroyed before humanity arose. Alone for years, he survived its hostile environment and spectral terrors until a corsair vessel carrying renegades and alien mercenaries arrived to loot the ruins. Alpharius killed its occupants, acquired their knowledge, weapons and ship, and departed to seek his creator.
 
-##### 3. The Captive of the Slaugth
+##### 1.3.1.5. The Captive of the Slaugth
 
 One account encrypted within the suppressed Transit of the Human Soul through Strife, also called the Codex Hydra, describes Alpharius arriving on the prosperous tech-oligarchy of Bar’Savor. Before he was ten, the Slaugth invaded, captured him and subjected him to mental corruption, training him to sow discord before their predations. The Emperor eventually rescued him by attacking their immense stone vessel and spent years undoing the damage inflicted upon his son.
 
-##### 4. The Emperor’s Hidden Hand
+##### 1.3.1.6. The Emperor’s Hidden Hand
 
 A contradictory account in the same work claims that Alpharius, or some part of him, remained behind when the other Primarchs were scattered, gravely injured and in some sense unfinished. Raised secretly by the Emperor near Terra, concealed even from His closest associates, he eventually became His covert agent and protector before departing to fulfil his destiny.
 
-##### The Unresolved Enigma
+##### 1.3.1.7. The Unresolved Enigma
 
 Every one of these accounts is explicitly described as false. They are only a selection of the competing stories surrounding Alpharius; none establishes his true origins. Yet each may preserve a fragment of truth. The contradictions are integral to the mystery of the Primarch and his Legion, rather than inconsistencies that can be confidently resolved.
 
-### Istvaan V
+### 1.4. Istvaan V
 ..And without warning, the Alpha Legion were in among the apothecarion, murdering with ruthless efficiency, while their fast-moving armour and mechanized squads encircled the Salamanders.
 
 - The Alpha Legion joined the ambush of loyalist Legions at the Dropsite Massacre.
 
-### Early Heresy — Operations against Isolated Loyalists
+### 1.5. Early Heresy — Operations against Isolated Loyalists
 
 - Horus instructed Alpharius and the Alpha Legion to harass isolated loyalist forces in the southern and western Imperium, including surviving Thousand Sons and White Scars, and employed Alpha Legion officers to direct allied Traitor Auxilia.
 
-### Invasion of Paramar
+### 1.6. Invasion of Paramar
 
 Paramar was a dangerous target, defended heavily by both the Armada Imperialis and the Mechanicum, and to send too minor a force would be to court disaster, while to strike with the full weight of the Traitors’ power would risk committing to full scale engagement with the forces of the Segmentum Solar if matters went awry or a shock assault transformed into a protracted siege. With customary dispatch and conviction, Horus made his decision; the taking of Paramar would fall to the Alpha Legion.
 
@@ -211,13 +143,13 @@ By the fifth hour of battle, the Alpha Legion had gained the upper hand despite 
 
 Horus received news of the conquest of Paramar V with frustration rather than satisfaction. The Alpha Legion had departed almost immediately after their victory, taking valuable supplies and equipment from Paramar’s stockpiles but leaving the system severely undermanned. The remaining Taghmata Satarel lacked sufficient forces to maintain control and feared both uprisings among the population and attacks by surviving Loyalists. Consequently, Horus was forced to divert additional troops to defend Paramar, undermining his plans elsewhere. These concerns eventually proved justified when the system faced a Loyalist counter-invasion two years later, followed by further devastation during the Scouring. According to an unverified account, Horus was furious with Alpharius and demanded an explanation for his Legion’s actions. Alpharius reportedly replied that he had fulfilled his orders precisely: he had been commanded to capture Paramar, not to garrison it. His response allegedly concluded with an ancient Terran proverb: "The Devil is not Mocked."
 
-### Chondax Campaign
+### 1.7. Chondax Campaign
 
 - A powerful Alpha Legion fleet attacked Jaghatai Khan's White Scars while they were campaigning against Orks near Chondax.
 
-#### Alpha Legion operations at Chondax
+#### 1.7.1. Alpha Legion operations at Chondax
 
-##### 4. The Hydra Waiting in the Dark
+##### 1.7.1.1. The Hydra Waiting in the Dark
 
 The Alpha Legion's preparations were more extensive than any ordinary Ork-cleansing operation required. The Unbalanced Scales distinguishes an early local force of no more than about one hundred smaller warships from a later reserve fleet supposedly numbering at least 600 capital ships and more than 1,000 lighter craft. It also suggests fewer than 30,000 Alpha Legion ground troops were present, many dispersed in small detachments across the system. Those figures conflict with other accounts and may include disguised civilian craft, wrongly attributed vessels or deliberate deception; the chronicle cautions against accepting them literally. Even the identity of the Alpha commander remains uncertain. A codename, Desidero, appears, but records suggesting Alpharius himself commanded every operation are treated sceptically.
 
@@ -225,7 +157,7 @@ The XX Legion's most consequential preparations were hidden from the White Scars
 
 Several accounts even implicate Word Bearers or other servants of the Ruinous Powers in making the surrounding Warp storms so persistent. The wider motives are equally uncertain. Horus clearly benefited from the Khan's absence, yet the document speculates that the Alpha Legion might have pursued an additional agenda: serving a secret patron, seeking an advantage over Horus, or exploiting the Heresy for purposes unknown. The record offers no conclusive resolution.
 
-##### 6. Seven Years of Deliberately Prolonged War
+##### 1.7.1.2. Seven Years of Deliberately Prolonged War
 
 What should have been a manageable cleansing campaign became a seven-year war of diminishing returns. Ork clans that ought to have been broken regrouped with inexplicable speed, appeared where they could disrupt carefully planned encirclements, or escaped just as the White Scars closed in. Sometimes unrelated xenos groups displayed an unusual awareness of the Legion's deployments. Other times earthquakes, subsidence and unpredictable Warp-related phenomena disrupted otherwise decisive operations. White Scars formations had been scattered across a dozen worlds, and every attempt to unite them or withdraw the last garrisons was delayed by fresh reports of enemy activity.
 
@@ -235,7 +167,7 @@ Such measures were not isolated. Infiltrators murdered xenos warlords whom the W
 
 The isolation became as damaging as the fighting. No reliable messages arrived from the wider Imperium, and small vessels dispatched through the storms to carry reports or seek information often failed to return. Legion officers became increasingly uneasy, but the Khan continued to honour his assignment. The Unbalanced Scales later alleges that the Alpha Legion was under orders not merely to delay the White Scars, but also to avoid damaging them so severely that they would become uncontrollable. That limitation, apparently imposed by Horus, was not always obeyed.
 
-##### 10. The Veil Lifts and the Hydra Appears
+##### 1.7.1.3. The Veil Lifts and the Hydra Appears
 
 The first Alpha Legion attacks struck isolated White Scars scouts and patrol craft while the Khan attempted to reassemble his scattered host. Communications were again disrupted locally, and individual units were captured, killed or impersonated. Then the concealed XX Legion fleet emerged in strength. White Scars witnesses described well over a thousand vessels bearing the Alpha Legion's insignia, compared with roughly seven hundred White Scars ships that could answer the recall. These totals may include disguised transports and armed merchantmen, but the White Scars unquestionably faced an enormous, coordinated threat.
 
@@ -249,7 +181,7 @@ Chondax therefore cannot be reduced to a straightforward tale of Traitors defeat
 
 Full campaign notes: [White Scars — Chondax Campaign](../05_white_scars/README.md#chondax-campaign).
 
-### Siege of Mezoa [early Age of Darkness]
+### 1.8. Siege of Mezoa [early Age of Darkness]
 
 Consul-Delegatus Autilon Skorr was appointed overall commander of the Mezoan expedition, using his seniority to seize most available supplies and reinforcements for the Alpha Legion. This left Dreygur's already depleted Iron Warriors struggling to recover from their losses at Stranivar, with little hope of support from the distant Perturabo or other Traitor commanders. Despite these internal divisions, the invasion force comprised 9,000 Legionaries, twelve capital warships, including two Mangonel-class bombardment cruisers, three Taghmata from M'Pandex, and 20,000 auxiliary troops. It was among the largest independent Traitor battlegroups entrusted to a commander other than a Primarch during the early Heresy. Victory promised Skorr considerable favour from Horus, making the expedition both a military opportunity and a means of advancing his personal ambitions. With Davinite priests assuring the Navigators of a safe passage, the armada departed Port Maw, poised to attack Mezoa within days of the Ebon Drake's arrival.
 
@@ -281,13 +213,13 @@ The conversation between Dracos and Dreygur remains largely unknown, although th
 
 Autilon Skorr's apparent victory at Mezoa collapsed when Cassian Dracos returned to battle alongside nearly 1,000 automata and the remnants of Nârik Dreygur's Iron Warriors, who had unexpectedly turned against the Alpha Legion. Trapped between the reactivated Mezoan defenders and advancing Loyalist forces, Skorr found his army surrounded while Solar Auxilia armoured columns attacked the Traitor landing zones. Meanwhile, Loyalist warships emerged from hiding among the outer moons and ambushed the dispersed Traitor fleet. Within hours, most of the invasion force was destroyed, with fewer than 3,000 Traitors escaping the planet. Skorr himself barely survived, suffering a shattered arm during an encounter with Xiaphas Jurr. Despite initially retaining orbital superiority, the remaining Traitor vessels were eventually driven from the system by Loyalist raids and Mezoa's volcanic bombardments.
 
-### Fragmented Legion Operations [007–010.M31]
+### 1.9. Fragmented Legion Operations [007–010.M31]
 
 The Alpha Legion remained one of the most mysterious forces of the Heresy. Following Chondax, elements of the XXth Legion specialised in hunting Loyalist Shattered Legions through espionage, infiltration, and disinformation, undermining isolated Loyalist forces without relying primarily on direct confrontation.
 
 The Alpha Legion hunted Shattered Legions warbands after Chondax and fielded independent hunter-killer formations, including those operating against the Dark Brotherhood in the Pale Stars.
 
-### Pale Stars Campaign [008–010.M31]
+### 1.10. Pale Stars Campaign [008–010.M31]
 
 During the Pale Stars campaign of 008–010.M31, Alpha Legion Strike Master Ijax attempted to conquer the region for Horus but encountered fierce resistance from the Dark Brotherhood, an independent Blackshield warband. Its mysterious leader, the Nemean, was rumoured to be a Terran veteran of the Dark Angels who had fought in the Third Rangdan Xenocide. The Brotherhood rejected both Horus and the Emperor, conducting raids against Alpha Legion fleets, stealing supplies, and establishing its own dominion. Their conflict devastated several systems, while Ijax deliberately sacrificed local forces to lure the Blackshields into ambushes.
 
@@ -309,9 +241,216 @@ He wore power armour later classified as production Mk V, with a bronze-faced he
 
 The Alpha Legion remained one of the most mysterious forces of the Heresy. Following Chondax, elements of the XXth Legion specialised in hunting Loyalist Shattered Legions through espionage, infiltration, and disinformation, undermining isolated Loyalist forces without relying primarily on direct confrontation.
 
-## Character Candidates
+### 1.11. Historical context and the wider war
 
-## Reading List
+#### 1.11.1. Dispersed Legion Forces [007–010.M31]
+
+Between 007.M31 and 010.M31, the Ruinstorm fragmented the Legiones Astartes across the galaxy. Although most Legions continued fighting under their Primarchs, countless detached formations lost contact with their commanders and were forced to operate independently, sometimes without knowing which side their Legion had joined.
+
+The White Scars were trapped in a prolonged war against the Orks at Chondax through Alpha Legion manipulation. With Jaghatai Khan's allegiance initially uncertain, distant formations had to determine their own loyalties. Some disgraced warriors were later dispatched as Sagyar Mazan, conducting near-suicidal infiltration and assassination missions.
+
+The Space Wolves suffered severe losses fighting the Thousand Sons at Prospero and subsequently the Alpha Legion. Nevertheless, they remained a formidable force, with much of their strength reserved for Terra's defence. Earlier detachments sent by Leman Russ to monitor other Legions sometimes operated independently.
+
+Together, these campaigns reveal a galaxy-wide war fought by fragmented Legions, where many Space Marines operated far beyond their Primarchs' immediate control, pursuing independent campaigns of survival, vengeance, and destruction.
+
+#### 1.11.2. Chronology of the Great Betrayal and Age of Darkness
+
+006.M31: The First Battle of Paramar. Alpha Legion forces, supported by Traitor Mechanicum and Titans, attacked the strategically important Paramar system. Loyalist Iron Warriors unexpectedly joined the defence alongside Legio Gryphonicus, but the system ultimately fell, disrupting northern Imperial transit routes.
+
+007.M31: The Wolf and the Khan. After learning of Horus' rebellion and the Space Wolves' destruction of Prospero, Jaghatai Khan encountered a weakened Space Wolves force threatened by the Alpha Legion. He chose to return to Terra rather than intervene, prioritising his higher duty.
+
+008.M31: Blood Among the Pale Stars. A mysterious Blackshield formation called the Dark Brotherhood established a corsair empire and fought an Alpha Legion hunter-killer force. Its activities exemplified the rise of independent Astartes warbands pursuing their own ambitions.
+
+#### 1.11.3. The Shattered Legions
+
+The Shattered Legions emerged from the Isstvan V Dropsite Massacre, where the Iron Hands, Salamanders, and Raven Guard were nearly annihilated by the betrayal of the Word Bearers, Night Lords, Iron Warriors, and Alpha Legion. Survivors escaped aboard scattered warships, often forming mixed groups of warriors from all three Legions. Some attempted to return to their home worlds, while others remained together, united by their shared losses and determination to fight Horus.
+
+#### 1.11.4. Strategic Situation after the Dropsite Massacre [006–007.M31]
+
+The Alpha Legion reportedly conducted simultaneous operations across widely separated regions, targeting both the Space Wolves and White Scars. Although these accounts remain unconfirmed, they suggest Alpharius commanded considerably more Legionaries and warships than previously estimated.
+
+#### 1.11.5. The Imperium and the Warp
+
+Outside the Traitor fleets, the Order struggled against an impossible expansion of its responsibilities. The emergence of the Ruinstorm created countless supernatural threats, while the Imperial Army units upon which the Elucidators depended were increasingly committed elsewhere. The organisation fragmented, its operatives becoming isolated and disappearing into the chaos of the Heresy. Evidence from the Unbalanced Scales further suggested that perhaps dozens of Elucidators had secretly been Alpha Legion double agents, recalled to unknown assignments when the rebellion began.
+
+In 012.M31, Malcador formally dissolved the Order Elucidatum, erasing records of its existence. The surviving agents, known as Tallymen, who managed to return to Terra received neither public recognition nor punishment. Instead, they were quietly reassigned to other clandestine Imperial organisations, where their specialised experience remained valuable to the Sigillite.
+
+Together, these developments reveal three fundamentally different responses to the Warp during the Heresy: Lorgar sought spiritual union with its powers, Horus and the Alpha Legion attempted to exploit them as instruments of war, while Guilliman reluctantly studied them to defend humanity against their influence.
+
+Looking back, the chronicler identifies numerous moments when humanity's fate might have been fundamentally altered. Had Guilliman learned of Isstvan before Calth, Sanguinius escaped the catastrophe of Signus, Magnus obeyed the Edict of Nikaea, or Jaghatai Khan received greater recognition from the Emperor, the Heresy might have unfolded differently. Similarly, the Alpha Legion might have used its forbidden knowledge to save the Imperium rather than follow Horus and the mysterious Outsider. The chronicler even raises the disturbing possibility that a swift victory for Horus might have spared humanity the endless suffering that followed. Yet these possibilities remain nothing more than the desperate speculation of survivors burdened by grief and guilt.
+
+#### 1.11.6. A Gate Unsealed
+
+The catastrophic fighting weakened Imperial control across the galaxy, allowing xenos empires, independent warlords, and the mysterious Outsider to reclaim territories previously conquered during the Great Crusade. Meanwhile, the supernatural catastrophes unleashed at Signus demonstrated that the Warp's corruption could take root in entire planetary populations and remain long after the immediate battle had ended.
+
+## 2. Legion Structure
+
+The Alpha Legion’s internal organisation remains deeply mysterious and contradictory. Some accounts describe an extremely hierarchical structure governed by layers of secrecy, while others portray a surprisingly egalitarian Legion in which warriors could freely contribute to strategic discussions regardless of rank. Despite these conflicting reports, the Alpha Legion consistently emphasised collective discipline, coordination, and unity of purpose. Alpharius designed his Legion around flexible battlefield tactics that demanded exceptional cooperation and the ability to adapt rapidly to changing circumstances. This philosophy began during recruitment and training. Aspirants were trained and tested as cohesive units rather than individuals, with each warrior’s survival dependent on the success of his comrades. Their trials were exceptionally dangerous and deliberately designed to be impossible to overcome alone, requiring intelligence, teamwork, and absolute mutual reliance.
+
+The Alpha Legion excelled at espionage, sabotage, infiltration, and assassination, using these methods to cripple enemies before launching decisive assaults. Unlike Legions that relied on attrition or static defences, the Alpha Legion avoided prolonged warfare whenever possible, preferring to fight on its own terms. Despite its preference for covert operations, the Legion was exceptionally dangerous in open battle. Drawing inspiration from commanders such as Horus and Sanguinius, its warriors demonstrated remarkable adaptability, coordination, and mastery of complex manoeuvres. Their formations operated almost like a single organism, responding fluidly to changing battlefield conditions. The Alpha Legion’s organisational structure was equally flexible and unconventional. Although outwardly resembling standard Legion formations established by the Principia Belicosa, its internal hierarchy appears to have been far more specialised and adaptable. Individual Legionaries could be reassigned to different roles or positions according to operational needs, suggesting a command system built around tactical flexibility rather than rigid ranks.
+
+The Alpha Legion maintained an exceptionally fluid organisational structure, constantly reorganising its companies, battalions, and chapters, sometimes designated as Harrows, Cohorts, Hosts, or Instruments. Unit numbers, personnel, and resources were frequently reassigned, even during active campaigns, making the Legion’s true strength, deployments, and intentions almost impossible for allies or enemies to determine. This deliberate ambiguity extended to the identities and appearances of individual Legionaries. Some accounts describe Alpha Legion warriors exhibiting unusual physical similarities, while others suggest considerable genetic diversity. Reports also mention unnatural grey skin, unusual pigmentation, and shimmering serpentine tattoos. The origins of these characteristics remain unknown. Possible explanations include surgical alterations, advanced implantation procedures, psychological conditioning, or forbidden technologies. Whether Legionaries willingly underwent such modifications—or were even aware of them—remains another mystery surrounding the XXth Legion.
+
+The Alpha Legion maintained an exceptionally diverse arsenal, allowing it to conduct everything from armoured assaults and artillery warfare to precision strikes and close-quarters combat. Its extensive military resources were partly supplied by Forge Worlds such as Lucius, Incadion, and Phaeton, with Horus personally facilitating some arrangements to strengthen the Legion’s loyalty. The Legion also possessed rare and experimental equipment unavailable to most other Legions, suggesting access to secret technologies and independent procurement networks. A notable example was the Corvus-Alpha power armour, a unique variant resembling Corvus-pattern armour, already in use by the Dropsite Massacre and the First Battle of Paramar. Evidence suggests the Alpha Legion may have stolen early design schematics and developed its own version without Mechanicum involvement. Long before the Horus Heresy, the Alpha Legion had apparently established independent manufacturing capabilities and a vast network of concealed supply depots and weapons caches, both inside and beyond Imperial territory. These preparations allowed it to operate independently of conventional Imperial logistics, although the full extent of its hidden infrastructure remains unknown.
+
+The Alpha Legion favoured mobility, deception, and concentrated firepower, typically opening engagements with reconnaissance and infiltration units before rapidly deploying fast armour, mechanised infantry, and close air support. Through coordinated attacks from multiple directions, feints, and ambushes, they exposed enemy weaknesses before delivering decisive blows with shock troops, heavy armour, and artillery. The Legion maintained numerous specialised formations, often equipped with rare or experimental weaponry. Among these were autonomous units known as Splinters, which operated independently on secret missions, sometimes without the knowledge of allied forces or even other Alpha Legion detachments. Their objectives frequently took precedence over their own survival. The Alpha Legion also specialised in elite assassination and sabotage units. Its Seeker and Reconnaissance squads targeted high-value enemies, while the feared Headhunters, also known as Effrit, conducted precision strikes behind enemy lines. Destroyer squads and covert operatives received similar recognition within the Legion, reflecting its preference for small, highly trained formations capable of inflicting disproportionate damage.
+
+The Lernaean were among the Alpha Legion’s most formidable shock assault formations, consisting primarily of elite Terminator units, but sometimes including breacher squads and Dreadnoughts. Equipped with advanced teleportation systems, conversion beam weapons, and phase-field generators, they specialised in rapidly isolating and destroying the enemy’s strongest frontline troops and most valuable battlefield assets. Their overwhelming brutality was deliberately intended to shatter enemy morale as well as their defences. The Legion also maintained several mysterious specialised formations, including the Rhatosthaen, Shayatan, Quaryn, and Echidna, whose exact purposes remain unknown. Another designation, Chrythsaor, may have referred to the Alpha Legion’s Librarius or its wider intelligence network. The Legion apparently maintained extensive psychic and intelligence capabilities before the Council of Nikaea. Although Alpharius outwardly complied with the Council’s restrictions on battle-psykers, this obedience ended during the Horus Heresy.
+
+The Alpha Legion relied extensively on human and augmented-human operatives, unlike most Legions that primarily used Imperial Army forces for conventional military support. These agents were trained in espionage, infiltration, and sabotage, subjected to psychological conditioning and sometimes enhanced through surgical or biochemical modifications. They operated individually or in compartmentalised cells, often unaware of one another’s identities or even their true masters. Known as the Sparatoi, these operatives infiltrated human worlds long before the Alpha Legion arrived, spreading misinformation, encouraging rebellion, manipulating insurgent groups, and sabotaging infrastructure. Their objective was to destabilise entire societies, leaving them vulnerable to conquest. During the Legion’s assault, they launched coordinated sabotage and diversionary attacks, frequently sacrificing their own lives. By the outbreak of the Horus Heresy, the Sparatoi network had already penetrated the Imperium’s civilian population and military institutions. Unconfirmed reports even suggested that Alpha Legion Space Marines had secretly infiltrated other Legions, impersonating their warriors and operating undetected within their ranks.
+
+The Alpha Legion maintained a highly decentralised and flexible command structure, combining strict discipline with considerable independence at every level. Authority was determined by expertise rather than rank alone, with specialists such as siege masters exercising absolute control within their fields. Individual units operated as autonomous cells, expected to demonstrate initiative and adapt independently while pursuing the Legion’s wider objectives. This system gave the Alpha Legion exceptional battlefield coordination and responsiveness. Alpha Legion commanders rarely sought personal glory or direct confrontation. Instead, they observed battles from a distance, analysing developments and intervening only when their decisions or personal actions could inflict maximum damage. One of the Legion’s most distinctive command titles was Harrowmaster, also known as Iharuk. These commanders exercised overall authority over Alpha Legion forces within a war zone, constantly adapting strategies and coordinating complex operations. Their exceptional battlefield control earned considerable respect, even among Legions that otherwise distrusted them. The Alpha Legion also employed shifting ranks and titles, sometimes imitating other Legions’ command structures. The true identities of its Harrowmasters remained largely concealed, with even their recorded names potentially representing aliases or identities shared by multiple warriors.
+
+The Alpha Legion’s true strength at the outbreak of the Horus Heresy remains uncertain. Contemporary estimates placed its numbers at 120,000–130,000 Legionaries, while lower assessments suggested around 90,000. However, evidence of numerous simultaneous operations across distant regions indicates that its actual strength may have reached 180,000 Space Marines, potentially making it one of the largest Legions. The Legion possessed extensive stocks of advanced military equipment, including Maximus and Tartaros-pattern armour, Sicaran battle tanks, plasma weapons, conversion beam weapons, and specialised munitions. Its large and diverse fleet favoured fast cruisers, intermediate warships, and escorts over heavy capital ships, reflecting its preference for mobility and flexible operations. There were also unproven suspicions that the Alpha Legion employed captured xenos vessels and incorporated forbidden alien technology into its warships. Remarkably, the Alpha Legion appeared capable of rapidly replacing its losses throughout the Horus Heresy. While other Legions steadily declined in strength, the XXth seemed to grow stronger despite suffering serious defeats. Its hidden recruitment networks, manufacturing capabilities, and concealed reserves made its true military potential almost impossible to assess, perfectly reflecting its symbol: the Hydra, growing new heads whenever one was severed.
+
+### 2.1. Military doctrine and tactics
+
+The Alpha Legion, the XXth Legion of the Legiones Astartes, was shrouded in secrecy, deception, and contradiction from its very foundation. Its true origins, purpose, and activities were deliberately concealed with the apparent approval of the Emperor himself, making any reliable reconstruction of its history extraordinarily difficult. This secrecy gradually concealed a darker transformation within the Legion. Its growing fascination with manipulation, covert warfare, and destruction became increasingly dangerous, particularly after Horus became Warmaster. The Alpha Legion evolved into an unpredictable and autonomous force that neither the Emperor nor Horus could fully control. Much of the Alpha Legion’s history remains uncertain, reconstructed from fragmented intelligence, eyewitness accounts, and contradictory evidence. Even testimony from its own warriors is unreliable, deliberately obscured by lies and misdirection. Its true nature remains hidden beneath layers of deception.
+
+Observed Strategic Tendencies: Surprise Assault, Sabotage, Infiltration, Insurgency and Counter-Insurgency Warfare, Multi-vector Attack, Interplanetary Pursuit and Decimation Campaigns, and Deep-range Raiding Operations.
+
+Domains: Unknown / Unconfirmed
+
+#### 2.1.1. The Confessions of the Hydra
+
+##### 2.1.1.1. The Confessions of the Hydra
+
+Much of the available evidence concerning the Alpha Legion's relationship with the Warp originated from the testimony of an unidentified Legionary who surrendered to the VI Legion shortly after the Siege of Terra. Recorded under the designation LXX and subsequently executed for treason, the prisoner revealed that the Alpha Legion had secretly continued studying and employing psychic powers despite the restrictions established at Nikaea.
+
+According to his testimony, Alpha Legion operatives infiltrated Warrior Lodges within several Traitor Legions, particularly those influenced by the Word Bearers and Sons of Horus. Their objective was to gather intelligence about Daemonic summoning, binding, possession, ritual symbols, and the extraction of supernatural power through sacrifice. Some agents experimented directly with these practices, although many died or disappeared. Unlike the Word Bearers, however, the Alpha Legion regarded the Warp primarily as a weapon and source of intelligence rather than an object of worship. Even after learning of the Chaos Gods, most apparently continued approaching supernatural forces through calculation and experimentation, accepting the risks as part of their clandestine operations.
+
+The testimony also described dangerous experiments involving direct exposure to the Immaterium. In one incident, several Alpha Legionaries entered the Warp without protection; most perished, but two reportedly survived through a form of Daemonic symbiosis, emerging with unnatural abilities. Other operatives studied possession and summoning rituals before returning to share their discoveries with their Primarch. These accounts suggest that the Alpha Legion had developed considerable expertise in forbidden psychic practices while publicly maintaining a reputation for conventional covert warfare.
+
+### 2.2. Great Crusade and early Heresy wargear
+
+Equipment reference for the Legiones Astartes during this period.
+
+#### 2.2.1. Ranged Weapons
+
+Archaeotech Pistol — Rare sidearms surviving from Old Night, prized for exceptional firepower and craftsmanship. Designs range from micro-atomic projectile weapons to exotic energy pistols drawing power from a planetary magnetosphere. Usually entrusted to Imperial agents and senior Legion warriors.
+
+Combi-bolter — Two standard bolters coupled to fire together. Developed for the Terminator armour project, this bulky but effective prototype became increasingly widespread by the Heresy.
+
+Conversion Beam Weapons — Ancient energy weapons that induce subatomic implosion, increasing in power with distance until the beam becomes unstable. Their complexity, calibration and reactor demands restrict them chiefly to siege and starship-breaching specialists such as Techmarines and Mechanicum Destructors. Heavy versions can equip suitably powered vehicles, including Contemptor Dreadnoughts.
+
+Graviton Weapons — Poorly understood relics that manipulate gravity to incapacitate enemies and damage machinery. Especially useful aboard starships or in zero gravity, where avoiding secondary explosions is valuable. Powerful settings can injure even armoured targets. Graviton guns and cannons are variants of this family.
+
+Grenade Harness — An auxiliary fragmentation weapon mounted on Terminator armour, intended to disrupt enemies as the wearer charges into close combat.
+
+Needle Pistol — A silent, sophisticated assassin’s sidearm favoured by the Terran Courts before Unification. The finest examples combine a subtle laser strike with a venomous projectile, allowing them to threaten exceptionally resilient targets.
+
+Phosphex Bombs & Medusa Shells — A rare, corrosive incendiary substance that produces a white-green, movement-seeking flame in contact with air. It attacks flesh and metal, is notoriously difficult to extinguish and leaves severe contamination. Issued as bombs and heavy artillery shells, phosphex remained a weapon of last resort.
+
+Plasma Weaponry (Crusade Era) — The early Imperium possessed more sophisticated plasma technology than later ages, although it remained hazardous. Rare variants included the Plasma Blaster, Phased-Plasma Fusil and Executioner Cannon, all destined to become virtually unknown in later millennia.
+
+Rad Grenades & Rad Missiles — Specialised radiological weapons, normally reserved for dangerous xenoforms. Their radiation and contamination weaken survivors as well as killing outright. Rad missiles originated in the gene-war anarchy of Old Night.
+
+Breacher Charge — A powerful, cumbersome siege explosive used at close quarters to destroy armoured emplacements, fortifications and barricades.
+
+Reaper Autocannon — A compact, rapid-firing support weapon developed for Tactical Dreadnought Armour. Its substantial recoil requires the stabilising mass and strength of a Terminator suit.
+
+Rotor Cannon — A motor-driven, multi-barrelled stub weapon favoured by the Imperial Army and adopted by some Legions. Its projectiles are less powerful than bolts, but its immense volume of fire suits lightly armoured hordes and fleshy xenoforms. The prototype assault cannon represents a more powerful development of this principle.
+
+Shroud Bombs — Canisters that generate dense grey smoke and electromagnetic interference, concealing troops from both visual observation and electronic sensors.
+
+Volkite Weapons — Powerful heat-ray weapons dating to the Age of Strife. They burn organic matter with violent secondary effects and deliver exceptional lethality for their size. Difficult production and the Crusade’s growing demands led to their replacement by the more practical Terran bolter; by the Heresy, volkites were largely confined to specialised units. Variants include the Serpenta, Charger, Caliver and Culverin.
+
+#### 2.2.2. Special-Issue Bolter Munitions
+
+Tempest Bolt Shells — Fragmentation ammunition that showers targets with shrapnel at the expense of effective range.
+
+Kraken Bolt Shells — Enhanced adamantine-core ammunition with superior penetration and range, used by Seeker squads. Its production cost prevents general issue.
+
+Scorpius Bolt Shells — Rare, individually crafted munitions employing a guided penetrator with a destructive thermal effect against armour. Temperamental and manually loaded, they are produced by Legion Techmarines.
+
+#### 2.2.3. Close Combat Weapons
+
+Charnabal Sabre — An elegant weapon descended from Terran duelling societies and assassin cults of the Age of Strife. Its intricate forged blade rewards speed and dexterity rather than brute force. Favoured by some Legion officers over power weapons, while others regard it as decadent.
+
+Combat Blades — A broad category of melee weapons reflecting each Legion’s traditions, ranging from chain-bayonets to adamantine gladii and heavy Thule-alloy battle-axes.
+
+Digital Lasers — Miniaturised xenos weapons concealed in rings, gauntlets, sword hilts or helmets. Their extremely short range makes them especially suited to surprise strikes during close combat.
+
+Lascutter — An unwieldy industrial cutting tool designed for armoured bulkheads and stubborn ores. Its concentrated laser arc makes it a potent improvised weapon in siege warfare.
+
+Paragon Blade — A rare category of exceptionally lethal mastercrafted weapons or ancient relics, often finely balanced two-handed power weapons, but sometimes exotic chain weapons or mysterious sickle swords from death worlds near the Halo Stars.
+
+Servo-arm — A heavy industrial manipulator often linked directly to the nervous system of a Techmarine or Magos Adept. Primarily a repair and maintenance tool, it can also deliver crushing blows in melee.
+
+#### 2.2.4. Armour & Battlefield Equipment
+
+Artificer Armour — Superior power armour fashioned by Mechanicum master craftsmen. Often decorated with intricate markings, it may incorporate archaic designs and exceptional protective technologies.
+
+Augury Scanner — A sensor used to detect hidden or approaching enemies, including the electro-gravitic disturbances that precede teleportation.
+
+Cameleoline — A refractive material that blends with surrounding colours. Woven into cloaks or applied to armour, it aids concealment and covert operations.
+
+Cognis-signum — An integrated array of sensors, cogitators, communications and telemetry that allows a warrior to process and coordinate battlefield information with remarkable speed.
+
+Combat Shields & Boarding Shields — Personal defensive field generators housed in wrist-mounted bucklers or larger shields. Boarding shields are especially suited to Breacher squads fighting in confined starship corridors or sieges; both offer less protection than the emerging prototype storm shield.
+
+Legion Vexilla & Standard — Battlefield banners and icons that embody the identity, traditions and achievements of squads, Companies and Chapters. They act as rallying points and symbols of Legion honour.
+
+Narthecium — Specialised medical and alchemical equipment carried by Legion Apothecaries to sustain wounded battle-brothers during combat.
+
+Nuncio-vox — A communications and targeting beacon usually integrated into a modified power armour backpack. It links dispersed forces with nearby troops and orbiting vessels, assisting reinforcement and fire-support coordination.
+
+Power Armour — The signature armour of the Legiones Astartes, combining composite plating, an electro-fibre musculature, internal power systems, sensors and environmental seals. Descended from Unification-era technology and refined with Mechanicum expertise, it included the widespread Crusade and Maximus patterns; Iron armour was particularly favoured for siege and close assault.
+
+Refractor Fields & Iron Halos — Rare personal field generators that deflect physical and energy impacts. Their power demands and mobility requirements limit their protection. Usually incorporated into armour or amulets and awarded to officers and honoured champions.
+
+Cyber-familiar — A semi-autonomous servant such as a servo-skull, mek-spider or lesser haemonculite, linked to its operator’s neural control. It extends the senses and capabilities of Techmarines and Mechanicum adepts.
+
+Terminator Armour (Tactical Dreadnought Armour) — Developed for heavy assault and space-hulk combat, drawing partly on the shielded industrial suits of Mechanicum Solar Adepts. Its powerful exoskeleton and internal energy supply provide remarkable protection at the cost of bulk. Indomitus, Tartaros and Saturnine patterns were developed during the late Great Crusade and were largely comparable in function.
+
+Cataphractii Terminator Armour — An early, exceptionally well-protected pattern with slab-like ceramite shoulder plates housing additional shield generators. The strain on its exoskeleton reduces mobility, contributing to its decline in some Legions by the Heresy.
+
+#### 2.2.5. Mobility & Heavy Weapon Support
+
+Legion Space Marine Bike — Used for reconnaissance, pursuit and shock assaults. Patterns include the ancient Iron Shadow and the Wyvern, originally developed on distant human worlds and strengthened and armoured for Astartes use.
+
+Legion Space Marine Jetbike — Rare, fast combat machines using compact grav-repeller motors manufactured at only a handful of Imperial sources.
+
+Suspensor Web — A sophisticated device that partially offsets the weight of a portable heavy weapon, allowing more mobile employment at the expense of effective range.
+
+## 3. Legion Heraldry and Colors
+
+Heraldry, names
+
+## 4. Legion Warriors
+
+This unidentified Alpha Legion warrior served under Strike Master Ijax during the Pale Stars campaign, fighting the Dark Brotherhood Blackshields at Optera V and VII, White Scars at Sidaiva, and Blood Angels of the 121st Company at Mirdath II/c. His identity was deliberately obscured by contradictory armour transponder signals, and his last recorded appearance was at Phargos Rex, two days before Warp storms consumed the system. His ultimate fate remains unknown.
+
+He wore modified Mk IV power armour with distinctive Alpha Legion artificer components, decorated with three-headed hydra symbols but almost no tactical markings to conceal his unit affiliation. A green stripe on his helmet suggests he held the rank of sergeant.
+
+Alpha Legion Veteran Tactical Legionary
+
+This unidentified Alpha Legion warrior served under Strike Master Ijax during the Pale Stars campaign, participating in the ambush at the Conclave of Optera and subsequent fighting against mixed Loyalist forces in the Kyro System. His last recorded engagement was against White Scars commanded by Niron at Phargos Rex, shortly before a Warp storm consumed the entire system. His survival remains unknown.
+
+He wore power armour later classified as production Mk V, with a bronze-faced helmet suggesting possible membership in a Legion command squad. However, his actual rank and position remain uncertain due to the Alpha Legion's deliberate use of misleading heraldry and tactical insignia.
+
+The Alpha Legion assault force reportedly consisted of over 100 Terminators equipped with at least five different armour patterns and organised into three distinct battlefield roles. One unidentified strike leader commanded a demi-squad wearing the older Cataphractii pattern, whose superior protection compensated for its reduced mobility. The assault proved exceptionally costly. By the third hour of fighting in the confined Zone Mortalis environment, the attackers had suffered approximately 70% casualties. The heavily armoured strike leader survived until this stage before ultimately being disintegrated by Mechanicum Myrmidon Destructors.
+
+An Alpha Legionary was observed wearing prototype Mk VI power armour, a highly unusual discovery since the Raven Guard were believed to be the only Legion possessing this experimental pattern at the time. The armour bore the Lernaean Hydra emblem and the ancient Alpha-Omega symbol of the XXth Legion. These markings suggest that the warrior may have been a veteran from the Legion’s earliest days, before its reunification with Alpharius.
+
+### 4.1. Fifth Column — The Hetenborg Hill Massacre
+
+ALPHA LEGION WARRIORS
+
+#### 4.1.1. Alpha Legion Fifth Column — The Hetenborg Hill Massacre
+
+During the final stages of the Chondax Cleansing, the Alpha Legion deployed operatives of its Fifth Column, disguising them as White Scars to infiltrate and betray Imperial forces. One such Legionary participated in the Hetenborg Hill Massacre on Eshmun, the third planet of Chondax's mid-system belt. His armour had been hastily repainted white, with battle damage exposing the Alpha Legion's turquoise beneath. The imitation Chogorian glyphs and tribal markings were crude but convincing enough at a distance.
+
+The massacre began when the 42nd Seraphine Guard Regiment, commanded by Colonel Naeth, crossed the desert and discovered a vast crater inhabited by Orks at Hetenborg Hill. Naeth requested reinforcements from nearby White Scars formations, and two apparent Brotherhoods responded. The first arrived on jetbikes to support the Imperial Army, while the second positioned itself on the opposite ridge, its commander signalling readiness.
+
+Confident that both flanks were secured, the Seraphine Guard and their White Scars allies charged into the Orks. However, once the Imperial forces were committed to close combat, the promised support from the second Brotherhood never arrived. Instead, Alpha Legion warriors appeared along the surrounding ridge, aiming their weapons at the Imperial troops rather than the Orks.
+
+The incident exemplified the Alpha Legion's strategy of deception during the Chondax campaign: exploiting the distinctive appearance of the White Scars to infiltrate Imperial formations, manipulate their battlefield decisions, and expose them to devastating ambushes.
+
+The supplied account ends as the Alpha Legion reveals itself; it does not establish the final fate of Colonel Naeth or the 42nd Seraphine Guard.
+
+## 5. Reading List
+
 - [ ] 7. Legion
 - [ ] 16.2. Liar's Due (Age of Darkness)
 - [ ] 20.4. The Serpent Beneath (The Primarchs)

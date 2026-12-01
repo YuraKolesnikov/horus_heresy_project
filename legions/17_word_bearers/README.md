@@ -1,106 +1,19 @@
 # Word Bearers
 If there is a hierarchy of treachery, then the Word Bearers sit in its highest circle. Once the most devoted and rigorous of warriors, it was not enough that they fell, but they pulled their brother Legions into the abyss with them. While the treachery of others came like a storm, or the final flowering of a long buried seed, the Word Bearers’ betrayal was poison distilled over long years.  
 
-From their founding their devotion to the Imperium and the Great Crusade was beyond question, they were the bearers of the ideals of the Imperium, of its vision for the future of humanity. Their loyalty was never questioned, only the form of their devotion. But now their loyalty can never be seen as anything other than a mask and their fanaticism as a flaw which would undermine all they once sought to build.  
+From their founding their devotion to the Imperium and the Great Crusade was beyond question, they were the bearers of the ideals of the Imperium, of its vision for the future of humanity. Their loyalty was never questioned, only the form of their devotion. But now their loyalty can never be seen as anything other than a mask and their fanaticism as a flaw which would undermine all they once sought to build.
 
-## Legion Structure
+## 1. Legion Chronicles
 
-By the time the Word Bearers arrived at Calth, they had undergone a profound transformation. Their traditional grey armour had been replaced by blood-red heraldry and obscure insignia, reflecting their abandonment of the ideals of the old Imperial Heralds.
+### 1.1. Origins of the Legiones Astartes
 
-The force sent to Calth contained approximately 50,000 Word Bearers, deliberately reorganised into false Chapters to convince Guilliman that the entire XVIIth Legion was present. In reality, these formations were little more than reinforced companies, carefully positioned by Erebus and Kor Phaeron to conceal their true numbers.
+The first warriors of the Legiones Astartes went to war in grey armour, unadorned save for the Emperor's thunder strike symbol. The armour they wore was not new, but the same partially powered armour that had evolved o n Old Earth and was worn by the elite of both the Emperor's armies and the techno-barbarian tribes that had fought against him. 
 
-Hidden among these formations were Gal Vorbak, imperfect copies of Lorgar's original possessed warriors. Their presence was disguised by the Legion's unfamiliar new heraldry.
+Some of this 'Thunder Armour', first named for the Thunder Regiments that were the Legions forebears, was newly forged, but the Emperor's warsmiths also took or cannibalised many suits from the armouries and corpses of conquered foes. As if to mark a break from the wars of the past the armour was cast in storm cloud grey, and bore only the thunderbolt and lightning marks of Imperial unity.
 
-Lorgar had deliberately selected warriors he considered unreliable, insufficiently devoted to his new beliefs, or dangerously consumed by hatred. Calth would serve as a test of their loyalty, with death itself considered an acceptable outcome.
+Over time Legions gained their own marks of distinction and character, and names — Emperor-given in some cases — came to replace numbers, with many Space Marine companies seeking to single themselves out from their brother Legions. Battle honours were accumulated and the effect of each Legion’s character worked upon them, so that as the Legions expanded to conquer the galaxy, storm cloud grey became granite, silver, viridian, iron, sable, gold, ocean, ash or ice, and by the time of the Triumph at Ullanor, the grey Legions of unity were gone, lost to history.
 
-Despite the elaborate preparations, Lorgar apparently had little confidence in the assault's success. The warriors sent to Calth were effectively expendable, while the Primarch reserved other elements of his Legion for his wider plans.
-
-The Word Bearers' defeat at Calth therefore exposed a fundamental weakness within the Traitor Legion: its obsession with fanaticism, hatred, and ritual sacrifice had begun to undermine its considerable military capabilities.
-
-The Flayed Hand was one of the largest Word Bearers formations deployed at Calth, numbering approximately 6,000–8,000 Legionaries. Unlike many of Lorgar's expendable warriors, its members were fanatically loyal to his new beliefs, although their mental stability had deteriorated. Nearly half were dispersed among other Word Bearers formations to reinforce their commitment to the betrayal.
-
-The Flayed Hand had enthusiastically embraced Chaos worship and occult rituals. Its warriors were implicated in atrocities at Isstvan V, and many volunteered for Erebus' experiments to create new Gal Vorbak, though the process produced inconsistent results.
-
-Once renowned for sophisticated, coordinated warfare, the Chapter had largely abandoned tactical discipline in favour of ritual slaughter. Its growing independence in occult matters may also have threatened the authority of Erebus and Kor Phaeron.
-
-Praetor Nur Asoktan commanded the Flayed Hand at Calth. Formerly an accomplished strategist, he now employed his abilities to construct elaborate traps designed to prolong his enemies' suffering.
-
-Before the betrayal, Asoktan secretly established roadblocks and fortifications throughout Dainhold's manufactoria, disguising them as routine training preparations. When the fighting began, these positions channelled retreating Ultramarines into industrial complexes from which escape was nearly impossible.
-
-Rather than exploiting their tactical advantage, the Flayed Hand prolonged the massacre, torturing trapped Ultramarines and performing rituals instead of pursuing broader strategic objectives.
-
-Their conduct illustrated a growing weakness within the Word Bearers: religious fanaticism and ritual cruelty increasingly took precedence over military effectiveness.
-
-The Word Bearers' use of false Chapters makes their exact deployment at Calth difficult to reconstruct, but several established formations were confirmed present, including the Chapters of the Tri-Fold Crown, the Inscribed, and the Twisting Rune.
-
-The Chapter of the Twisting Rune may have been deliberately formed from warriors who harboured intense hatred towards the Ultramarines. All three Chapters were deployed recklessly by their commanders, with little regard for their survival.
-
-The Chapter of the Graven Star retained its specialisation in boarding actions and gunship assaults, making it particularly valuable to Lorgar's attack plan.
-
-At Ithraca, the Chapter of the Unspeaking fought under Zardu Layak, the Crimson Apostle. His Ashen Circle Destroyer units were responsible for some of the worst civilian massacres during the battle's opening hours.
-
-Unlike many other Word Bearers formations, the Graven Star and Unspeaking Chapters largely withdrew from Calth before the battle ended. Both survived to participate in further atrocities during the Shadow Crusade.
-
-The Word Bearers followed much of the structure of the Legiones Astartes during their earliest incarnation. Warriors belonged to squads, squads to companies and companies to chapters. The rediscovery of their Primarch and the influx of recruits from Colchis did little to change the Legion’s basic structure, rather it added layers of organisation. This second layer of organisation was concerned, not with the makeup of units on the battlefield, but with the ideology of those units.  
-
-The Word Bearers employed all the squad configurations seen across other Legions, with a tendency towards keeping the size of all units high. While other Legions might be content with or even favour, units of only a handful of warriors, the Word Bearers would typically keep its line units at a much higher strength. Squads of twenty were common across all companies and chapters, and typically took a tactical configuration. These squads formed the core of the Legion and the keystone of its philosophy of war: the aggressive advance of warriors in force.  
-
-Squads in turn belonged to companies, usually a hundred strong though sometimes larger or smaller depending on their role’s nature. The Word Bearers had a tendency to dedicate companies to a particular battlefield role, designating companies as assault companies, line breaker companies, reconnaissance companies, and so on. These companies would often deploy in combination, again showing the Word Bearers’ favour for massed forces and sledgehammer actions.  
-
-Companies were grouped together into chapters of between 500 and 3,000 warriors. Each chapter bore a name and sigil based on the constellations of Colchis: The Serrated Sun, The Osseous Throne, The Crescent Moon, The Weeping Hand, The Coiled Lash, The Exalted Gate, The Twisting Rune, The Scold’s Bridle, The Night’s Chalice.  
-
-A number of unique formations in their ranks echo this tendency. As an example, the Chapter of the Broken Scythe consisted of armoured artillery, siege tanks and mounted flamer squads. Their role was to level cities and strongholds in a single attack and leave nothing but scorched rubble. Also of note are the Ashen Circle. Descending from the sky on jump packs, they were the destroyers of false gods, ashen angels sent to reduce libraries and shrines to cinders with flamer and, where a truly lasting destruction was required, phosphex.  
-
-### Command Hierarchy
-A chapter master led each chapter, a captain each company and a sergeant each squad. It was common for a chapter master to designate one of the captains as ‘sub commander’ to act as his lieutenant. The second line of authority in the chapter was spiritual. The Chaplains, although nominally attached to companies and chapters, in reality were a brotherhood unto themselves. While each was a warrior, their concerns were not for the business of direct command, but for the strength of their brothers’ spirits, for the clarity of their purpose and the purity of their actions. Each Chaplain fitted into their own hierarchy, with ascending tiers of knowledge and respect. High Chaplains were the ruling circle of their kind, and at their centre was the First Chaplain. This blurring and fusion of the spiritual and military command was also present in Lorgar’s inner circle. This group comprised the Legion’s ruling council, and included both commanders and Chaplains. Even within this small group there were two who held more power and authority than any others. The names of Kor Phaeron and Erebus are now heavy with infamy, and one cannot help but wonder if the Imperium’s fate would not have been different if these two had not been Lorgar’s most trusted counselors.  
-
-The strength of the Word Bearers at the time of the Isstvan V Dropsite Massacre was thought to be approximately 140,000. It is now clear that this figure was a lie. Four decades earlier, when the Legion was rebuked at Khur, it was approximately 100,000 strong. That they had made a notable increase in recruitment was clear, but far from swelling their numbers by 40,000, the Word Bearers had grown to a far greater strength. Mass recruitment from every world they conquered, and the use of rapid gene-seed implantation and hypno-indoctrination meant that by some reports their numbers might even have rivalled those of the Ultramarines. Certainly the scale of their actions during the opening phases of the war, and the casualties they suffered, indicate that few others could have approached them in size.  
-
-### Gal Vorbak
-The Gal Vorbak is a title that, over time, came to refer to any of the Word Bearers who were possessed by the powers of the Warp, but those who later bore the title were a lesser breed of abomination compared to the first of the Legion’s brethren who sealed their pact with darkness. The Gal Vorbak were the first of their kind; Space Marines and Daemons fused into a single being. The lords of the Left Hand believe that the Gal Vorbak formed from the survivors of the Word Bearers’ first pilgrimage into the Eye of Terror. What happened to those first few cannot be known, but those who returned had taken the power of Chaos into their bodies and souls. Capable of seeming unaltered, they were able to commune with the daemonic parasites that shared their existence. In battle they could shed their veil of seeming and become true monsters, fusions of armour, bone and muscle charged with supernatural power. Marked by their crimson armour they were a revered elite amongst the Word Bearers, walking embodiments of Lorgar’s true vision for his Legion.  
-
-After the Word Bearers revealed their true nature at Isstvan V, the crimson of the Gal Vorbak spread to the rest of the Legion in fits and starts, and new Gal Vorbak walked with them. These new creatures were weaker than those who first went into the Eye of Terror. Perhaps the flesh and souls they enslaved were of a lesser stock, or perhaps the powers of the Warp, having no need for kindness or to prove their worth as allies any longer, had not invested them with the power of their predecessors. Irrespective of their power or pedigree, there has been no greater defilement of the Emperor’s work in creating the Space Marines than these loathsome creatures.  
-
-## Legion Stratagems
-Observed Strategic Tendencies: Mass Assault, Policing Actions, Gnoetic Purgation, Suppression of Ideological Revolts  
-
-Domains: Colchis, Melkeji, Ipisia, Golkoron, garrison oversight and tithing rights on fifty-three other worlds.
-
-### The Primordial Truth and the Warrior Lodges
-
-Decades before the Heresy, Lorgar had already begun questioning the Emperor's denial of divinity. Following his humiliation at Monarchia, where the Emperor condemned the Word Bearers' religious devotion, Lorgar embarked upon a pilgrimage into the galaxy's darkest regions. Guided by his desire to prove that gods genuinely existed, he eventually encountered the powers that would become central to his doctrine of the Primordial Truth. His correspondence with Kor Phaeron and the teachings preserved in the Book of Lorgar suggest that this revelation was the culmination of a deliberate search. Unlike his brothers, who often encountered the Warp through circumstance or military necessity, Lorgar actively pursued its mysteries and ultimately embraced the entities the Emperor had forbidden humanity to worship.
-
-#### Lorgar and the Primordial Truth
-
-Following his discovery of the entities inhabiting the Warp, Lorgar Aurelian underwent a profound psychological and spiritual transformation. Later revisions of the Book of Lorgar, some written in blood rather than ink, adopted increasingly disturbing ritualistic language, while Kor Phaeron's correspondence began openly discussing supernatural powers in terms of religious worship. Rather than merely proving the Emperor's Imperial Truth false, Lorgar became a devoted prophet of the Chaos Gods. By the Horus Heresy, his ultimate ambition was the union of humanity and the Primordial Annihilator, creating a symbiotic relationship between mankind and the powers of the Warp. He pursued this vision methodically, spreading the religious traditions of Colchis throughout his Legion before establishing selective alliances with Warp entities sympathetic to his objectives.
-
-Horus learned much of the Warp's deeper mysteries through Lorgar, but their ambitions differed fundamentally. Where Lorgar envisioned spiritual transformation and worship, Horus regarded Daemons as strategic resources to exploit in his campaign for galactic domination. He sought neither religious enlightenment nor a replacement for the Imperial Truth, but absolute political and military power. In his calculations, sacrificing warriors, worlds, and entire populations in exchange for Daemonic assistance appeared profitable. Horus believed that victory would allow him to renegotiate any obligations owed to the Warp, failing to understand the true cost of these bargains. Lorgar attempted to warn him against excessive arrogance and reckless exploitation of supernatural powers, but Horus increasingly dismissed his brother's advice, creating a growing philosophical rift between them.
-
-##### The Warrior Lodges
-
-The Warrior Lodges, secret fraternities established within numerous Space Marine Legions, were believed to have been promoted extensively by the Word Bearers during the Great Crusade. Although outwardly intended to strengthen brotherhood between Legionaries, they provided Horus with an effective mechanism for identifying, influencing, and recruiting warriors loyal to his cause. As the Heresy approached, these societies also became channels through which the Word Bearers introduced Traitor Legionaries to the mysteries of the Warp, preparing them for cooperation with the Ruinous Powers.
-
-## Legion Armory
-
-## Legion Heraldry and Colors
-
-Word Bearers officers known as Diabolists possessed the ability to manipulate Warp energies, summoning and seemingly controlling daemonic entities as weapons of war. Their existence was discovered by survivors of the Ultramarines 22nd Chapter during the fighting in the Thrascian Highlands. Evidence recovered from fallen Legionaries revealed an unidentified Word Bearers officer directing supernatural manifestations. Similar Diabolists were secretly embedded throughout the Word Bearers formations at Calth. Their occult rituals appear to have contributed to the unnatural transformations and seemingly irrational tactical decisions observed among Traitor forces. Following the Battle of Calth, Guilliman ordered Diabolists to be treated as priority targets, recognising their dangerous ability to manipulate the Warp and influence the battlefield.
-
-
-
-## Legion Warriors
-
-Legionary Shadiru was a newly recruited Word Bearer from Colchis, inducted shortly before the Isstvan rebellion. His first combat experience was against fellow Space Marines, making him part of a new generation that knew only the fratricidal warfare of the Horus Heresy. Unlike veterans of the Great Crusade, Shadiru's generation had little attachment to its ideals. These warriors developed a ruthless attitude towards the civil war, and similar recruits became increasingly common in both Loyalist and Traitor Legions. Shadiru wore Mk III Iron Armour, whose reinforced frontal protection proved particularly effective against bolter fire during battles between Space Marines. His armour was covered in carefully inscribed Colchisian runes, possibly drawn from the heretical writings of Lorgar or Erebus. His boarding shield bore the emblem of the Flayed Hand Chapter and several trophy skulls, potentially taken from Loyalist Space Marines killed during the rebellion.
-
-Iconoclast Vaber was one of the few surviving Terran-born Word Bearers, serving in the Ashen Circle during the Battle of Ithraca. Vaber and his coterie deliberately massacred fleeing civilians and destroyed Imperial symbols, often ignoring more strategically valuable military targets. His ultimate fate, like that of most Word Bearers fighting at Ithraca, remains unknown. The Ashen Circle predated Lorgar's reunion with the XVIIth Legion and originally possessed its own distinctive heraldry. However, much of this heritage had been replaced by Colchisian symbols and the trappings of Lorgar's new faith. Vaber retained elements of the formation's older identity, including dark gunmetal-grey armour and a modified Destroyer insignia on his belt. He wore a Word Bearers-specific variant of power armour, reflecting the Ashen Circle's distinctive traditions despite the Legion's transformation.
-
-Legionary Cinapher was one of thousands of Word Bearers who fought at Calth under false Chapter insignia, helping conceal the true strength and deployment of the XVIIth Legion. Cinapher wore Cataphractii Terminator armour bearing the insignia of the Chapter of the Osseus Throne. His actual identity was established only after the battle through three hooded skulls on his chestplate, an honour earned during the pacification of Corphyra. The deception was intended to convince the Ultramarines that the entire Osseus Throne Chapter was present at Calth. In reality, elements of that Chapter were also fighting at Armatura. As many as 20,000 of the approximately 50,000 Word Bearers at Calth may have worn false heraldry, representing nearly every known Chapter of the Legion. This elaborate deception concealed the fact that most of the Word Bearers were attacking other worlds across Ultramar. By the time the XIIIth Legion recognised the ruse, the betrayal was already underway.
-
-Emblazoned on his left shoulder guard and overlaying the runic poetry was an open book sculpted from bronze, with its pages aflame. Each tongue of fire was hand-carved from red iron, welded with artful craft onto the book itself. In the right light, the metal pages seemed to flicker with iron flame.
-
-## Legion Chronicles
-
-### Unification Wars and Early Great Crusade
+### 1.2. Unification Wars and Early Great Crusade
 Rationality and the illumination of knowledge could only lead Mankind so far; the darkness of barbarity had to be beaten back, broken and burned to light the path to the future. The adoration of gods and the proliferation of ideas and beliefs that could lead to superstition and ignorance were weeds that had to be cut away with the sword. In this way the armies of the nascent Imperium were fighting a war in the minds of the conquered as much as they were fighting a war of flesh and blood. It was this first war, the war to preserve the ideals of the Imperium that the XVIIth Legion was created to fight.  
 
 From its earliest days, the XVIIth stood apart from their brother Legions in their duty and outlook. While all the Legiones Astartes fought with utter devotion, the warriors of the XVIIth carried with them an air of zealotry. Recruited from the sons of exterminated foes, they were trained and raised to know the crimes of their forebears and the price of forgiveness. While others went to war with righteousness, the XVIIth fought with the cold fury that only the condemned and redeemed can know. Dour and mirthless, few of them formed the bonds with other Legions that were common during those early days.  
@@ -111,7 +24,7 @@ While other Legions acquired names later in their history, the XVIIth were named
 
 The wars waged by the Imperial Heralds were direct and functional. While other Legions fought in a manner that mirrored their nature, for the XVIIth warfare was simply a tool to be applied. For them the true war existed long before a bullet was fired, and would last long after the last drop of blood had fallen. They were warriors in a war fought in the realm of belief, a war in which the truth was the only real weapon. Once they had conquered, the Imperial Heralds would seek out works which spoke of the power of sorcery, false gods and the irrational. They emptied libraries, dividing the contents into truth and falsity. Idols and the trappings of worship would be cast down and pulled from temples and shrines. Those who had preserved the poison of false belief would be dragged to pyres made of heaped books and carved statues. All would burn together. Finally, the great buildings which had sheltered the lies of the past would be pulled down and reduced to dust. Only then would most of the warriors depart, leaving the saved population to their newly illuminated lives. It was a pattern they repeated across Ancient Terra, earning themselves a second name. Few spoke of the XVIIth as the Imperial Heralds. To their brother Legions and the people of the new-born Imperium, they were the Iconoclasts.
 
-### The Fall of Orioc
+### 1.3. The Fall of Orioc
 
 The battle honours of the XVII Legion reflected its successive ideological transformations: its victories were not simply demonstrations of military strength, but assertions of the superiority of its beliefs. In its earliest years, those beliefs were inseparable from the Imperial Truth. Orioc, a city-state buried within a hollowed mountain in the frozen southern reaches of Ancient Terra, had survived the Age of Strife for millennia. Hundreds of thousands inhabited its geothermally heated caverns, sustained by workshops and algae lakes. Its people believed themselves uniquely protected by the spirits of life and death, whose influence they perceived in natural phenomena, dreams and the fortunes of humanity. Among their innumerable deities were Ishantel, the Speaker of Night; Zoruz, the Beast-headed Spirit of Starlight; and Calibbadra, the Faceless Messenger of Fate. Their temples and jewelled idols filled the subterranean city.
 
@@ -119,7 +32,7 @@ As the Emperor conquered Terra, Orioc remained confident that its faith would pr
 
 The Circle of Ashes descended upon the last inhabitants after seismic charges shattered the mountain’s crown. None were spared. The XVII Legion then overloaded the geothermal installations beneath Orioc, flooding the caverns with lava and destroying the city and its idols. Ash and steam spread across the southern hemisphere, and black rain fell even in the far north. Orioc’s annihilation was intended as a warning to Terra and the wider galaxy: reliance upon false gods would lead only to destruction. The campaign exemplified the Imperial Heralds’ uncompromising enforcement of the very secular doctrine that their successors would ultimately betray.
 
-### Rediscovery of Lorgar Aurelian
+### 1.4. Rediscovery of Lorgar Aurelian
 When the infant Lorgar fell from the sky of Colchis, his Legion had yet to be born on Terra, and the faith of Colchis was held in the hand of a priesthood called the Covenant. Raised amongst the priesthood, Lorgar would grow to become one of the Covenant. In time he turned on those who had raised him, leading a crusade to destroy them in the name not of the old gods, but of one god, a god of gold and light who spoke to him from his dreams. When the Emperor reached Colchis, and descended with Magnus the Red at his side, there could be no doubt in Lorgar’s mind that he knelt before his god. Beside him a planet knelt and believed the same.  
 
 That Lorgar believed the Emperor a god is beyond doubt, and it is likely that he held this belief before he met the object of his devotion, and maintained it even after becoming a lord of a Legion charged with purging idolatry and superstition. In those first years he hid his conviction, never stating it openly but also never disavowing it. In all the records of his words in that time, of which there are many, there is endless praise for the Emperor’s vision and for the course he charted for Mankind, but not one word denouncing the specific belief that the Emperor was divine. The worship of idols, the practices of mystics, and the falseness of countless gods; all were condemned without measure, but on the nature of his lord and father, Lorgar remained silent.  
@@ -144,7 +57,7 @@ Following this humiliation, Lorgar dramatically accelerated the Word Bearers' co
 
 In retrospect, this sudden obedience concealed the earliest preparations for the Legion's betrayal. What appeared to be renewed loyalty was the beginning of a transformation that would ultimately make the Word Bearers central architects of the Horus Heresy.
 
-### Great Crusade
+### 1.5. Great Crusade
 As worlds and systems fell to the Word Bearers, they were brought to believe in the Emperor as a god. While other Legions left conquests like bloody footprints on the stars, the Word Bearers lingered. Amidst the devastation they raised temples. Chaplains and vassal preachers would go amongst the conquered to speak of the god who now reigned over them. The foundations of new cities were sunk in the embers of the old. The worlds they re-founded grew and prospered. Their people were utterly loyal to the Imperium and the Emperor; they were compliant, but they were alone in an unholy land. Though they did not see it, their piety was doomed from the moment the Word Bearers brought them to it.  
 
 The rumours came first: whispers passed between forces who had fought alongside the Word Bearers. Talk began to circulate of the ritualistic practices of the XVIIth, of the fervour of their zeal and devotion to the Great Crusade. Some even went as far as to wonder if the Iconoclasts of old had not succumbed to the practices they persecuted.  
@@ -153,7 +66,7 @@ In the last it was not talk of belief that brought the Word Bearers’ wrongs to
 
 Once the truth was revealed, it was only a matter of time before the Emperor would be moved to censure the Word Bearers. The links of cause and effect are poorly recorded, but it seems that the Emperor waited for some time after the initial reports reached his court. That he sent missions to assay many more worlds conquered by the Word Bearers is known. We can only speculate as to why: perhaps he did not want to believe it of his son, perhaps he wanted to be sure, perhaps he was simply gathering information before acting. Some sources indicate that the Emperor confronted Lorgar during this time, that he even told him that if he persisted he would have to suffer the consequences. We cannot know now if this is true, too much has been forgotten, and too much more must never be remembered. What we do know is that, at last, the Emperor acted. The Emperor rose from his endeavours and called another of his sons to his side. Roboute Guilliman, Primarch of the XIIIth Legion had a reputation for careful leadership and unbending honesty. They were the Word Bearers’ mirror and shadow, alike in so many ways and different in so many others: a living example of what the Word Bearers could be. Perhaps that was the message carried by the choice of the Ultramarines; that there was hope beyond the shame that must come. Whatever the subtleties of the message of censure, it would, however, be delivered in a manner that could leave no doubt as to its meaning.
 
-### The Melkeji Salvation
+### 1.6. The Melkeji Salvation
 
 Located near the trailing edge of the galactic rim, Melkeji had preserved much of the technological wealth of humanity’s Golden Age. Orbital docks, advanced cities, gene-grafts and biological cleansing technologies supported a civilisation whose inhabitants could live for centuries. Yet the world was ruled by an unnamed parasitic xenos species, described outside its hosts as resembling clouds of fragmented black crystal. Unable to survive without sentient biological hosts, the creatures governed through a human ruling caste known as the Ascended. Their hosts survived little more than a year before dying, whereupon replacements were randomly selected from the population. The chosen were indulged until possession, and the practice had become a sacred institution. So deeply ingrained was this devotion that the population resisted the Imperial forces sent to liberate it.
 
@@ -161,7 +74,7 @@ Grand Marshal Kulth’s small Expeditionary Fleet established first contact but 
 
 Five thousand Word Bearers and 100,000 auxiliaries descended upon Melkeji in a single deployment, but even this force encountered determined resistance, and several million died within the first hour. Lorgar then turned his attention to the remaining orbital cities. His boarding companies fought their way to the cities’ reactors while the Ascended continued broadcasting appeals for resistance. Their voices were extinguished in succession as the cities were destroyed. The spectacle shattered the population’s confidence in its rulers, demonstrating that the supposedly eternal Ascended were powerless before the Imperium. Most surrendered immediately and the remainder followed within days. A decade later, Melkeji was devoted to the God-Emperor; half a century later, half a million of its inhabitants marched into Ultramar invoking alien gods. The campaign thus became a striking example of the Legion’s capacity to destroy one faith and replace it with another.
 
-### The Pyre of Corrinos
+### 1.7. The Pyre of Corrinos
 
 The destruction of Corrinos was originally celebrated as evidence of the Word Bearers’ renewed effectiveness following their censure. The system contained three inhabited worlds near important Warp routes connecting Sol to the Eastern Fringe. Following the opening of a previously unstable route, an Imperial scout fleet reported that all three populations appeared receptive to peaceful reunification. Their industrial and technological resources made Corrinos a valuable potential staging point for expansion into the eastern galaxy. A small Ultramarines force was sent to incorporate the system into Ultramar, but a sudden Warp storm delayed it for several months. On arrival, the Ultramarines discovered three devastated worlds and a lone Imperial vessel overseeing salvage operations.
 
@@ -169,23 +82,23 @@ According to the official account entered into the War Council’s archives, the
 
 Only after the outbreak of the Horus Heresy did the significance of Corrinos invite renewed scrutiny. Its position could have made it an important mustering ground for forces advancing from Ultramar towards the systems surrounding Terra. By destroying the system, the Word Bearers had denied the Imperium that strategic asset while appearing to act in its defence. The original narrative of treachery and psychic corruption is consequently treated with suspicion in surviving accounts, although the actual motives behind the operation and the truth of the alleged ambush remain unproven.
 
-### Heresy start
+### 1.8. Heresy start
 Sor Talgron located in Solar System with 4 companies, guarding Terra and playing loyalist's role
 
-### Istvaan V
+### 1.9. Istvaan V
 ..Amid the ranks of the Word Bearers, a crimson-armoured vanguard devolved into terrifying, nightmare creatures tearing through the Loyalists, the taint of the Warp upon them..  
 
 ..A granite grey horde of Legionaries, followed in their wake and heedless of casualties inflicted by Loyalists, their shining Primarch, Lorgar, at their head, they crashed through dropships and overran the Raven Guard dropsite like a destroying tide. It was here, where Corax, driven to despair and madness by what had befallen his legion, found Lorgar Aurelian. After savage exchange of blows too fast for mortal eye to see, Lorgar fell bleeding on the black sands. It was only by unlikely intervention of Konrad Curze, Primarch of the Night Lords, that Lorgar survived and half-crazed Corax was driven off.
 
 - Word Bearers participated in the betrayal that nearly destroyed the loyalist Legions at Isstvan V.
 
-### Early Heresy — Cult Networks and Manachean Conspiracies
+### 1.10. Early Heresy — Cult Networks and Manachean Conspiracies
 
 - Secret societies influenced by Word Bearers and Sons of Horus participated in Horus' infiltration of the Manachean Commonwealth and Port Maw. Networks established by Erebus and the Davinites spread Chaos worship through Imperial territories.
 
-### Battle of Calth [007.M31]
+### 1.11. Battle of Calth [007.M31]
 
-#### The Shadow War before Calth
+#### 1.11.1. The Shadow War before Calth
 
 Ultramar, ruled by Roboute Guilliman and defended by the XIIIth Legion, was one of the Imperium’s greatest military and industrial strongholds. Comprising over 500 worlds, it possessed enormous manufacturing capacity, hundreds of Imperial Army regiments, and one of the largest Space Marine Legions.
 
@@ -199,7 +112,7 @@ Guilliman gathered his scattered forces at Saturn before departing for Calth, mo
 
 The Word Bearers arrived at Calth only after most Ultramarines had assembled, having participated in the atrocities at Isstvan. The stage was now set for one of the most devastating betrayals of the Horus Heresy.
 
-#### Battle for Calth Near-Space
+#### 1.11.2. Battle for Calth Near-Space
 
 The Battle of Calth began with the mysterious capture of the Campanile, an ageing Imperial fleet auxiliary vessel, in the outer reaches of the Veridia System. Its entire crew disappeared or was killed, and the ship fell under the control of an unknown Warp-related force, possibly as part of a ritual orchestrated by Lorgar.
 
@@ -267,7 +180,7 @@ The conversation ended in a horrifying supernatural attack. Lorgar's hololithic 
 
 With Guilliman apparently lost and the bridge of the Macragge's Honour devastated, the Ultramarines suffered another catastrophic blow to their command structure.
 
-#### Betrayal on Calth
+#### 1.11.3. Betrayal on Calth
 
 The massacre on Calth's surface was a carefully orchestrated genocide, planned years before the Word Bearers' arrival. Rather than a spontaneous act of revenge, the attack formed part of a deliberate campaign serving the Legion's increasingly sinister objectives.
 
@@ -333,7 +246,7 @@ During the later Scouring, the Unmarked were frequently assigned separate operat
 
 Many were among the first formations separated during the Second Founding, preserving traditions and attitudes closer to those of the Ultramarines before the Horus Heresy.
 
-#### Battle for the Macragge's Honour
+#### 1.11.4. Battle for the Macragge's Honour
 
 The daemonic explosion aboard the Macragge's Honour tore open its bridge and hurled Roboute Guilliman into the void. The Primarch was caught in the creature's writhing remains as he was violently expelled through the breached hull.
 
@@ -403,7 +316,7 @@ Guilliman's return transformed the Ultramarines' morale. His warriors eventually
 
 For the first time since the betrayal began, the XIIIth Legion had reason to believe it could survive the Battle of Calth.
 
-#### Ashes of Calth
+#### 1.11.5. Ashes of Calth
 
 Despite suffering devastating losses, the Ultramarines began organising a coordinated resistance across Calth. The Word Bearers controlled orbital space, most strategic objectives, and the major cities, but their obsession with ritual slaughter and seemingly pointless destruction gave the XIIIth Legion valuable opportunities to regroup.
 
@@ -433,7 +346,7 @@ The Flayed Hand then deployed 200 fresh Cataphractii Terminators against the exh
 
 The defenders were ultimately annihilated. By dawn, only their corpses remained, mounted on the manufactoria walls as gruesome trophies by the victorious Word Bearers.
 
-#### Battle of Ithraca
+#### 1.11.6. Battle of Ithraca
 
 The Battle of Ithraca was one of the most devastating engagements of the Battle of Calth, foreshadowing the supernatural horrors that would engulf the Imperium during the Horus Heresy.
 
@@ -587,7 +500,7 @@ Every remaining Titan of Legio Praesagius was lost at Ithraca. Their sacrifice n
 
 The Battle of Ithraca ended in a catastrophic Loyalist defeat, but the True Messengers' final resistance preserved thousands of warriors who would carry the memory of their sacrifice into the wider Horus Heresy.
 
-#### Calth — Epilogue
+#### 1.11.7. Calth — Epilogue
 
 By the twentieth hour of the Battle of Calth, the Ultramarines faced near-annihilation, yet continued fighting both in orbit and on the surface. Guilliman, First Chapter Master Marius Gage, and Captain Remus Ventanus emerged as key figures in organising the Legion's recovery.
 
@@ -623,7 +536,7 @@ Before departing, Guilliman swore to return and liberate Calth, recognising that
 
 The Ultramarines had survived the attempt to annihilate them, but the Shadow Crusade against Ultramar had only begun.
 
-### Shadow Crusade
+### 1.12. Shadow Crusade
 
 - Horus sent Lorgar and Angron to fight Guilliman's Ultramarines. The Shadow Crusade devastated numerous worlds; Lorgar's sacrifices and pact with Warp powers created the Ruinstorm and disrupted Warp travel and communications.
 - The Word Bearers increasingly embraced daemonic entities amid the spread of Chaos worship.
@@ -676,21 +589,260 @@ These massacres also served a darker purpose: the suffering of Ultramar's popula
 
 The assault on Calth would open the Shadow Crusade, combining Horus' strategic objective of neutralising the XIIIth Legion with Lorgar's desire for revenge over the humiliation of Monarchia.
 
-### Fragmented Legion Operations [007–010.M31]
+### 1.13. Fragmented Legion Operations [007–010.M31]
 
 The Word Bearers concentrated on the Shadow Crusade until their defeat in late 008.M31. Smaller detachments supported other Traitor Legions, frequently led by Chaplains or Diabolists who provided occult expertise and helped hunt surviving Loyalist formations.
 
 Word Bearers detachments joined other Traitor Legions after the Shadow Crusade, often under Chaplains or Diabolists. Their occult practices included attempts to weaponise and accelerate implantation of Legionary recruits on Bodt.
 
-## Names
+### 1.14. Historical context and the wider war
+
+#### 1.14.1. The Age of Darkness — Dispersed Legions and Blackshields
+
+By 007.M31, Horus had largely neutralised the major Loyalist Legions. The Imperial Fists under Rogal Dorn were defending Terra, the Ultramarines had suffered catastrophic losses at Calth, and the Blood Angels, White Scars, and Dark Angels were scattered or isolated. Lorgar's Ruinstorm made communication and reinforcement between distant Legion forces almost impossible.
+
+At Nagathar, Imperial Fists and Dark Angels defended the population against Word Bearers, preventing the sacrifice of approximately one million civilians in an occult ritual.
+
+#### 1.14.2. Dispersed Legion Forces [007–010.M31]
+
+Between 007.M31 and 010.M31, the Ruinstorm fragmented the Legiones Astartes across the galaxy. Although most Legions continued fighting under their Primarchs, countless detached formations lost contact with their commanders and were forced to operate independently, sometimes without knowing which side their Legion had joined.
+
+The World Eaters fought alongside the Word Bearers in the Shadow Crusade, while maintaining recruitment worlds such as Bodt. These centres rapidly produced new Legionaries known as Inductii. Loyalist Shattered Legion forces raided these facilities, provoking a prolonged shadow war against World Eaters hunter-killer formations.
+
+The Ultramarines spent much of 007–008.M31 defending Ultramar against Angron and Lorgar. However, detached XIIIth Legion forces remained stationed on distant worlds such as Molech or accompanied Rogue Trader expeditionary fleets. Some operated independently until contact with Guilliman could be restored.
+
+Together, these campaigns reveal a galaxy-wide war fought by fragmented Legions, where many Space Marines operated far beyond their Primarchs' immediate control, pursuing independent campaigns of survival, vengeance, and destruction.
+
+#### 1.14.3. Chronology of the Great Betrayal and Age of Darkness
+
+007.M31: The Calth Conjunction. The Word Bearers betrayed the Ultramarines during their supposed joint muster against the Orks. Their true objective was a ritual involving the Veridia star, creating the Ruinstorm, which divided the galaxy and severely disrupted Warp travel and communication.
+
+007–008.M31: The Shadow Crusade. Lorgar and Angron invaded Ultramar, devastating the Five Hundred Worlds and attempting to destroy Guilliman's power base while drawing Loyalist forces away from Terra.
+
+007–017.M31: The Underworld War. The surviving Ultramarines and Word Bearers continued fighting beneath Calth's devastated surface. The subterranean conflict lasted ten years, ending with the elimination of the remaining Traitors.
+
+#### 1.14.4. The Shattered Legions
+
+The Shattered Legions emerged from the Isstvan V Dropsite Massacre, where the Iron Hands, Salamanders, and Raven Guard were nearly annihilated by the betrayal of the Word Bearers, Night Lords, Iron Warriors, and Alpha Legion. Survivors escaped aboard scattered warships, often forming mixed groups of warriors from all three Legions. Some attempted to return to their home worlds, while others remained together, united by their shared losses and determination to fight Horus.
+
+#### 1.14.5. Strategic Situation after the Dropsite Massacre [006–007.M31]
+
+The Word Bearers and World Eaters were assigned one of Horus' most important objectives: the destruction of Ultramar. Their devastating campaigns across the eastern Imperium were intended to eliminate Roboute Guilliman's realm, one of the strongest remaining centres of Loyalist resistance.
+
+#### 1.14.6. The Imperium and the Warp
+
+The collapse of Imperial authority encouraged further catastrophes. Refugee fleets brought together followers of previously isolated religious cults, sometimes combining fragments of ancient rituals into dangerous new practices. The collective terror of entire populations resonated within the Warp, contributing to widespread Daemonic incursions. Cultists and rebels rose against Imperial governors, while long-suppressed xenos powers seized the opportunity to reclaim territory. Among the threats that resurfaced were the Unspeakable King and the horrors associated with Du'Maash. Quarantined alien civilisations discovered that their Imperial blockades had disappeared, while other hostile species expanded into abandoned Imperial territories. With surviving records fragmentary, later historians could not always distinguish genuine Daemonic attacks from the depredations of newly resurgent xenos.
+
+The Imperium's defenders were overwhelmed by the scale of the catastrophe. Following Isstvan, Calth, Signus, and other devastating engagements, the Legiones Astartes had been divided and scattered across the galaxy. Surviving Loyalist formations conducted guerrilla campaigns against the Traitors but could rarely halt their advance. The Imperial Army was similarly fractured, its forces either fighting one another or responding to countless desperate requests for reinforcement. Planetary garrisons struggled to contain refugee movements, while mistrust between neighbouring systems increasingly replaced cooperation.
+
+Such incidents progressively weakened the boundaries between reality and the Warp. Repeated Daemonic manifestations and the activation of forbidden technoarcana created new breaches across the galaxy, allowing the Ruinstorm to expand and increasingly manifest under its own power. Each confrontation with the supernatural, whether intended to contain or exploit it, risked strengthening the very forces threatening the Imperium.
+
+The Traitor Primarchs held sharply differing attitudes toward their new supernatural allies. Perturabo regarded the Warp with relative indifference, while Mortarion and Angron openly despised its entities. Fulgrim, by contrast, embraced the Warp's intoxicating and all-consuming power. Yet it was Lorgar Aurelian whose relationship with the Immaterium proved most significant to the spiritual foundations of Horus' rebellion.
+
+According to his testimony, Alpha Legion operatives infiltrated Warrior Lodges within several Traitor Legions, particularly those influenced by the Word Bearers and Sons of Horus. Their objective was to gather intelligence about Daemonic summoning, binding, possession, ritual symbols, and the extraction of supernatural power through sacrifice. Some agents experimented directly with these practices, although many died or disappeared. Unlike the Word Bearers, however, the Alpha Legion regarded the Warp primarily as a weapon and source of intelligence rather than an object of worship. Even after learning of the Chaos Gods, most apparently continued approaching supernatural forces through calculation and experimentation, accepting the risks as part of their clandestine operations.
+
+Following the catastrophic Battle of Calth, Roboute Guilliman recognised that the Ultramarines were dangerously unprepared for the supernatural weapons employed by the Word Bearers. Although he had previously obeyed the Emperor's restrictions on psychic warfare, the devastation demonstrated that conventional military doctrine alone could not counter the growing Daemonic threat.
+
+Drawing upon captured Word Bearers, their knowledge of forbidden rituals, and the experience gained during Calth, the taskforce conducted systematic investigations into Daemonic phenomena. This represented a deliberate departure from the Edict of Nikaea, with Guilliman prioritising the survival of his Legion over continued obedience to restrictions that had left his warriors vulnerable.
+
+Together, these developments reveal three fundamentally different responses to the Warp during the Heresy: Lorgar sought spiritual union with its powers, Horus and the Alpha Legion attempted to exploit them as instruments of war, while Guilliman reluctantly studied them to defend humanity against their influence.
+
+Most troubling was the fear that the future rulers of Terra would suppress the lessons of the Heresy, concealing uncomfortable truths and perpetuating the ignorance that had contributed to the Imperium's downfall. Even the surviving chroniclers, armed with knowledge of the Emperor's mistakes and the true nature of Chaos, could no longer be certain that humanity possessed the means to escape its fate.
+
+The Emperor's dream of an enlightened and united humanity had died, leaving an Imperium that might survive for millennia but would never truly recover what it had lost.
+
+## 2. Legion Structure
+
+By the time the Word Bearers arrived at Calth, they had undergone a profound transformation. Their traditional grey armour had been replaced by blood-red heraldry and obscure insignia, reflecting their abandonment of the ideals of the old Imperial Heralds.
+
+The force sent to Calth contained approximately 50,000 Word Bearers, deliberately reorganised into false Chapters to convince Guilliman that the entire XVIIth Legion was present. In reality, these formations were little more than reinforced companies, carefully positioned by Erebus and Kor Phaeron to conceal their true numbers.
+
+Hidden among these formations were Gal Vorbak, imperfect copies of Lorgar's original possessed warriors. Their presence was disguised by the Legion's unfamiliar new heraldry.
+
+Lorgar had deliberately selected warriors he considered unreliable, insufficiently devoted to his new beliefs, or dangerously consumed by hatred. Calth would serve as a test of their loyalty, with death itself considered an acceptable outcome.
+
+Despite the elaborate preparations, Lorgar apparently had little confidence in the assault's success. The warriors sent to Calth were effectively expendable, while the Primarch reserved other elements of his Legion for his wider plans.
+
+The Word Bearers' defeat at Calth therefore exposed a fundamental weakness within the Traitor Legion: its obsession with fanaticism, hatred, and ritual sacrifice had begun to undermine its considerable military capabilities.
+
+The Flayed Hand was one of the largest Word Bearers formations deployed at Calth, numbering approximately 6,000–8,000 Legionaries. Unlike many of Lorgar's expendable warriors, its members were fanatically loyal to his new beliefs, although their mental stability had deteriorated. Nearly half were dispersed among other Word Bearers formations to reinforce their commitment to the betrayal.
+
+The Flayed Hand had enthusiastically embraced Chaos worship and occult rituals. Its warriors were implicated in atrocities at Isstvan V, and many volunteered for Erebus' experiments to create new Gal Vorbak, though the process produced inconsistent results.
+
+Once renowned for sophisticated, coordinated warfare, the Chapter had largely abandoned tactical discipline in favour of ritual slaughter. Its growing independence in occult matters may also have threatened the authority of Erebus and Kor Phaeron.
+
+Praetor Nur Asoktan commanded the Flayed Hand at Calth. Formerly an accomplished strategist, he now employed his abilities to construct elaborate traps designed to prolong his enemies' suffering.
+
+Before the betrayal, Asoktan secretly established roadblocks and fortifications throughout Dainhold's manufactoria, disguising them as routine training preparations. When the fighting began, these positions channelled retreating Ultramarines into industrial complexes from which escape was nearly impossible.
+
+Rather than exploiting their tactical advantage, the Flayed Hand prolonged the massacre, torturing trapped Ultramarines and performing rituals instead of pursuing broader strategic objectives.
+
+Their conduct illustrated a growing weakness within the Word Bearers: religious fanaticism and ritual cruelty increasingly took precedence over military effectiveness.
+
+The Word Bearers' use of false Chapters makes their exact deployment at Calth difficult to reconstruct, but several established formations were confirmed present, including the Chapters of the Tri-Fold Crown, the Inscribed, and the Twisting Rune.
+
+The Chapter of the Twisting Rune may have been deliberately formed from warriors who harboured intense hatred towards the Ultramarines. All three Chapters were deployed recklessly by their commanders, with little regard for their survival.
+
+The Chapter of the Graven Star retained its specialisation in boarding actions and gunship assaults, making it particularly valuable to Lorgar's attack plan.
+
+At Ithraca, the Chapter of the Unspeaking fought under Zardu Layak, the Crimson Apostle. His Ashen Circle Destroyer units were responsible for some of the worst civilian massacres during the battle's opening hours.
+
+Unlike many other Word Bearers formations, the Graven Star and Unspeaking Chapters largely withdrew from Calth before the battle ended. Both survived to participate in further atrocities during the Shadow Crusade.
+
+The Word Bearers followed much of the structure of the Legiones Astartes during their earliest incarnation. Warriors belonged to squads, squads to companies and companies to chapters. The rediscovery of their Primarch and the influx of recruits from Colchis did little to change the Legion’s basic structure, rather it added layers of organisation. This second layer of organisation was concerned, not with the makeup of units on the battlefield, but with the ideology of those units.  
+
+The Word Bearers employed all the squad configurations seen across other Legions, with a tendency towards keeping the size of all units high. While other Legions might be content with or even favour, units of only a handful of warriors, the Word Bearers would typically keep its line units at a much higher strength. Squads of twenty were common across all companies and chapters, and typically took a tactical configuration. These squads formed the core of the Legion and the keystone of its philosophy of war: the aggressive advance of warriors in force.  
+
+Squads in turn belonged to companies, usually a hundred strong though sometimes larger or smaller depending on their role’s nature. The Word Bearers had a tendency to dedicate companies to a particular battlefield role, designating companies as assault companies, line breaker companies, reconnaissance companies, and so on. These companies would often deploy in combination, again showing the Word Bearers’ favour for massed forces and sledgehammer actions.  
+
+Companies were grouped together into chapters of between 500 and 3,000 warriors. Each chapter bore a name and sigil based on the constellations of Colchis: The Serrated Sun, The Osseous Throne, The Crescent Moon, The Weeping Hand, The Coiled Lash, The Exalted Gate, The Twisting Rune, The Scold’s Bridle, The Night’s Chalice.  
+
+A number of unique formations in their ranks echo this tendency. As an example, the Chapter of the Broken Scythe consisted of armoured artillery, siege tanks and mounted flamer squads. Their role was to level cities and strongholds in a single attack and leave nothing but scorched rubble. Also of note are the Ashen Circle. Descending from the sky on jump packs, they were the destroyers of false gods, ashen angels sent to reduce libraries and shrines to cinders with flamer and, where a truly lasting destruction was required, phosphex.  
+
+### 2.1. Command Hierarchy
+A chapter master led each chapter, a captain each company and a sergeant each squad. It was common for a chapter master to designate one of the captains as ‘sub commander’ to act as his lieutenant. The second line of authority in the chapter was spiritual. The Chaplains, although nominally attached to companies and chapters, in reality were a brotherhood unto themselves. While each was a warrior, their concerns were not for the business of direct command, but for the strength of their brothers’ spirits, for the clarity of their purpose and the purity of their actions. Each Chaplain fitted into their own hierarchy, with ascending tiers of knowledge and respect. High Chaplains were the ruling circle of their kind, and at their centre was the First Chaplain. This blurring and fusion of the spiritual and military command was also present in Lorgar’s inner circle. This group comprised the Legion’s ruling council, and included both commanders and Chaplains. Even within this small group there were two who held more power and authority than any others. The names of Kor Phaeron and Erebus are now heavy with infamy, and one cannot help but wonder if the Imperium’s fate would not have been different if these two had not been Lorgar’s most trusted counselors.  
+
+The strength of the Word Bearers at the time of the Isstvan V Dropsite Massacre was thought to be approximately 140,000. It is now clear that this figure was a lie. Four decades earlier, when the Legion was rebuked at Khur, it was approximately 100,000 strong. That they had made a notable increase in recruitment was clear, but far from swelling their numbers by 40,000, the Word Bearers had grown to a far greater strength. Mass recruitment from every world they conquered, and the use of rapid gene-seed implantation and hypno-indoctrination meant that by some reports their numbers might even have rivalled those of the Ultramarines. Certainly the scale of their actions during the opening phases of the war, and the casualties they suffered, indicate that few others could have approached them in size.  
+
+### 2.2. Gal Vorbak
+The Gal Vorbak is a title that, over time, came to refer to any of the Word Bearers who were possessed by the powers of the Warp, but those who later bore the title were a lesser breed of abomination compared to the first of the Legion’s brethren who sealed their pact with darkness. The Gal Vorbak were the first of their kind; Space Marines and Daemons fused into a single being. The lords of the Left Hand believe that the Gal Vorbak formed from the survivors of the Word Bearers’ first pilgrimage into the Eye of Terror. What happened to those first few cannot be known, but those who returned had taken the power of Chaos into their bodies and souls. Capable of seeming unaltered, they were able to commune with the daemonic parasites that shared their existence. In battle they could shed their veil of seeming and become true monsters, fusions of armour, bone and muscle charged with supernatural power. Marked by their crimson armour they were a revered elite amongst the Word Bearers, walking embodiments of Lorgar’s true vision for his Legion.  
+
+After the Word Bearers revealed their true nature at Isstvan V, the crimson of the Gal Vorbak spread to the rest of the Legion in fits and starts, and new Gal Vorbak walked with them. These new creatures were weaker than those who first went into the Eye of Terror. Perhaps the flesh and souls they enslaved were of a lesser stock, or perhaps the powers of the Warp, having no need for kindness or to prove their worth as allies any longer, had not invested them with the power of their predecessors. Irrespective of their power or pedigree, there has been no greater defilement of the Emperor’s work in creating the Space Marines than these loathsome creatures.
+
+### 2.3. Military doctrine and tactics
+
+Observed Strategic Tendencies: Mass Assault, Policing Actions, Gnoetic Purgation, Suppression of Ideological Revolts  
+
+Domains: Colchis, Melkeji, Ipisia, Golkoron, garrison oversight and tithing rights on fifty-three other worlds.
+
+#### 2.3.1. The Primordial Truth and the Warrior Lodges
+
+Decades before the Heresy, Lorgar had already begun questioning the Emperor's denial of divinity. Following his humiliation at Monarchia, where the Emperor condemned the Word Bearers' religious devotion, Lorgar embarked upon a pilgrimage into the galaxy's darkest regions. Guided by his desire to prove that gods genuinely existed, he eventually encountered the powers that would become central to his doctrine of the Primordial Truth. His correspondence with Kor Phaeron and the teachings preserved in the Book of Lorgar suggest that this revelation was the culmination of a deliberate search. Unlike his brothers, who often encountered the Warp through circumstance or military necessity, Lorgar actively pursued its mysteries and ultimately embraced the entities the Emperor had forbidden humanity to worship.
+
+##### 2.3.1.1. Lorgar and the Primordial Truth
+
+Following his discovery of the entities inhabiting the Warp, Lorgar Aurelian underwent a profound psychological and spiritual transformation. Later revisions of the Book of Lorgar, some written in blood rather than ink, adopted increasingly disturbing ritualistic language, while Kor Phaeron's correspondence began openly discussing supernatural powers in terms of religious worship. Rather than merely proving the Emperor's Imperial Truth false, Lorgar became a devoted prophet of the Chaos Gods. By the Horus Heresy, his ultimate ambition was the union of humanity and the Primordial Annihilator, creating a symbiotic relationship between mankind and the powers of the Warp. He pursued this vision methodically, spreading the religious traditions of Colchis throughout his Legion before establishing selective alliances with Warp entities sympathetic to his objectives.
+
+Horus learned much of the Warp's deeper mysteries through Lorgar, but their ambitions differed fundamentally. Where Lorgar envisioned spiritual transformation and worship, Horus regarded Daemons as strategic resources to exploit in his campaign for galactic domination. He sought neither religious enlightenment nor a replacement for the Imperial Truth, but absolute political and military power. In his calculations, sacrificing warriors, worlds, and entire populations in exchange for Daemonic assistance appeared profitable. Horus believed that victory would allow him to renegotiate any obligations owed to the Warp, failing to understand the true cost of these bargains. Lorgar attempted to warn him against excessive arrogance and reckless exploitation of supernatural powers, but Horus increasingly dismissed his brother's advice, creating a growing philosophical rift between them.
+
+###### 2.3.1.1.1. The Warrior Lodges
+
+The Warrior Lodges, secret fraternities established within numerous Space Marine Legions, were believed to have been promoted extensively by the Word Bearers during the Great Crusade. Although outwardly intended to strengthen brotherhood between Legionaries, they provided Horus with an effective mechanism for identifying, influencing, and recruiting warriors loyal to his cause. As the Heresy approached, these societies also became channels through which the Word Bearers introduced Traitor Legionaries to the mysteries of the Warp, preparing them for cooperation with the Ruinous Powers.
+
+### 2.4. Great Crusade and early Heresy wargear
+
+Equipment reference for the Legiones Astartes during this period.
+
+#### 2.4.1. Ranged Weapons
+
+Archaeotech Pistol — Rare sidearms surviving from Old Night, prized for exceptional firepower and craftsmanship. Designs range from micro-atomic projectile weapons to exotic energy pistols drawing power from a planetary magnetosphere. Usually entrusted to Imperial agents and senior Legion warriors.
+
+Combi-bolter — Two standard bolters coupled to fire together. Developed for the Terminator armour project, this bulky but effective prototype became increasingly widespread by the Heresy.
+
+Conversion Beam Weapons — Ancient energy weapons that induce subatomic implosion, increasing in power with distance until the beam becomes unstable. Their complexity, calibration and reactor demands restrict them chiefly to siege and starship-breaching specialists such as Techmarines and Mechanicum Destructors. Heavy versions can equip suitably powered vehicles, including Contemptor Dreadnoughts.
+
+Graviton Weapons — Poorly understood relics that manipulate gravity to incapacitate enemies and damage machinery. Especially useful aboard starships or in zero gravity, where avoiding secondary explosions is valuable. Powerful settings can injure even armoured targets. Graviton guns and cannons are variants of this family.
+
+Grenade Harness — An auxiliary fragmentation weapon mounted on Terminator armour, intended to disrupt enemies as the wearer charges into close combat.
+
+Needle Pistol — A silent, sophisticated assassin’s sidearm favoured by the Terran Courts before Unification. The finest examples combine a subtle laser strike with a venomous projectile, allowing them to threaten exceptionally resilient targets.
+
+Phosphex Bombs & Medusa Shells — A rare, corrosive incendiary substance that produces a white-green, movement-seeking flame in contact with air. It attacks flesh and metal, is notoriously difficult to extinguish and leaves severe contamination. Issued as bombs and heavy artillery shells, phosphex remained a weapon of last resort.
+
+Plasma Weaponry (Crusade Era) — The early Imperium possessed more sophisticated plasma technology than later ages, although it remained hazardous. Rare variants included the Plasma Blaster, Phased-Plasma Fusil and Executioner Cannon, all destined to become virtually unknown in later millennia.
+
+Rad Grenades & Rad Missiles — Specialised radiological weapons, normally reserved for dangerous xenoforms. Their radiation and contamination weaken survivors as well as killing outright. Rad missiles originated in the gene-war anarchy of Old Night.
+
+Breacher Charge — A powerful, cumbersome siege explosive used at close quarters to destroy armoured emplacements, fortifications and barricades.
+
+Reaper Autocannon — A compact, rapid-firing support weapon developed for Tactical Dreadnought Armour. Its substantial recoil requires the stabilising mass and strength of a Terminator suit.
+
+Rotor Cannon — A motor-driven, multi-barrelled stub weapon favoured by the Imperial Army and adopted by some Legions. Its projectiles are less powerful than bolts, but its immense volume of fire suits lightly armoured hordes and fleshy xenoforms. The prototype assault cannon represents a more powerful development of this principle.
+
+Shroud Bombs — Canisters that generate dense grey smoke and electromagnetic interference, concealing troops from both visual observation and electronic sensors.
+
+Volkite Weapons — Powerful heat-ray weapons dating to the Age of Strife. They burn organic matter with violent secondary effects and deliver exceptional lethality for their size. Difficult production and the Crusade’s growing demands led to their replacement by the more practical Terran bolter; by the Heresy, volkites were largely confined to specialised units. Variants include the Serpenta, Charger, Caliver and Culverin.
+
+#### 2.4.2. Special-Issue Bolter Munitions
+
+Tempest Bolt Shells — Fragmentation ammunition that showers targets with shrapnel at the expense of effective range.
+
+Kraken Bolt Shells — Enhanced adamantine-core ammunition with superior penetration and range, used by Seeker squads. Its production cost prevents general issue.
+
+Scorpius Bolt Shells — Rare, individually crafted munitions employing a guided penetrator with a destructive thermal effect against armour. Temperamental and manually loaded, they are produced by Legion Techmarines.
+
+#### 2.4.3. Close Combat Weapons
+
+Charnabal Sabre — An elegant weapon descended from Terran duelling societies and assassin cults of the Age of Strife. Its intricate forged blade rewards speed and dexterity rather than brute force. Favoured by some Legion officers over power weapons, while others regard it as decadent.
+
+Combat Blades — A broad category of melee weapons reflecting each Legion’s traditions, ranging from chain-bayonets to adamantine gladii and heavy Thule-alloy battle-axes.
+
+Digital Lasers — Miniaturised xenos weapons concealed in rings, gauntlets, sword hilts or helmets. Their extremely short range makes them especially suited to surprise strikes during close combat.
+
+Lascutter — An unwieldy industrial cutting tool designed for armoured bulkheads and stubborn ores. Its concentrated laser arc makes it a potent improvised weapon in siege warfare.
+
+Paragon Blade — A rare category of exceptionally lethal mastercrafted weapons or ancient relics, often finely balanced two-handed power weapons, but sometimes exotic chain weapons or mysterious sickle swords from death worlds near the Halo Stars.
+
+Servo-arm — A heavy industrial manipulator often linked directly to the nervous system of a Techmarine or Magos Adept. Primarily a repair and maintenance tool, it can also deliver crushing blows in melee.
+
+#### 2.4.4. Armour & Battlefield Equipment
+
+Artificer Armour — Superior power armour fashioned by Mechanicum master craftsmen. Often decorated with intricate markings, it may incorporate archaic designs and exceptional protective technologies.
+
+Augury Scanner — A sensor used to detect hidden or approaching enemies, including the electro-gravitic disturbances that precede teleportation.
+
+Cameleoline — A refractive material that blends with surrounding colours. Woven into cloaks or applied to armour, it aids concealment and covert operations.
+
+Cognis-signum — An integrated array of sensors, cogitators, communications and telemetry that allows a warrior to process and coordinate battlefield information with remarkable speed.
+
+Combat Shields & Boarding Shields — Personal defensive field generators housed in wrist-mounted bucklers or larger shields. Boarding shields are especially suited to Breacher squads fighting in confined starship corridors or sieges; both offer less protection than the emerging prototype storm shield.
+
+Legion Vexilla & Standard — Battlefield banners and icons that embody the identity, traditions and achievements of squads, Companies and Chapters. They act as rallying points and symbols of Legion honour.
+
+Narthecium — Specialised medical and alchemical equipment carried by Legion Apothecaries to sustain wounded battle-brothers during combat.
+
+Nuncio-vox — A communications and targeting beacon usually integrated into a modified power armour backpack. It links dispersed forces with nearby troops and orbiting vessels, assisting reinforcement and fire-support coordination.
+
+Power Armour — The signature armour of the Legiones Astartes, combining composite plating, an electro-fibre musculature, internal power systems, sensors and environmental seals. Descended from Unification-era technology and refined with Mechanicum expertise, it included the widespread Crusade and Maximus patterns; Iron armour was particularly favoured for siege and close assault.
+
+Refractor Fields & Iron Halos — Rare personal field generators that deflect physical and energy impacts. Their power demands and mobility requirements limit their protection. Usually incorporated into armour or amulets and awarded to officers and honoured champions.
+
+Cyber-familiar — A semi-autonomous servant such as a servo-skull, mek-spider or lesser haemonculite, linked to its operator’s neural control. It extends the senses and capabilities of Techmarines and Mechanicum adepts.
+
+Terminator Armour (Tactical Dreadnought Armour) — Developed for heavy assault and space-hulk combat, drawing partly on the shielded industrial suits of Mechanicum Solar Adepts. Its powerful exoskeleton and internal energy supply provide remarkable protection at the cost of bulk. Indomitus, Tartaros and Saturnine patterns were developed during the late Great Crusade and were largely comparable in function.
+
+Cataphractii Terminator Armour — An early, exceptionally well-protected pattern with slab-like ceramite shoulder plates housing additional shield generators. The strain on its exoskeleton reduces mobility, contributing to its decline in some Legions by the Heresy.
+
+#### 2.4.5. Mobility & Heavy Weapon Support
+
+Legion Space Marine Bike — Used for reconnaissance, pursuit and shock assaults. Patterns include the ancient Iron Shadow and the Wyvern, originally developed on distant human worlds and strengthened and armoured for Astartes use.
+
+Legion Space Marine Jetbike — Rare, fast combat machines using compact grav-repeller motors manufactured at only a handful of Imperial sources.
+
+Suspensor Web — A sophisticated device that partially offsets the weight of a portable heavy weapon, allowing more mobile employment at the expense of effective range.
+
+## 3. Legion Heraldry and Colors
+
+Word Bearers officers known as Diabolists possessed the ability to manipulate Warp energies, summoning and seemingly controlling daemonic entities as weapons of war. Their existence was discovered by survivors of the Ultramarines 22nd Chapter during the fighting in the Thrascian Highlands. Evidence recovered from fallen Legionaries revealed an unidentified Word Bearers officer directing supernatural manifestations. Similar Diabolists were secretly embedded throughout the Word Bearers formations at Calth. Their occult rituals appear to have contributed to the unnatural transformations and seemingly irrational tactical decisions observed among Traitor forces. Following the Battle of Calth, Guilliman ordered Diabolists to be treated as priority targets, recognising their dangerous ability to manipulate the Warp and influence the battlefield.
+
+## 4. Legion Warriors
+
+Legionary Shadiru was a newly recruited Word Bearer from Colchis, inducted shortly before the Isstvan rebellion. His first combat experience was against fellow Space Marines, making him part of a new generation that knew only the fratricidal warfare of the Horus Heresy. Unlike veterans of the Great Crusade, Shadiru's generation had little attachment to its ideals. These warriors developed a ruthless attitude towards the civil war, and similar recruits became increasingly common in both Loyalist and Traitor Legions. Shadiru wore Mk III Iron Armour, whose reinforced frontal protection proved particularly effective against bolter fire during battles between Space Marines. His armour was covered in carefully inscribed Colchisian runes, possibly drawn from the heretical writings of Lorgar or Erebus. His boarding shield bore the emblem of the Flayed Hand Chapter and several trophy skulls, potentially taken from Loyalist Space Marines killed during the rebellion.
+
+Iconoclast Vaber was one of the few surviving Terran-born Word Bearers, serving in the Ashen Circle during the Battle of Ithraca. Vaber and his coterie deliberately massacred fleeing civilians and destroyed Imperial symbols, often ignoring more strategically valuable military targets. His ultimate fate, like that of most Word Bearers fighting at Ithraca, remains unknown. The Ashen Circle predated Lorgar's reunion with the XVIIth Legion and originally possessed its own distinctive heraldry. However, much of this heritage had been replaced by Colchisian symbols and the trappings of Lorgar's new faith. Vaber retained elements of the formation's older identity, including dark gunmetal-grey armour and a modified Destroyer insignia on his belt. He wore a Word Bearers-specific variant of power armour, reflecting the Ashen Circle's distinctive traditions despite the Legion's transformation.
+
+Legionary Cinapher was one of thousands of Word Bearers who fought at Calth under false Chapter insignia, helping conceal the true strength and deployment of the XVIIth Legion. Cinapher wore Cataphractii Terminator armour bearing the insignia of the Chapter of the Osseus Throne. His actual identity was established only after the battle through three hooded skulls on his chestplate, an honour earned during the pacification of Corphyra. The deception was intended to convince the Ultramarines that the entire Osseus Throne Chapter was present at Calth. In reality, elements of that Chapter were also fighting at Armatura. As many as 20,000 of the approximately 50,000 Word Bearers at Calth may have worn false heraldry, representing nearly every known Chapter of the Legion. This elaborate deception concealed the fact that most of the Word Bearers were attacking other worlds across Ultramar. By the time the XIIIth Legion recognised the ruse, the betrayal was already underway.
+
+Emblazoned on his left shoulder guard and overlaying the runic poetry was an open book sculpted from bronze, with its pages aflame. Each tongue of fire was hand-carved from red iron, welded with artful craft onto the book itself. In the right light, the metal pages seemed to flicker with iron flame.
+
+### 4.1. Names
+
 - Captain Nimur Ennat, Commander, 5th Heavy Assault Company, the Serrated Sun Chapter (Cataphractii Terminator)
 - Legionary Apis Merenkar, Nimarros Tactical Squad, 7th Assault Company, the Serrated Sun Chapter (MK4)
 - Legionary Grindis Vahn, Ameshdun Tactical Squad, 8th Tactical Company, the Sundered Tower Chapter (MK2, Grey)
 - Apothecary Ban Xisugal, Kigal Medicae Pact, 4th Drop Assault Company, the Osseous Throne Chapter
 
-## Character Candidates
-
-## Reading List
+## 5. Reading List
 
 UPDATE - Читать только эти
 - [x] 8. Battle for the Abyss

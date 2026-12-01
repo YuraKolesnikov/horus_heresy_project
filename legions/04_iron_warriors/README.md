@@ -1,73 +1,16 @@
 # Iron Warriors
 
-## Legion Structure
+## 1. Legion Chronicles
 
-Perturabo exercised absolute authority over the Iron Warriors, treating Terran and Olympian Legionaries equally as expendable instruments of war. Although the IVth Legion had long adhered rigidly to its original military doctrines, Perturabo introduced sweeping reforms that modernised its organisation and tactics without fundamentally changing its established character. His reforms combined Olympia’s sophisticated military traditions with the extensive knowledge he acquired while serving alongside the Emperor and studying on Terra. Drawing upon centuries of human military history, strategic theory, and his own extraordinary intellect, Perturabo rapidly developed a comprehensive new doctrine for the Legion. The result was a thoroughly reorganised Iron Warriors Legion, shaped by Perturabo’s precise planning and ruthless philosophy, retaining its traditional discipline and relentless determination while becoming an even more sophisticated instrument of warfare.
+### 1.1. Origins of the Legiones Astartes
 
-The Grand Battalion became the principal organisational unit of the Iron Warriors under Perturabo. Roughly equivalent to a standard Legion Chapter, it nominally comprised 1,000 Space Marines but possessed significantly greater organic support, including extensive armoured forces, artillery, and logistical resources. The Iron Warriors’ exceptionally high casualty rates required continuous recruitment and reinforcement, particularly to replace inexperienced Legionaries killed during their early years of service. Consequently, Grand Battalion strength fluctuated considerably, with severely depleted formations sometimes being absorbed into other units. Although 1,000 warriors remained the nominal standard, individual Grand Battalions could range from as few as 500 to as many as 4,000 Legionaries, reflecting the Legion’s relentless attritional warfare and flexible approach to maintaining operational strength.
+The first warriors of the Legiones Astartes went to war in grey armour, unadorned save for the Emperor's thunder strike symbol. The armour they wore was not new, but the same partially powered armour that had evolved o n Old Earth and was worn by the elite of both the Emperor's armies and the techno-barbarian tribes that had fought against him. 
 
-The Iron Warriors maintained a structured but flexible military hierarchy, adapting their formations to operational requirements. Below the Grand Battalions were Cohorts or Grand Companies, consisting of three to five line companies supported by human auxiliaries, Mechanicum forces, and heavy equipment.
+Some of this 'Thunder Armour', first named for the Thunder Regiments that were the Legions forebears, was newly forged, but the Emperor's warsmiths also took or cannibalised many suits from the armouries and corpses of conquered foes. As if to mark a break from the wars of the past the armour was cast in storm cloud grey, and bore only the thunderbolt and lightning marks of Imperial unity.
 
-Smaller formations included Line Companies of approximately 100 Legionaries and Armour Centuries of 20–50 vehicles. The Legion also maintained elite veterans known as Tyranthikos (“Dominators”), hardened warriors who had survived numerous brutal sieges and specialised in breaking enemy lines, frequently using Terminator armour.
+Over time Legions gained their own marks of distinction and character, and names — Emperor-given in some cases — came to replace numbers, with many Space Marine companies seeking to single themselves out from their brother Legions. Battle honours were accumulated and the effect of each Legion’s character worked upon them, so that as the Legions expanded to conquer the galaxy, storm cloud grey became granite, silver, viridian, iron, sable, gold, ocean, ash or ice, and by the time of the Triumph at Ullanor, the grey Legions of unity were gone, lost to history.
 
-Perturabo envisioned the Iron Warriors as a disciplined, relentlessly aggressive force defined by calculated savagery. Their warfare combined precisely coordinated artillery bombardments, devastating armoured assaults, and unwavering infantry advances. In close combat, their ferocity could rival even the World Eaters, yet they remained capable of instantly restraining themselves under Perturabo’s absolute authority. The Legion prioritised collective victory over individual achievement, seeking to destroy enemy resistance through the most efficient and decisive methods available. Personal glory and heroism were considered irrelevant compared to the success of the entire force. Perturabo regarded his Legionaries as valuable but expendable military resources, showing remarkably little concern for individual lives. Every warrior existed to serve the Legion’s objectives, and casualties were simply another calculated cost of achieving victory.
-
-The Iron Warriors organised their Legion to absorb heavy casualties and maintain operational efficiency, prioritising the identity of the Legion as a whole over individual units. They pioneered accelerated recruitment and frequently reassigned warriors between formations, roles, and commanders according to tactical necessity. Advancement depended primarily on survival and specialised expertise, rather than combat prowess alone. Every Iron Warrior was expected to master technical disciplines alongside warfare, becoming proficient in engineering, machinery, and construction. Perturabo’s gene-seed also appeared to influence his sons’ abilities and temperament. Many possessed exceptional analytical intelligence, rapid comprehension, and abstract reasoning skills, but also exhibited pronounced suspicion, distrust, and violent tempers, even towards fellow Legionaries.
-
-The rank of Warsmith became the Iron Warriors’ principal senior command title, largely replacing traditional ranks such as Praetor and Lord Commander. Warsmiths were selected for their technological expertise, strategic intelligence, and mastery of Perturabo’s preferred methods of warfare.
-
-A Warsmith was expected to control every aspect of a battlefield, from logistics, siege engineering, and artillery coordination to large-scale strategic planning. They bore personal responsibility for victory or defeat, with failure often punished severely by Perturabo. This system produced a ruthless, highly independent, and frequently paranoid class of commanders, whose undefined hierarchy encouraged bitter rivalries. Most Warsmiths commanded Grand Battalions, while others led specialised formations such as the Stor-Bezashk, Expeditionary fleets, fortress garrisons, or strategically important industrial worlds. Three Warsmiths personally favoured by Perturabo were elevated to the rank of Triarch, forming the Trident, the Iron Warriors’ highest advisory council. Although officially serving as the Primarch’s closest advisers, the Triarchs primarily communicated and enforced Perturabo’s orders throughout the Legion. Their privileged position carried considerable danger, particularly as Perturabo became increasingly paranoid and ruthless in later years.
-
-## Legion Stratagems
-
-Cold hearts and bitter souls have the Iron Warriors. To them war is the clacking of the tallyman's measure; all the blood spilled and the lives spent, the high walls toppled and the foes cast down to them is all no more than coins added to death's coffers. The profit and loss of battle is their bread, the arithmetic of massacre is their wine, and with them it is an ashen feast they serve and yet find no pleasure in. There are many who look to the Emperor's Legions and see Mortarion's get as the ancient spectre of death come to flesh, the wiser few look upon the graveyards Perturabo's faceless sons make of worlds with such calculated efficiency and may beg to differ.
-
-Observed Strategic Tendencies: Siege Warfare, Co-ordinated Mass-theatre Warfare, Armoured Assault, Planetary Decimation, Attrition, Retribution and Counter-insurgency Campaigns.
-
-Domains: The satrapy of the Meratara Cluster, Olympia Majoris
-
-The Iron Warriors (IVth Legion) served as the Great Crusade’s foremost siege specialists, renowned for breaking seemingly impregnable fortresses and conducting brutal wars of attrition. Their Primarch, Perturabo, was an exceptionally gifted but ruthless strategist who could identify and exploit enemy weaknesses, regarding victory as worth any sacrifice. However, decades of relentless warfare, perceived mistreatment, and growing resentment gradually poisoned the Legion. Its warriors became increasingly bitter towards the Imperium, while Perturabo himself grew paranoid, withdrawn, and distrustful. By the time Horus’ betrayal was revealed at Isstvan III, the Iron Warriors were already suffering a severe internal crisis, compounded by their brutal suppression of a rebellion on their homeworld of Olympia. Despite initially answering the call to punish Horus, Perturabo instead led the bulk of his Legion to Isstvan V, where the Iron Warriors turned their weapons against the Loyalists during the Dropsite Massacre. Their long-simmering resentment had finally erupted into outright treachery, with devastating consequences for the Imperium.
-
-### Istvaan V
-Iron Warriors made landfall directly behind the rearmost Imperial Army positions at the edge of the plain, and immediately began to deploy armoured bastions and defence lines, binding their own customized landers and siege vehicles into an impregnable fortification with frightening speed. Spreading away, fresh waves of the new Legions arrived, creating tertiary dropsites of their own and forming up to battle.  
-
-..From behind the steel-clad emplacements of the Iron Warriors, the vaunted artillery of IVth Legion spoke, laying waste to the stunned Imperial Army battalions.  
-
-## Legion Armory
-
-The Iron Warriors possessed enormous reserves of military equipment, including thousands of suits of Terminator armour and ammunition stockpiles exceeding those of several other Legions combined. Their warriors were also highly skilled in maintaining and modifying their own equipment. Practicality took priority over appearance. The Legion favoured reliable, easily repaired weapons and specialised equipment, such as portable lascannons for anti-armour warfare and Mk III power armour for siege assaults. During prolonged campaigns, damaged armour was repaired only enough to remain functional, with cosmetic restoration postponed until victory. This reflected the Iron Warriors’ relentless emphasis on efficiency, endurance, and battlefield effectiveness.
-
-The Iron Warriors possessed the largest armoured reserves and artillery capacity of any Legion during the Great Crusade. Their arsenal included extensive numbers of heavy and super-heavy vehicles such as Land Raiders, Typhons, Stormblades, and Mastodons, alongside vast fleets of Rhinos, Predators, and Basilisks. The Legion maintained dedicated manufacturing facilities capable of rapidly replacing vehicle losses, allowing it to treat lighter armoured units as effectively expendable. It also fielded numerous specialised war machines, including Cerberus, Scorpius, and Thunderstrike tanks. This combination of industrial production, extensive vehicle reserves, and integrated armoured support gave the Iron Warriors unmatched capabilities in mechanised warfare and sustained artillery bombardment.
-
-The Stor-Bezashk were the Iron Warriors’ elite siege warfare specialists, responsible for constructing, maintaining, and deploying the Legion’s most devastating weapons, including rare war engines normally found only within the Mechanicum’s Ordo Reductor.
-
-Their Siege Masters controlled vast stockpiles of atomic, phosphex, and gravitic munitions, as well as specialised Destroyer units, to which Legionaries were frequently assigned as punishment. The Stor-Bezashk could operate independently as a formidable siege-breaking force or provide specialised artillery and destructive firepower to Grand Battalions during major campaigns.
-
-## Legion Heraldry and Colors
-
-## Legion Warriors
-
-Iron Warriors Heavy Support
-
-Legionary Krovorn was a veteran of the Iron Warriors' 14th Grand Company, grievously wounded during the Siege of the Schadenhold. Rather than being honoured for his survival, he was punished by removal from frontline service.
-
-Krovorn was reassigned to a Traitor hunter-killer force tasked with eliminating Loyalist survivors hiding in the Wheel of Fire region, following ambushes near the Hangman's Void.
-
-Perturabo considered the unit expendable, showing little concern for whether its warriors survived. Organised as an independent formation, it effectively functioned as a Traitor equivalent of the Shattered Legions.
-
-Krovorn continued wearing his damaged Mk III Iron Armour, deliberately preserving the scars sustained at Schadenhold as a visible reminder of his disgrace.
-
-His right shoulder featured improvised molecular-bonding studs, a method of reinforcing damaged armour that became widespread during the Heresy. Similar modifications were eventually incorporated into Mk V and Mk VI power armour designs.
-
-The first Iron Warriors Legionary wears Mk II power armour, predating its designation as “Crusade” armour. His heraldry identifies him as a veteran of the Terran Unification Wars who fought directly under the Emperor. An additional shoulder insignia remains unidentified and was abandoned after Perturabo assumed command.
-
-Legionary Zhinnon wears early Mk IV power armour bearing the Iron Warriors’ distinctive black-and-yellow chevrons. His markings identify him as a member of the 30th Heavy Support Squad, 5th Sub-unit, a company-sized counter-armour formation within his Grand Battalion.
-
-The third Legionary wears specialised void-hardened Mk III power armour, designed for combat in space, intense radiation, and plasma-scorched environments. He carries a reinforced Mk III boarding shield with integrated sensor systems, providing exceptional protection against heavy defensive fire.
-
-## Legion Chronicles
-
-### Unification Wars and Early Great Crusade
+### 1.2. Unification Wars and Early Great Crusade
 
 The Iron Warriors (IVth Legion) were founded on Terra during the final stages of the Unification Wars, with their earliest mustering grounds established atop the ruins of a defeated fortress on the Auro Plateau of Sek-Amrak. Their initial recruits came from the region’s warlike gun-tribes, blood grieves, and Tek-enclaves, whose territories had recently been brought under Imperial control. The IVth Legion’s gene-seed proved exceptionally adaptable, with unusually low implantation rejection rates compared to many other early Legions. This genetic stability allowed the Iron Warriors to expand rapidly, fielding several fully operational battalions while some other proto-Legions could barely muster a single century. Their rapid growth made the IVth one of the earliest Legions deployed into active military service, fighting alongside the Ist (Dark Angels) and Vth (White Scars) Legions during the Imperium’s initial expansion.
 
@@ -85,7 +28,7 @@ The Iron Warriors were among the most technologically proficient and disciplined
 
 The liberation of the Forge World Incaladion in 842–843.M30 exposed the Iron Warriors’ greatest weakness: their refusal to abandon a failing battle plan. Despite an unexpected enemy counterattack that shattered their initial assault, the IVth Legion stubbornly continued fighting, eventually securing victory through sheer attrition. The cost was catastrophic: nearly 29,000 Iron Warriors and over two million Imperial Army soldiers were killed, including many of the Legion’s most experienced warriors and senior commanders. Critics within the Imperial Court accused the IVth of deliberately courting disaster simply to prove that it could overcome any obstacle, regardless of the casualties. Incaladion marked a turning point in the Legion’s decline. Once among the largest and most celebrated Legions, the Iron Warriors had become depleted, politically unpopular, and increasingly overshadowed by the Luna Wolves, Dark Angels, and others. Their reliable gene-seed allowed them to replenish their ranks, but continuous warfare had eroded their former superiority. It was to this battered, embittered, and increasingly directionless Legion that Perturabo would finally return, inheriting warriors already deeply scarred by decades of relentless and often thankless service.
 
-### Rediscovery of Perturabo and the Great Crusade
+### 1.3. Rediscovery of Perturabo and the Great Crusade
 
 Perturabo’s discovery and integration into the Great Crusade proceeded remarkably smoothly, unlike the reunions of several other Primarchs. The tyrant Dammekos willingly surrendered his adopted son’s service to the Emperor in exchange for continued authority over Olympia as an Imperial ruler. Perturabo himself had already deduced that he was an artificially created superhuman and had long anticipated meeting his creator. Perturabo quickly distinguished himself as perhaps the most scientifically and technologically gifted of all the Primarchs. His extraordinary intellect allowed him to absorb knowledge at remarkable speed, but he remained cold, calculating, secretive, and socially detached, showing little interest in explaining himself even to his fellow Primarchs. The Emperor recognised Perturabo’s immense potential as a military commander, valuing his intellectual brilliance despite his difficult personality. Perturabo approached warfare as a series of problems to be analysed, dismantled, and solved, combining ruthless strategic calculation with overwhelming military force. His arrival promised to transform the Iron Warriors into an even more formidable instrument of conquest.
 
@@ -105,11 +48,11 @@ The Iron Warriors’ ruthless treatment of Imperial Army troops earned them the 
 
 Perturabo’s achievements continued to be overlooked by his brother Legions. During the campaign against Waaagh! Mashogg, the Space Wolves and White Scars repeatedly failed to breach the Orks’ massive orbital fortifications. Perturabo eventually devised the successful assault, yet their official chronicles acknowledged him only as an unnamed “comrade-in-arms.” The Iron Warriors’ growing resentment intensified after Horus became Warmaster. New deployment orders from Terra and Horus scattered the Legion across numerous Expeditionary fleets, assigning its warriors to dangerous garrisons, thankless sieges, and isolated campaigns that steadily depleted their strength. Meanwhile, Perturabo’s 125th Expeditionary Fleet was repeatedly sent against exceptionally dangerous enemies, receiving no additional reinforcements or resources beyond what it could obtain independently. Despite his bitterness, Perturabo obeyed every order. These relentless assignments further alienated the Iron Warriors from the Imperium, deepening their psychological deterioration and resentment. Some later accounts even suggest that this systematic exhaustion and isolation may have been a deliberate part of Horus’ plan to turn Perturabo against the Emperor.
 
-### The Hrud Campaign
+### 1.4. The Hrud Campaign
 
 The Iron Warriors suffered catastrophic losses during their campaign against the Hrud, whose reality-altering abilities caused temporal distortions, solar storms, and tectonic instability. Fighting under apparent orders from Terra, the Legion lost more than one-fifth of its active strength in what many regarded as a pointless expedition. Enraged by news of Olympia’s rebellion, Perturabo abandoned the Hrud campaign, leaving behind a sacrificial force to finish the war. Returning home, he unleashed a merciless campaign of destruction, personally demolishing the defences of Lochos, his former home. Entire cities were massacred, mountain fortresses destroyed, and millions of Olympians killed, while the planet and its system were brutally enslaved. The destruction of Olympia marked a profound moral collapse for Perturabo and his Legion. Some accounts suggest they were overcome by guilt and despair, while others claim they finally embraced their own cruelty. Whatever the truth, the massacre became a devastating act of self-destruction, carried out under the authority of the Warmaster.
 
-### Destruction of Olympia and the Eve of Heresy
+### 1.5. Destruction of Olympia and the Eve of Heresy
 
 The Horus Heresy struck the Iron Warriors after years of mounting losses, bitterness, and psychological strain. The greatest crisis was the rebellion on their homeworld of Olympia, where the death of the tyrant Dammekos reignited bitter political rivalries. Resentment towards Imperial rule and the repeated recruitment of Olympia’s young men into the Legion further fuelled the uprising. The rebellion came at an especially devastating moment for Perturabo and his warriors. For over a year, the Iron Warriors had been fighting an exhausting campaign against the horrifying xenos known as the Hrud (or Temporaferrrox) across the Sak’trada Deeps. The prolonged Hrud campaign had inflicted severe casualties and psychological trauma, leaving the Legion dangerously weakened when news of Olympia’s rebellion arrived, setting the stage for another catastrophe.
 
@@ -117,11 +60,11 @@ Following the destruction of Olympia, the Iron Warriors descended further into p
 
 The Iron Warriors strengthened their ties with certain Mechanicum factions, particularly the Legio Cybernetica, and reportedly sheltered renegade Tech-Priests and outcasts under Perturabo’s protection. They also established the Thorakata, a highly trained and fanatically loyal human auxiliary army used to enforce their authority. These developments laid the foundations of the Empire of Iron, a militarised domain centred on devastated Olympia that would expand during the Horus Heresy. Meanwhile, the Legion concealed its growing paranoia, hatred, and murderous brutality behind a façade of Imperial loyalty. Its true condition remained largely hidden until the Iron Warriors were summoned to confront Horus at Isstvan V, where their treachery would finally be revealed.
 
-### Istvaan V
+### 1.6. Istvaan V
 
 - Iron Warriors were among the Legions that revealed their allegiance to Horus during the Dropsite Massacre.
 
-### Battle of Phall
+### 1.7. Battle of Phall
 
 The Battle of Phall was one of many devastating engagements orchestrated by Horus during the opening stages of the Heresy. His strategy relied on coordinated betrayals, ambushes, and surprise attacks designed to cripple Loyalist forces before the Imperium could fully mobilise. Although overshadowed by the massacres at Calth and Isstvan, Phall formed part of this broader campaign to secure a swift Traitor victory. The battle's true significance lay in the enormous losses suffered by both opposing fleets. Two powerful Legiones Astartes naval forces were severely weakened at a critical moment when either might otherwise have decisively influenced the wider war. Their mutual destruction arguably helped transform what Horus intended to be a short campaign into a prolonged conflict lasting years. Beyond its strategic consequences, Phall became a symbol of extraordinary heroism, sacrifice, and tragic opportunity lost. The battle demonstrated the courage of Loyalist warriors confronting betrayal, but also the devastating role of chance in determining the fate of entire fleets. Its legacy endured as a painful reminder of the Imperium's suffering during the Horus Heresy.
 
@@ -147,13 +90,13 @@ Although both fleets at Phall fielded comparable classes of warships, the Iron W
 
 Following Rogal Dorn’s orders, the Imperial Fists began withdrawing from the Battle of Phall through a temporary opening in the surrounding Warp storms. Their ships disengaged in stages, while damaged vessels and veteran warships remained behind to delay the pursuing Iron Warriors, sacrificing themselves to protect their brothers. Barely one-third of the Retribution Fleet’s original strength escaped intact, with some returning to Terra and others scattered across the galaxy. Captain Armandus Tyr and his boarding force were effectively abandoned aboard Perturabo’s flagship, the Iron Blood, when the withdrawal deprived them of reinforcements. Although their ultimate fate remains unconfirmed, accounts suggest they reached Perturabo’s own chambers before being slain by the Primarch himself. Meanwhile, Alexis Polux survived by capturing the Iron Warriors warship Contrador after his own flagship, the Tribune, was crippled. The Battle of Phall ended in a costly Imperial Fists defeat, although the Iron Warriors also suffered devastating losses. Dorn’s recall order had reversed what might have become a Loyalist victory, raising the disturbing possibility that its arrival at precisely that moment had been deliberately orchestrated by Horus, his allies, or the dark powers manipulating the Heresy.
 
-### Early Heresy — Campaigns against Imperial Fists
+### 1.8. Early Heresy — Campaigns against Imperial Fists
 
 - Horus dispatched Iron Warriors to devastate Imperial territories and assigned trusted Iron Warriors officers to supervise allied Traitor Auxilia operations.
 - Perturabo's Legion was ordered to destroy the Imperial Fists' Castellan outposts guarding approaches to Segmentum Solar. The Warmaster exploited the rivalry between Perturabo and Rogal Dorn; Iron Warriors attacks also contributed to the dispersal of the Imperial Fists fleet.
 - Before the betrayal at Port Maw, Iron Warriors vessels had held access to operational information at the naval anchorage; defensive codes were subsequently changed.
 
-### Fragmented Legion Operations [007–010.M31]
+### 1.9. Fragmented Legion Operations [007–010.M31]
 
 The Iron Warriors, under Perturabo, concentrated on conquering Loyalist fortress worlds protecting the approaches to Segmentum Solar. Detached siege forces subsequently occupied conquered territories and became adept at countering attacks by isolated Loyalist Astartes.
 
@@ -167,9 +110,201 @@ Legionary Ker Thelon was among the few replacement Iron Warriors assigned to the
 
 Following Dreygur's unexpected decision to join Cassian Dracos and the Loyalists during the final battle, Thelon and several similarly loyal Iron Warriors disappeared from the 114th Grand Battalion's records. No evidence confirms that they died in battle, nor is there any official record of punishment by Dreygur or his new Loyalist allies. Their ultimate fate remains unknown.
 
-## Character Candidates
+### 1.10. The Diamat Incursion
 
-## Reading List
+Horus had dispatched the Dark Angels to conquer the distant Shield Worlds, an enclave of humanity in the darkness between galaxies associated with an unknown xenos species. This assignment kept Lion El'Jonson away from the Imperium during the opening stages of the rebellion. When reports of unrest reached him, the Lion detached fifteen of his fastest capital ships and a force of veteran warriors, making for Tanagra. Its position at the junction of stable Warp corridors offered routes into Imperial space, while the Forge World of Diamat promised supplies and intelligence. Instead, the Dark Angels found that Diamat had already sworn allegiance to Horus. After pacifying the forge, the Lion discovered records confirming that the Warmaster was directing a rebellion long in preparation: within Diamat's vaults lay enormous Ordinatus engines of an unfamiliar design, incorporating technology forbidden by Mars and secretly commissioned by Horus some fifty years earlier.
+
+Perturabo met the Lion in the ruins of Diamat, pretending that the Iron Warriors remained loyal. He informed his brother of the Isstvan massacres and Curze's offensive in the Eastern Fringe, but withheld the full extent of the betrayal. Acting on Horus' instructions, Perturabo steered the First Legion towards the Night Lords, ensuring that it remained occupied far from Terra. The Lion also entrusted the recovered weapons of Diamat to the Iron Warriors, through whom they would ultimately reach the Warmaster. Departing for Triplex, El'Jonson summoned the remaining elements of his Legion from beyond the Imperium's borders, intending to reach the Forge Worlds before Curze.
+
+The black warships entered Triplex and destroyed the Mechanicum defence vessels and transports bearing the Eye of Horus with weapons of extraordinary range. A Night Lords squadron of heavy cruisers and frigates recognised the heraldry of the newcomers and engaged with unusual hesitation. The leading cruiser, Shadow of Justice, was crippled, and the rest of the squadron withdrew. Dreadwing warriors boarded the vessel and exterminated its defenders with phosphex and bio-phages, preserving the bridge for the Lion himself. El'Jonson overcame the cruiser’s praetor, who had sacrificed his own warriors in an unsuccessful attempt to strike the Primarch from behind. Rather than kill him, the Lion took him aboard the Invincible Reason for interrogation, seeking intelligence on the actions of Horus and Curze. His return marked the end of the First Legion's enforced absence from the civil war.
+
+### 1.11. Historical context and the wider war
+
+#### 1.11.1. The Age of Darkness — Dispersed Legions and Blackshields
+
+One particularly unusual incident involved a joint force of Dark Angels, White Scars, and Iron Warriors that infiltrated the fortified palace of Magister-Militaris Karpath in the Viridis Sector and executed him. The Iron Warriors' participation remains unexplained.
+
+#### 1.11.2. Dispersed Legion Forces [007–010.M31]
+
+Between 007.M31 and 010.M31, the Ruinstorm fragmented the Legiones Astartes across the galaxy. Although most Legions continued fighting under their Primarchs, countless detached formations lost contact with their commanders and were forced to operate independently, sometimes without knowing which side their Legion had joined.
+
+Together, these campaigns reveal a galaxy-wide war fought by fragmented Legions, where many Space Marines operated far beyond their Primarchs' immediate control, pursuing independent campaigns of survival, vengeance, and destruction.
+
+#### 1.11.3. Chronology of the Great Betrayal and Age of Darkness
+
+006.M31: The First Battle of Paramar. Alpha Legion forces, supported by Traitor Mechanicum and Titans, attacked the strategically important Paramar system. Loyalist Iron Warriors unexpectedly joined the defence alongside Legio Gryphonicus, but the system ultimately fell, disrupting northern Imperial transit routes.
+
+007.M31: The Battle of Phall. Imperial Fists forces under Alexis Polux resisted an Iron Warriors attack despite being stranded by Warp storms. Their defence prevented the fleet's destruction, but Rogal Dorn's order to return to Terra forced them to abandon the engagement.
+
+#### 1.11.4. The Shattered Legions
+
+The Shattered Legions emerged from the Isstvan V Dropsite Massacre, where the Iron Hands, Salamanders, and Raven Guard were nearly annihilated by the betrayal of the Word Bearers, Night Lords, Iron Warriors, and Alpha Legion. Survivors escaped aboard scattered warships, often forming mixed groups of warriors from all three Legions. Some attempted to return to their home worlds, while others remained together, united by their shared losses and determination to fight Horus.
+
+#### 1.11.5. The Imperium and the Warp
+
+Mortarion and the Death Guard also played a significant role in suppressing Warp-related threats, though their methods were considerably more ruthless. Driven by his hatred of sorcery and the supernatural, Mortarion actively sought worlds contaminated by psychic practices or forbidden rituals. Rather than approaching these populations as a liberator, he descended upon them as an executioner, accompanied by the XIV Legion's feared Destroyer formations.
+
+The Traitor Primarchs held sharply differing attitudes toward their new supernatural allies. Perturabo regarded the Warp with relative indifference, while Mortarion and Angron openly despised its entities. Fulgrim, by contrast, embraced the Warp's intoxicating and all-consuming power. Yet it was Lorgar Aurelian whose relationship with the Immaterium proved most significant to the spiritual foundations of Horus' rebellion.
+
+## 2. Legion Structure
+
+Perturabo exercised absolute authority over the Iron Warriors, treating Terran and Olympian Legionaries equally as expendable instruments of war. Although the IVth Legion had long adhered rigidly to its original military doctrines, Perturabo introduced sweeping reforms that modernised its organisation and tactics without fundamentally changing its established character. His reforms combined Olympia’s sophisticated military traditions with the extensive knowledge he acquired while serving alongside the Emperor and studying on Terra. Drawing upon centuries of human military history, strategic theory, and his own extraordinary intellect, Perturabo rapidly developed a comprehensive new doctrine for the Legion. The result was a thoroughly reorganised Iron Warriors Legion, shaped by Perturabo’s precise planning and ruthless philosophy, retaining its traditional discipline and relentless determination while becoming an even more sophisticated instrument of warfare.
+
+The Grand Battalion became the principal organisational unit of the Iron Warriors under Perturabo. Roughly equivalent to a standard Legion Chapter, it nominally comprised 1,000 Space Marines but possessed significantly greater organic support, including extensive armoured forces, artillery, and logistical resources. The Iron Warriors’ exceptionally high casualty rates required continuous recruitment and reinforcement, particularly to replace inexperienced Legionaries killed during their early years of service. Consequently, Grand Battalion strength fluctuated considerably, with severely depleted formations sometimes being absorbed into other units. Although 1,000 warriors remained the nominal standard, individual Grand Battalions could range from as few as 500 to as many as 4,000 Legionaries, reflecting the Legion’s relentless attritional warfare and flexible approach to maintaining operational strength.
+
+The Iron Warriors maintained a structured but flexible military hierarchy, adapting their formations to operational requirements. Below the Grand Battalions were Cohorts or Grand Companies, consisting of three to five line companies supported by human auxiliaries, Mechanicum forces, and heavy equipment.
+
+Smaller formations included Line Companies of approximately 100 Legionaries and Armour Centuries of 20–50 vehicles. The Legion also maintained elite veterans known as Tyranthikos (“Dominators”), hardened warriors who had survived numerous brutal sieges and specialised in breaking enemy lines, frequently using Terminator armour.
+
+Perturabo envisioned the Iron Warriors as a disciplined, relentlessly aggressive force defined by calculated savagery. Their warfare combined precisely coordinated artillery bombardments, devastating armoured assaults, and unwavering infantry advances. In close combat, their ferocity could rival even the World Eaters, yet they remained capable of instantly restraining themselves under Perturabo’s absolute authority. The Legion prioritised collective victory over individual achievement, seeking to destroy enemy resistance through the most efficient and decisive methods available. Personal glory and heroism were considered irrelevant compared to the success of the entire force. Perturabo regarded his Legionaries as valuable but expendable military resources, showing remarkably little concern for individual lives. Every warrior existed to serve the Legion’s objectives, and casualties were simply another calculated cost of achieving victory.
+
+The Iron Warriors organised their Legion to absorb heavy casualties and maintain operational efficiency, prioritising the identity of the Legion as a whole over individual units. They pioneered accelerated recruitment and frequently reassigned warriors between formations, roles, and commanders according to tactical necessity. Advancement depended primarily on survival and specialised expertise, rather than combat prowess alone. Every Iron Warrior was expected to master technical disciplines alongside warfare, becoming proficient in engineering, machinery, and construction. Perturabo’s gene-seed also appeared to influence his sons’ abilities and temperament. Many possessed exceptional analytical intelligence, rapid comprehension, and abstract reasoning skills, but also exhibited pronounced suspicion, distrust, and violent tempers, even towards fellow Legionaries.
+
+The rank of Warsmith became the Iron Warriors’ principal senior command title, largely replacing traditional ranks such as Praetor and Lord Commander. Warsmiths were selected for their technological expertise, strategic intelligence, and mastery of Perturabo’s preferred methods of warfare.
+
+A Warsmith was expected to control every aspect of a battlefield, from logistics, siege engineering, and artillery coordination to large-scale strategic planning. They bore personal responsibility for victory or defeat, with failure often punished severely by Perturabo. This system produced a ruthless, highly independent, and frequently paranoid class of commanders, whose undefined hierarchy encouraged bitter rivalries. Most Warsmiths commanded Grand Battalions, while others led specialised formations such as the Stor-Bezashk, Expeditionary fleets, fortress garrisons, or strategically important industrial worlds. Three Warsmiths personally favoured by Perturabo were elevated to the rank of Triarch, forming the Trident, the Iron Warriors’ highest advisory council. Although officially serving as the Primarch’s closest advisers, the Triarchs primarily communicated and enforced Perturabo’s orders throughout the Legion. Their privileged position carried considerable danger, particularly as Perturabo became increasingly paranoid and ruthless in later years.
+
+### 2.1. Military doctrine and tactics
+
+Cold hearts and bitter souls have the Iron Warriors. To them war is the clacking of the tallyman's measure; all the blood spilled and the lives spent, the high walls toppled and the foes cast down to them is all no more than coins added to death's coffers. The profit and loss of battle is their bread, the arithmetic of massacre is their wine, and with them it is an ashen feast they serve and yet find no pleasure in. There are many who look to the Emperor's Legions and see Mortarion's get as the ancient spectre of death come to flesh, the wiser few look upon the graveyards Perturabo's faceless sons make of worlds with such calculated efficiency and may beg to differ.
+
+Observed Strategic Tendencies: Siege Warfare, Co-ordinated Mass-theatre Warfare, Armoured Assault, Planetary Decimation, Attrition, Retribution and Counter-insurgency Campaigns.
+
+Domains: The satrapy of the Meratara Cluster, Olympia Majoris
+
+The Iron Warriors (IVth Legion) served as the Great Crusade’s foremost siege specialists, renowned for breaking seemingly impregnable fortresses and conducting brutal wars of attrition. Their Primarch, Perturabo, was an exceptionally gifted but ruthless strategist who could identify and exploit enemy weaknesses, regarding victory as worth any sacrifice. However, decades of relentless warfare, perceived mistreatment, and growing resentment gradually poisoned the Legion. Its warriors became increasingly bitter towards the Imperium, while Perturabo himself grew paranoid, withdrawn, and distrustful. By the time Horus’ betrayal was revealed at Isstvan III, the Iron Warriors were already suffering a severe internal crisis, compounded by their brutal suppression of a rebellion on their homeworld of Olympia. Despite initially answering the call to punish Horus, Perturabo instead led the bulk of his Legion to Isstvan V, where the Iron Warriors turned their weapons against the Loyalists during the Dropsite Massacre. Their long-simmering resentment had finally erupted into outright treachery, with devastating consequences for the Imperium.
+
+#### 2.1.1. Istvaan V
+Iron Warriors made landfall directly behind the rearmost Imperial Army positions at the edge of the plain, and immediately began to deploy armoured bastions and defence lines, binding their own customized landers and siege vehicles into an impregnable fortification with frightening speed. Spreading away, fresh waves of the new Legions arrived, creating tertiary dropsites of their own and forming up to battle.  
+
+..From behind the steel-clad emplacements of the Iron Warriors, the vaunted artillery of IVth Legion spoke, laying waste to the stunned Imperial Army battalions.
+
+### 2.2. Legion armoury
+
+The Iron Warriors possessed enormous reserves of military equipment, including thousands of suits of Terminator armour and ammunition stockpiles exceeding those of several other Legions combined. Their warriors were also highly skilled in maintaining and modifying their own equipment. Practicality took priority over appearance. The Legion favoured reliable, easily repaired weapons and specialised equipment, such as portable lascannons for anti-armour warfare and Mk III power armour for siege assaults. During prolonged campaigns, damaged armour was repaired only enough to remain functional, with cosmetic restoration postponed until victory. This reflected the Iron Warriors’ relentless emphasis on efficiency, endurance, and battlefield effectiveness.
+
+The Iron Warriors possessed the largest armoured reserves and artillery capacity of any Legion during the Great Crusade. Their arsenal included extensive numbers of heavy and super-heavy vehicles such as Land Raiders, Typhons, Stormblades, and Mastodons, alongside vast fleets of Rhinos, Predators, and Basilisks. The Legion maintained dedicated manufacturing facilities capable of rapidly replacing vehicle losses, allowing it to treat lighter armoured units as effectively expendable. It also fielded numerous specialised war machines, including Cerberus, Scorpius, and Thunderstrike tanks. This combination of industrial production, extensive vehicle reserves, and integrated armoured support gave the Iron Warriors unmatched capabilities in mechanised warfare and sustained artillery bombardment.
+
+The Stor-Bezashk were the Iron Warriors’ elite siege warfare specialists, responsible for constructing, maintaining, and deploying the Legion’s most devastating weapons, including rare war engines normally found only within the Mechanicum’s Ordo Reductor.
+
+Their Siege Masters controlled vast stockpiles of atomic, phosphex, and gravitic munitions, as well as specialised Destroyer units, to which Legionaries were frequently assigned as punishment. The Stor-Bezashk could operate independently as a formidable siege-breaking force or provide specialised artillery and destructive firepower to Grand Battalions during major campaigns.
+
+### 2.3. Great Crusade and early Heresy wargear
+
+Equipment reference for the Legiones Astartes during this period.
+
+#### 2.3.1. Ranged Weapons
+
+Archaeotech Pistol — Rare sidearms surviving from Old Night, prized for exceptional firepower and craftsmanship. Designs range from micro-atomic projectile weapons to exotic energy pistols drawing power from a planetary magnetosphere. Usually entrusted to Imperial agents and senior Legion warriors.
+
+Combi-bolter — Two standard bolters coupled to fire together. Developed for the Terminator armour project, this bulky but effective prototype became increasingly widespread by the Heresy.
+
+Conversion Beam Weapons — Ancient energy weapons that induce subatomic implosion, increasing in power with distance until the beam becomes unstable. Their complexity, calibration and reactor demands restrict them chiefly to siege and starship-breaching specialists such as Techmarines and Mechanicum Destructors. Heavy versions can equip suitably powered vehicles, including Contemptor Dreadnoughts.
+
+Graviton Weapons — Poorly understood relics that manipulate gravity to incapacitate enemies and damage machinery. Especially useful aboard starships or in zero gravity, where avoiding secondary explosions is valuable. Powerful settings can injure even armoured targets. Graviton guns and cannons are variants of this family.
+
+Grenade Harness — An auxiliary fragmentation weapon mounted on Terminator armour, intended to disrupt enemies as the wearer charges into close combat.
+
+Needle Pistol — A silent, sophisticated assassin’s sidearm favoured by the Terran Courts before Unification. The finest examples combine a subtle laser strike with a venomous projectile, allowing them to threaten exceptionally resilient targets.
+
+Phosphex Bombs & Medusa Shells — A rare, corrosive incendiary substance that produces a white-green, movement-seeking flame in contact with air. It attacks flesh and metal, is notoriously difficult to extinguish and leaves severe contamination. Issued as bombs and heavy artillery shells, phosphex remained a weapon of last resort.
+
+Plasma Weaponry (Crusade Era) — The early Imperium possessed more sophisticated plasma technology than later ages, although it remained hazardous. Rare variants included the Plasma Blaster, Phased-Plasma Fusil and Executioner Cannon, all destined to become virtually unknown in later millennia.
+
+Rad Grenades & Rad Missiles — Specialised radiological weapons, normally reserved for dangerous xenoforms. Their radiation and contamination weaken survivors as well as killing outright. Rad missiles originated in the gene-war anarchy of Old Night.
+
+Breacher Charge — A powerful, cumbersome siege explosive used at close quarters to destroy armoured emplacements, fortifications and barricades.
+
+Reaper Autocannon — A compact, rapid-firing support weapon developed for Tactical Dreadnought Armour. Its substantial recoil requires the stabilising mass and strength of a Terminator suit.
+
+Rotor Cannon — A motor-driven, multi-barrelled stub weapon favoured by the Imperial Army and adopted by some Legions. Its projectiles are less powerful than bolts, but its immense volume of fire suits lightly armoured hordes and fleshy xenoforms. The prototype assault cannon represents a more powerful development of this principle.
+
+Shroud Bombs — Canisters that generate dense grey smoke and electromagnetic interference, concealing troops from both visual observation and electronic sensors.
+
+Volkite Weapons — Powerful heat-ray weapons dating to the Age of Strife. They burn organic matter with violent secondary effects and deliver exceptional lethality for their size. Difficult production and the Crusade’s growing demands led to their replacement by the more practical Terran bolter; by the Heresy, volkites were largely confined to specialised units. Variants include the Serpenta, Charger, Caliver and Culverin.
+
+#### 2.3.2. Special-Issue Bolter Munitions
+
+Tempest Bolt Shells — Fragmentation ammunition that showers targets with shrapnel at the expense of effective range.
+
+Kraken Bolt Shells — Enhanced adamantine-core ammunition with superior penetration and range, used by Seeker squads. Its production cost prevents general issue.
+
+Scorpius Bolt Shells — Rare, individually crafted munitions employing a guided penetrator with a destructive thermal effect against armour. Temperamental and manually loaded, they are produced by Legion Techmarines.
+
+#### 2.3.3. Close Combat Weapons
+
+Charnabal Sabre — An elegant weapon descended from Terran duelling societies and assassin cults of the Age of Strife. Its intricate forged blade rewards speed and dexterity rather than brute force. Favoured by some Legion officers over power weapons, while others regard it as decadent.
+
+Combat Blades — A broad category of melee weapons reflecting each Legion’s traditions, ranging from chain-bayonets to adamantine gladii and heavy Thule-alloy battle-axes.
+
+Digital Lasers — Miniaturised xenos weapons concealed in rings, gauntlets, sword hilts or helmets. Their extremely short range makes them especially suited to surprise strikes during close combat.
+
+Lascutter — An unwieldy industrial cutting tool designed for armoured bulkheads and stubborn ores. Its concentrated laser arc makes it a potent improvised weapon in siege warfare.
+
+Paragon Blade — A rare category of exceptionally lethal mastercrafted weapons or ancient relics, often finely balanced two-handed power weapons, but sometimes exotic chain weapons or mysterious sickle swords from death worlds near the Halo Stars.
+
+Servo-arm — A heavy industrial manipulator often linked directly to the nervous system of a Techmarine or Magos Adept. Primarily a repair and maintenance tool, it can also deliver crushing blows in melee.
+
+#### 2.3.4. Armour & Battlefield Equipment
+
+Artificer Armour — Superior power armour fashioned by Mechanicum master craftsmen. Often decorated with intricate markings, it may incorporate archaic designs and exceptional protective technologies.
+
+Augury Scanner — A sensor used to detect hidden or approaching enemies, including the electro-gravitic disturbances that precede teleportation.
+
+Cameleoline — A refractive material that blends with surrounding colours. Woven into cloaks or applied to armour, it aids concealment and covert operations.
+
+Cognis-signum — An integrated array of sensors, cogitators, communications and telemetry that allows a warrior to process and coordinate battlefield information with remarkable speed.
+
+Combat Shields & Boarding Shields — Personal defensive field generators housed in wrist-mounted bucklers or larger shields. Boarding shields are especially suited to Breacher squads fighting in confined starship corridors or sieges; both offer less protection than the emerging prototype storm shield.
+
+Legion Vexilla & Standard — Battlefield banners and icons that embody the identity, traditions and achievements of squads, Companies and Chapters. They act as rallying points and symbols of Legion honour.
+
+Narthecium — Specialised medical and alchemical equipment carried by Legion Apothecaries to sustain wounded battle-brothers during combat.
+
+Nuncio-vox — A communications and targeting beacon usually integrated into a modified power armour backpack. It links dispersed forces with nearby troops and orbiting vessels, assisting reinforcement and fire-support coordination.
+
+Power Armour — The signature armour of the Legiones Astartes, combining composite plating, an electro-fibre musculature, internal power systems, sensors and environmental seals. Descended from Unification-era technology and refined with Mechanicum expertise, it included the widespread Crusade and Maximus patterns; Iron armour was particularly favoured for siege and close assault.
+
+Refractor Fields & Iron Halos — Rare personal field generators that deflect physical and energy impacts. Their power demands and mobility requirements limit their protection. Usually incorporated into armour or amulets and awarded to officers and honoured champions.
+
+Cyber-familiar — A semi-autonomous servant such as a servo-skull, mek-spider or lesser haemonculite, linked to its operator’s neural control. It extends the senses and capabilities of Techmarines and Mechanicum adepts.
+
+Terminator Armour (Tactical Dreadnought Armour) — Developed for heavy assault and space-hulk combat, drawing partly on the shielded industrial suits of Mechanicum Solar Adepts. Its powerful exoskeleton and internal energy supply provide remarkable protection at the cost of bulk. Indomitus, Tartaros and Saturnine patterns were developed during the late Great Crusade and were largely comparable in function.
+
+Cataphractii Terminator Armour — An early, exceptionally well-protected pattern with slab-like ceramite shoulder plates housing additional shield generators. The strain on its exoskeleton reduces mobility, contributing to its decline in some Legions by the Heresy.
+
+#### 2.3.5. Mobility & Heavy Weapon Support
+
+Legion Space Marine Bike — Used for reconnaissance, pursuit and shock assaults. Patterns include the ancient Iron Shadow and the Wyvern, originally developed on distant human worlds and strengthened and armoured for Astartes use.
+
+Legion Space Marine Jetbike — Rare, fast combat machines using compact grav-repeller motors manufactured at only a handful of Imperial sources.
+
+Suspensor Web — A sophisticated device that partially offsets the weight of a portable heavy weapon, allowing more mobile employment at the expense of effective range.
+
+## 3. Legion Heraldry and Colors
+
+## 4. Legion Warriors
+
+Iron Warriors Heavy Support
+
+Legionary Krovorn was a veteran of the Iron Warriors' 14th Grand Company, grievously wounded during the Siege of the Schadenhold. Rather than being honoured for his survival, he was punished by removal from frontline service.
+
+Krovorn was reassigned to a Traitor hunter-killer force tasked with eliminating Loyalist survivors hiding in the Wheel of Fire region, following ambushes near the Hangman's Void.
+
+Perturabo considered the unit expendable, showing little concern for whether its warriors survived. Organised as an independent formation, it effectively functioned as a Traitor equivalent of the Shattered Legions.
+
+Krovorn continued wearing his damaged Mk III Iron Armour, deliberately preserving the scars sustained at Schadenhold as a visible reminder of his disgrace.
+
+His right shoulder featured improvised molecular-bonding studs, a method of reinforcing damaged armour that became widespread during the Heresy. Similar modifications were eventually incorporated into Mk V and Mk VI power armour designs.
+
+The first Iron Warriors Legionary wears Mk II power armour, predating its designation as “Crusade” armour. His heraldry identifies him as a veteran of the Terran Unification Wars who fought directly under the Emperor. An additional shoulder insignia remains unidentified and was abandoned after Perturabo assumed command.
+
+Legionary Zhinnon wears early Mk IV power armour bearing the Iron Warriors’ distinctive black-and-yellow chevrons. His markings identify him as a member of the 30th Heavy Support Squad, 5th Sub-unit, a company-sized counter-armour formation within his Grand Battalion.
+
+The third Legionary wears specialised void-hardened Mk III power armour, designed for combat in space, intense radiation, and plasma-scorched environments. He carries a reinforced Mk III boarding shield with integrated sensor systems, providing exceptional protection against heavy defensive fire.
+
+## 5. Reading List
+
 - [ ] 16.8. The Iron Within (Age of Darkness)
 - [ ] 22.1. The Crimson Fist (Shadows of Treachery)
 - [ ] 23. Angel Exterminatus

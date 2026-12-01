@@ -1,62 +1,16 @@
 # Imperial Fists
 
-## Legion Structure
+## 1. Legion Chronicles
 
-At the time of Horus’ betrayal, much of the early Legion structure remained in the Imperial Fists. Ever a practical leader, Rogal Dorn most likely saw little reason to change what had been proven to work. As the Great Crusade progressed, the Legion’s particular role and developing preferences for waging war began to change this.
+### 1.1. Origins of the Legiones Astartes
 
-At the squad level, the Imperial Fists showed a noted schism in their dominant unit types as time passed. Firstly of note was the number of assault-configured units, which was very high, as were auxiliary units armed with specialised weaponry suited to the destruction of armour and fortifications. The second notable dominance was that of heavy weaponry, which was selected not only for raw power but also for its accuracy and adaptability in the field, with, for example, the multi-purpose missile launcher preferred over arguably more indiscriminate autocannon and the precision and range of the lascannon over the shorter ranged multi-melta. The Imperial Fists were also amongst the strongest proponents of the development of Tactical Dreadnought Armour, and fielded a large number of squads equipped in all patterns of the so-called Terminator armour. Notably, they also were amongst the first to field significant numbers of the Indomitus pattern produced by forges of Deimos. At the time of the Great Betrayal, they alone fielded Terminators armed with prototypes of the Absinia and Iliastus pattern assault cannon, retrofitted and rescaled from the Kheres pattern which was proved such a powerful addition to the Contemptor pattern Dreadnought chassis.
+The first warriors of the Legiones Astartes went to war in grey armour, unadorned save for the Emperor's thunder strike symbol. The armour they wore was not new, but the same partially powered armour that had evolved o n Old Earth and was worn by the elite of both the Emperor's armies and the techno-barbarian tribes that had fought against him. 
 
-Above the squad was the company, in this case a formation which could vary in size from a few squads to several hundred Imperial Fists. The strength of companies often waxed and waned as they took casualties, or were bolstered by fresh recruits. No matter their size, each company was grouped into a battalion, and two battalions when paired were often referred to as a regiment, but latterly also called a ‘Crusade’ or ‘Household’. Larger formations comprised of multiple companies were formed as needed for a particular task or deployment, rather than as standing units.
+Some of this 'Thunder Armour', first named for the Thunder Regiments that were the Legions forebears, was newly forged, but the Emperor's warsmiths also took or cannibalised many suits from the armouries and corpses of conquered foes. As if to mark a break from the wars of the past the armour was cast in storm cloud grey, and bore only the thunderbolt and lightning marks of Imperial unity.
 
-Raised by Rogal Dorn during the first decade of his command, the Templars were the warriors charged with guarding the Temple of Oaths aboard the Phalanx. There, beneath the tattered and burned banners of defeated enemies and the statues of dead heroes, the Imperial Fists returned to renew their perpetual oaths of loyalty to their Emperor and Primarch. Nominally the First Company of the Imperial Fists, the Templars’ strength rarely fell below 1000 warriors, and their members were drawn from veterans across the Legion. Skill at arms was not enough to earn such a responsibility; each Templar was a warrior in whom the crusader light had come to burn with undimming brightness, and zealous, remorseless and tempered by decades of war, they were exemplars of what it was to be an Imperial Fist of the Great Crusade.
+Over time Legions gained their own marks of distinction and character, and names — Emperor-given in some cases — came to replace numbers, with many Space Marine companies seeking to single themselves out from their brother Legions. Battle honours were accumulated and the effect of each Legion’s character worked upon them, so that as the Legions expanded to conquer the galaxy, storm cloud grey became granite, silver, viridian, iron, sable, gold, ocean, ash or ice, and by the time of the Triumph at Ullanor, the grey Legions of unity were gone, lost to history.
 
-Legion Command Structure
-
-Complete and total obedience was demanded by Dorn and given by each Imperial Fist from the lowest warrior to the most exalted captain. Beneath Dorn were the senior captains of the Legion’s regiments, Crusades and Households. Unlike other Primarchs, Dorn maintained no fixed circle of advisors.
-
-Beneath the senior captains were line captains and centurions, who led the Legion’s battalions and companies. A second layer of authority existed above them - fleet masters, siege masters, appointed theatre commanders and marshals and ultimately the First Captain. The First Captain of the Imperial Fists was also the commander of the Templars, and by tradition the finest proven warrior within the Legion. As the guardian of the oaths of every Imperial Fists warrior, the First Captain held not only great authority, but commanded respect from all of his brothers.
-
-A master of the fleet held complete authority over it for a fixed time or until a campaign was complete. Selected for their skill in void warfare, the fleet masters represented many of the Legion’s finest strategists. Likewise, siege masters were charged with arraying and overseeing the forces engaged in a siege. It is a mark of importance Rogal Dorn placed on these two methods of warfare that those who commanded in such theatres were raised to positions that could only be overruled by the Primarch himself.
-
-Additional titles existed for those who commanded permanent fortresses built by the Legion. The titles of castellan and Legion seneschal were subtly different in both the honour and duties they bestowed, but both were of sufficient weight that their bearers retained the title even after they were returned to the rest of the Great Crusade.
-
-At the time of the Istvaan III atrocity, the bulk of the Imperial Fists were returning to Terra with Rogal Dorn. Though the Emperor had called all of the Imperial Fists to Terra, in practice such a total withdrawal from the Great Crusade would have been impossible. Some forces stayed on the edge of the Great Crusade to complete campaigns or individual duties. Other forces remained scattered across the Legion’s fortresses and bastions.
-
-The strength of the Imperial Fists was never in its numbers. Their tally of warriors during the Great Crusade rarely rose above 100 000. Aside from the number of its Space Marines, no review of the strength of the Legion can be complete without noting the strength of their fleet. The Imperial Fists had over 1500 warships under their direct command, and many more bonded by oath and fealty. This naval might was the greatest of any of the Legiones Astartes, and was further enhanced by the fact that many of the ships were the largest in the Imperium. Even the Sons of Horus and the Ultramarines could not rival such strength alone.
-
-## Legion Stratagems
-
-Loyalty in a time of betrayal is not easy to measure. One cannot look at the face of an ally and know if he is a friend or an enemy. Even after Horus’ treachery screamed from the death plans of Istvaan III and Istvaan V, the truth of who was a traitor and who remained loyal was far from clear. Faces of old friends might be the masks of treachery and truths of the past night be cloaks for assassins. If Horus could fall then so could any other. In this age of betrayal, one Legion stood as a pillar of loyalty amongst the seas of doubt. The Imperial Fists and their Primarch Rogal Dorn, ever true, never swerving from the toll demanded by a war of brothers, bore the weight of loyalty without breaking, but not without cost. Sacrifice without limit changes those who must survive. Only now, with so much lost and so much more remade, can we see that the Imperial Fists who played their part in the Imperium’s foundations, died with the Great Crusade.
-
-Observed Strategic Tendencies: Ship-borne Assaults and Boarding Actions, Defensive and Fortification Operation In Extremis, Stronghold Assaults, the Conquest and Forced Compliance of Void-faring Civilisations.
-
-Domains: Inwit, Terra and the Solar Domains
-
-### Guardians of the Imperial Truth
-
-#### The Imperial Fists — Guardians of the Imperial Truth
-
-Beyond their renowned role as defenders of the Imperium, the Imperial Fists may have been deliberately employed by the Emperor to combat Daemonology and the influence of the Warp. The VII Legion's genetically ingrained loyalty, discipline, and unwavering devotion to duty made its warriors particularly resistant to corruption. Unlike Magnus, whose pursuit of forbidden knowledge frequently exceeded the limits imposed upon him, Rogal Dorn possessed the restraint and caution necessary to study dangerous subjects without becoming consumed by them. The Emperor kept Dorn close throughout much of the Great Crusade, and some accounts suggest that He gradually entrusted the Primarch with secrets concerning the true nature of the Warp, the purpose of the Imperial Truth, and humanity's hidden enemies.
-
-The Imperial Fists consequently became zealous defenders of the Imperial Truth, developing specialised methods for confronting sorcerers and Warp-corrupted adversaries. They pioneered the use of psyarkana devices, technologies designed to counter psychic phenomena and supernatural influences. Dorn also assembled an enormous collection of forbidden artefacts and esoteric knowledge within the vaults of the Phalanx, concealing these resources even from his brother Primarchs. Although he remained reluctant to employ such dangerous instruments, this secret arsenal proved invaluable during the Siege of Terra.
-
-## Legion Heraldry and Colors
-
-## Legion Warriors
-
-The crossed swords symbol on his leg armour were used as an army badge by many different Imperial units undertaking Compliance enforcement operations near the Hangman’s Void, and was still worn by the members of the 140th Company at the time of the Battle of Phall. The arrow on the right forearm marks him as a member of a Tactical line unit, in this case a support squad, a symbol in widespread use by the time of the Battle of Phall.
-
-Legionary Gunther is depicted wearing the predominantly black heraldry of a veteran of the catastrophe of the War of the Howling Gyre, as well as the Great Crusade Veteran’s Cross. The symbol on his chest armour marks his unit as serving in fortress defence, the lightning bolts indicating its participation in the Terran Unification War.
-
-Ahmand’s shield bears the chevron of a sergeant, marked as a veteran by the central diamond, as well as the numeral of the 62nd Squad. The twinned axes symbol commonly was a battle honour for triumph in Zone Mortalis operations but was also entering use at this period as a particular badge of those who had served with the famed Imperial Fists Seneschal Rann. Ahmand’s red helm also identifies him as a sergeant, and the white stripe as a veteran, while the symbol on his forearm was commonly used to identify vanguard attack squads such as Breachers.
-
-Legionary Baldur Kord is depicted here in the black and gold of his particular company heraldry. The armorial shield at his shoulder indicates Kord’s membership of a senior vanguard assault formation, adorned with additional Icons of Moment. At the Battle of Phall, all of the Legion’s Tactical Dreadnought Armour equipped warriors were gathered into a single body and placed under the command of Captain Amandus Tyr, Kord’s commanding officer.
-
-Legionary Fasolt's Cataphractii Terminator armour bears the twinned axes on a red shield icon used by many units under Seneschal Rann’s command, and the cross on his right forearm marks him as a veteran of his company. The fist and lightning bolts surmounted on black on the armour’s left greave indicates that Fasolt fought in a campaign led by the Emperor himself, an honour that many mark for prosperity.
-
-## Legion Chronicles
-
-### Unification Wars
+### 1.2. Unification Wars
 
 The first battalions of the VIIᵗʰ Legion were raised from across Terra. While many other Legions drew their recruits from a particular source, the flesh of the VIIᵗʰ Legion came from Terra as a whole. Even in domains where other Legions had ‘Rights of Tithe’, the VIIᵗʰ took some of the youth as initiates. Often these would be those who exhibited the greatest capacity for endurance, both in mind and body. Many were of a taciturn nature, slow to talk but quick to act. Why so many of such a wide pool of recruits should be similar is unclear. Certainly, the processes used to activate the VIIᵗʰ Legion’s gene-seed seem to have inflicted intense pain, and so perhaps it was a purposeful selection of stock suited to surviving such a process. It is also possible that a pattern of recruitment once formed, perpetuated until it was tradition. No matter the reason, the grim nature of those recruited into the VIIᵗʰ Legion was well suited to their use.
 
@@ -68,7 +22,7 @@ The VIIth Legion were more than builders and castellans. At their root they were
 
 It was from these early conquests that the VIIth Legion acquired its name. When many looked on the lands taken by the VIIth, they said that it was as if “the hand of the Emperor had descended and gripped with an unbreakable fist”. The description of the service done by the VIIth Legion must have pleased the Emperor for he personally decreed that they would be known from then on as the Imperial Fists and bestowed on them the right to bear the Laurels of Victory as part of their heraldry. Dutiful and taciturn as ever, it is said that the renamed Imperial Fists accepted their honours in humble silence.
 
-### The Unheard War
+### 1.3. The Unheard War
 
 The battle honours of the Imperial Fists were among the most distinguished of the Great Crusade, yet many of their victories were purchased through extraordinary sacrifice. One of the earliest examples occurred at the Azurite Stations of Uranus, before the Crusade extended beyond the Sol System. These interconnected void citadels, named for the blue corrosion on their interior hulls, housed a civilisation of artisans and scavengers that had overthrown its tyrants centuries earlier. The Azurites accepted Imperial authority peacefully, supplying the expanding fleet with experienced crews, void suits, augury scanners and shard weaponry. Their new allegiance offered little immediate protection from the Solar Pirates, a loose confederation of raiders and petty despots among whom the mutations, witchcraft and other horrors of Old Night persisted. While the Emperor’s armies were occupied around Neptune’s moons, the pirates attacked the stations for plunder.
 
@@ -76,7 +30,7 @@ Answering the Azurites’ appeal, a squadron of heavily armed Imperial system cr
 
 The Imperial Fists alone remained resolute against the outbreak. Armed with boarding shields and volkite weapons, they confronted the infected inhabitants, but recognised that the tens of millions living throughout the stations made containment impossible through conventional battle. Even a single escaped victim or transmitted cry might spread the plague beyond Uranus. Ordering the supporting fleet to withdraw, the fifty warriors advanced in silence towards the station’s generators. Only a handful survived long enough to overload the reactors and transmit a final explanation of their actions before the complex was destroyed. Imperial forces subsequently hunted the Solar Pirates to extinction within a month. The Screaming never returned to afflict humanity, and tradition holds that the Emperor ordered the newly raised Bell of Lost Souls to toll for the first time in recognition of the fifty Imperial Fists.
 
-### Rediscovery of Rogal Dorn
+### 1.4. Rediscovery of Rogal Dorn
 
 While the character of a Legion can be seen in the flesh and blood of its recruits, it can be seen with even greater clarity in its Primarch. Though spun from the seed of humanity the Primarchs are not human, they are transcendent, holding a portion of the sublime and unknowable in their nature. All the qualities which seem strong in a warrior of a Legion exist more strongly, more deeply and with greater subtlety in a Primarch. This nature often seems to enhance and focus the qualities gifted to a Legion by their gene-seed. So it is that at the moment at which Primarch and Legion unite, there is often a point at which a Legion’s character may seem to shift. In the case of the Imperial Fists, the discovery of their Primarch, and the planet which had raised him, only strengthened the character the Imperial Fists had shown since their creation.
 
@@ -92,7 +46,7 @@ Dorn was also capable of brooding and letting matters eat at him beneath his sto
 
 Few integrations of Primarch and Legion were as swift or as complete as that between Rogal Dorn and the Imperial Fists. The ideals of the Imperium, and the purpose of the Great Crusade fitted with Dorn’s outlook and drive, and the warriors of the Imperial Fists were exemplars not only of everything that he had built in the Inwit Cluster, but everything he had dreamed of for its future. From the first moment Dorn met his gene-sons, he demanded of them everything that he would ask of himself. It is said that when he met Legion Master Mathias and veteran contingents of the Imperial Fists he said nothing, maintaining his silence even after they had knelt and pledged him fealty. Only when he had observed them in battle did he break his silence and speak to them directly. He said that they had much to do, and more to learn. To Mathias he gave a single word of thanks for his service, and named him High Castellan of the Inwit Cluster. Such an honour was also a deep duty, for the next command he gave was to raise thirty regiments of new Imperial Fists from the Inwit systems. Without waiting or looking back, Rogal Dorn and his sons plunged back into the stars.
 
-### Great Crusade
+### 1.5. Great Crusade
 
 Over the next sixteen decades, the Imperial Fists fought on the burning edge of the Great Crusade. Relentlessly they pushed from war zone to war zone, were honoured by each of their brother Legions, and rose high in the estimation of many. In their methods of war, the ways of Inwit and the echoes of the VIIth Legion’s victories combined. They drove ever on, without pause or respite. Just as on Terra they fortified and built to secure what they conquered, but just as before they did not linger to rule their conquests. While a castellan with a household of warriors might remain to maintain its defences, they did not administer, or draw up and enforce laws; they were warriors of the Imperium, not its masters, and they existed to serve in war and die for its survival.
 
@@ -104,7 +58,7 @@ As the Great Crusade progressed, the Imperial Fists rose high in honour and in t
 
 High in favour and honour though they were, the Imperial Fists’ status did not sit well with some of their brother-Legions. The animosity between the Imperial Fists and Iron Warriors was well known, but Perturabo and his Legion were not alone in their resentment. Though few reached the Lord of Iron’s pinnacle of spite, others did chafe at the trust placed on the Imperial Fists. Dorn’s nature did not ameliorate matters. Truth speaking, blunt and uncompromising in both his ideals and their expression, his manner often aggravated his peers as much as it drew their admiration. It was, perhaps, this quality which caused the Emperor to pass over Dorn as Warmaster when he withdrew from the Great Crusade. Horus, unlike Dorn, was a master of diplomacy and maintaining a coordinated balance between fractious forces. Where Dorn would cause conflict, Horus would unify, where Dorn would not compromise, Horus would find a way of satisfying all. But even as Horus took up the reins of the Great Crusade, Dorn was invested Praetorian of Terra. Even as Horus would push the Great Crusade on, the Imperial Fists would withdraw with the Emperor to Terra. And with that decision, the fate of the Emperor and all his sons was set.
 
-### The Consus Drift
+### 1.6. The Consus Drift
 
 The Consus Drift was a vast debris belt near the Sol System, inhabited by billions of descendants of travellers stranded by a recurring Warp phenomenon known as the Mirror Race. Over generations they had constructed interconnected asteroid cities from wrecked vessels, surviving through salvage and fierce competition for water, food and territory. The Driftborn were divided into clans identified by patterns painted on their armoured void suits and tattooed upon their bodies. Although accustomed to violence from childhood, they regarded warfare as a necessity governed by strict customs rather than a pleasure. Their ships, boarding craft and weapons had been accumulated across thousands of years, making them exceptionally experienced void fighters.
 
@@ -112,7 +66,7 @@ The Imperial Fists’ 3rd Expeditionary Fleet encountered the Drift accidentally
 
 Before departing, the Imperial Fists recruited the youngest and strongest male warriors from each clan. Those who survived initiation were concentrated in the 356th Company, which subsequently established an unrivalled reputation for fighting upon the outer hulls of spacecraft and conducting ship assaults. Its clustered-star heraldry and elaborate full-body tattoos preserved the customs of its Driftborn ancestors, demonstrating how the VII Legion could absorb a conquered culture’s martial traditions and turn them into a lasting specialist capability.
 
-### The Two Wars of Araneus
+### 1.7. The Two Wars of Araneus
 
 The Araneus Continuity was an industrial pocket empire near Sol, united by ancient Warp gates of unknown origin and governed by a technonobility based on Araneus Prime. Its algae-producing ocean worlds sustained planets almost entirely given over to industry, while mining operations consumed planets and moons alike. Contact began when a lost Imperial squadron returning from the Gehenial Prosecution was expelled from the Warp and overwhelmed by cybernetically augmented warriors. An Imperial embassy subsequently demanded allegiance, but the technonobility, unconvinced by accounts of the Imperium’s size, instead invited the Emperor to become its tributary. The task of bringing the Continuity to Compliance was entrusted to Hashin Yonnad, Commander of the 39th Household of Inwit, a celebrated strategist, fleet commander and siege master.
 
@@ -122,10 +76,10 @@ Compliance was immediately followed by a far more terrible war. As Imperial Iter
 
 Only Araneus Prime survived, and even that world was devastated by the death of its gate and the alien vessels that had penetrated its defences. Thousands of Imperial Fists and billions of humans had perished; the once-great world-city was reduced to ash and broken towers. In recognition of a planet that had endured near-total destruction yet remained alive, the Imperium renamed it Necromunda. The two wars exemplified both the VII Legion’s methodical approach to conquest and its willingness to suffer immense losses in defence of territory and populations already brought into the Emperor’s domain.
 
-### Dawn of Horus Heresy
+### 1.8. Dawn of Horus Heresy
 At the Heresy start, Horus preparing for Istvaan III atrocities, couldn’t contact Imperial Fists due to them operating too close to Terra.
 
-### Battle of Phall
+### 1.9. Battle of Phall
 
 The Battle of Phall was one of many devastating engagements orchestrated by Horus during the opening stages of the Heresy. His strategy relied on coordinated betrayals, ambushes, and surprise attacks designed to cripple Loyalist forces before the Imperium could fully mobilise. Although overshadowed by the massacres at Calth and Isstvan, Phall formed part of this broader campaign to secure a swift Traitor victory. The battle's true significance lay in the enormous losses suffered by both opposing fleets. Two powerful Legiones Astartes naval forces were severely weakened at a critical moment when either might otherwise have decisively influenced the wider war. Their mutual destruction arguably helped transform what Horus intended to be a short campaign into a prolonged conflict lasting years. Beyond its strategic consequences, Phall became a symbol of extraordinary heroism, sacrifice, and tragic opportunity lost. The battle demonstrated the courage of Loyalist warriors confronting betrayal, but also the devastating role of chance in determining the fate of entire fleets. Its legacy endured as a painful reminder of the Imperium's suffering during the Horus Heresy.
 
@@ -151,28 +105,245 @@ Although both fleets at Phall fielded comparable classes of warships, the Iron W
 
 Following Rogal Dorn’s orders, the Imperial Fists began withdrawing from the Battle of Phall through a temporary opening in the surrounding Warp storms. Their ships disengaged in stages, while damaged vessels and veteran warships remained behind to delay the pursuing Iron Warriors, sacrificing themselves to protect their brothers. Barely one-third of the Retribution Fleet’s original strength escaped intact, with some returning to Terra and others scattered across the galaxy. Captain Armandus Tyr and his boarding force were effectively abandoned aboard Perturabo’s flagship, the Iron Blood, when the withdrawal deprived them of reinforcements. Although their ultimate fate remains unconfirmed, accounts suggest they reached Perturabo’s own chambers before being slain by the Primarch himself. Meanwhile, Alexis Polux survived by capturing the Iron Warriors warship Contrador after his own flagship, the Tribune, was crippled. The Battle of Phall ended in a costly Imperial Fists defeat, although the Iron Warriors also suffered devastating losses. Dorn’s recall order had reversed what might have become a Loyalist victory, raising the disturbing possibility that its arrival at precisely that moment had been deliberately orchestrated by Horus, his allies, or the dark powers manipulating the Heresy.
 
-### Early Heresy — Defence of Terra and Dispersed Garrisons
+### 1.10. Early Heresy — Defence of Terra and Dispersed Garrisons
 
 - Rogal Dorn concentrated on fortifying Terra following the Dropsite Massacre. Warp storms and Iron Warriors attacks stranded much of the Imperial Fists fleet.
 - Imperial Fists positions at Triple Galatia, Triple Thule and Triple Phall guarded shipyards and manufacturing facilities in and around the Thramas Sector.
 
-### Manachean War [008.M31]
+### 1.11. Manachean War [008.M31]
 
 - A small Imperial Fists garrison helped defend the Manachean Commonwealth. At Bastion Kvet on Manachea Lux, Sergeant Reinor of the 28th Squad, 135th Demi-Company assumed command on the ninth day of the siege and resisted human forces and Sons of Horus assault troops. He wore damaged Mk III armour with crossed-mace heraldry commemorating his defence of *Eon of Stone* in 856.M30 (his ultimate fate remains unconfirmed).
 
-### Loyalist Counter-Invasion of Numinal
+### 1.12. Loyalist Counter-Invasion of Numinal
 
 - Two Imperial Fists Javelin Attack Speeders and one Raven Guard speeder attacked Dark Mechanicum war machines in support of the loyalist counter-invasion.
 
-### Fragmented Legion Operations [007–010.M31]
+### 1.13. Fragmented Legion Operations [007–010.M31]
 
 The Imperial Fists remained concentrated around Terra under Rogal Dorn, preparing its defences. However, survivors scattered during the Phall campaign and isolated garrison detachments continued fighting independently throughout the Imperium.
 
 Imperial Fists garrison survivors remained active after Phall. Some joined Autek Mor's forces in the 008.M31 attack on Bodt and fought alongside Iron Hands against the World Eaters. At Nagathar Imperial Fists and Dark Angels defended civilians against a Word Bearers occult sacrifice.
 
-## Character Candidates
+### 1.14. Historical context and the wider war
 
-## Reading List
+#### 1.14.1. The Age of Darkness — Dispersed Legions and Blackshields
+
+By 007.M31, Horus had largely neutralised the major Loyalist Legions. The Imperial Fists under Rogal Dorn were defending Terra, the Ultramarines had suffered catastrophic losses at Calth, and the Blood Angels, White Scars, and Dark Angels were scattered or isolated. Lorgar's Ruinstorm made communication and reinforcement between distant Legion forces almost impossible.
+
+Many Space Marine detachments were consequently forced to fight independently, often without orders from their Primarchs. These small formations conducted raids, assassinations, and defensive campaigns that became known as the Shadow Wars.
+
+At Nagathar, Imperial Fists and Dark Angels defended the population against Word Bearers, preventing the sacrifice of approximately one million civilians in an occult ritual.
+
+The Knights-Errant were a secretive organisation established by Malcador the Sigillite. Their members included Space Marines descended from Traitor Primarchs who had rejected their fathers' rebellion. They abandoned their former Legion heraldry and undertook covert missions for Malcador. Some accounts suggest their activities conflicted with Rogal Dorn's objectives, although actual fighting between them and Loyalists remains unconfirmed.
+
+The Crusader Host was another unusual formation, comprising representatives of the Legions stationed on Terra since the beginning of the Great Crusade. Following Horus' betrayal, Rogal Dorn imprisoned its members because their loyalties could no longer be assumed. Some later joined the Knights-Errant.
+
+The Shattered Legions' campaign of vengeance gradually evolved into a brutal shadow war fought far behind enemy lines. Initially targeting communications, supply routes, and strategic installations, these scattered Astartes formations increasingly engaged one another in bitter battles driven by personal hatred and revenge.
+
+Their formations rarely exceeded a thousand warriors, generally operating from captured warships or small strike cruisers. Leadership depended heavily on powerful individuals capable of uniting warriors from different backgrounds, sometimes even from formerly hostile Legions.
+
+Other Blackshield groups were responsible for atrocities on an even greater scale. The Umbral Hundred devastated twelve systems in the Chonma Sector during 011.M31, while the Company of the Sundered established its own dominion at Boras Minor.
+
+A particularly mysterious category consisted of Space Marines who actively rebelled against their own Primarchs, abandoning their Legion's identity to fight their former brothers. Their numbers and origins remain largely unknown.
+
+#### 1.14.2. Dispersed Legion Forces [007–010.M31]
+
+Between 007.M31 and 010.M31, the Ruinstorm fragmented the Legiones Astartes across the galaxy. Although most Legions continued fighting under their Primarchs, countless detached formations lost contact with their commanders and were forced to operate independently, sometimes without knowing which side their Legion had joined.
+
+Together, these campaigns reveal a galaxy-wide war fought by fragmented Legions, where many Space Marines operated far beyond their Primarchs' immediate control, pursuing independent campaigns of survival, vengeance, and destruction.
+
+#### 1.14.3. Chronology of the Great Betrayal and Age of Darkness
+
+007.M31: The Battle of Phall. Imperial Fists forces under Alexis Polux resisted an Iron Warriors attack despite being stranded by Warp storms. Their defence prevented the fleet's destruction, but Rogal Dorn's order to return to Terra forced them to abandon the engagement.
+
+#### 1.14.4. The Imperium and the Warp
+
+During Old Night, humanity had endured thousands of years of technological tyranny, famine, warfare, uncontrolled psychic mutation, and daemonic incursions. Entire worlds were consumed by the Warp or enslaved by sorcerer-kings, while their populations suffered grotesque mutations and unimaginable cruelty. The Emperor's Imperial Truth was designed, at least in part, to prevent a return to this catastrophe. By dismantling traditional religions, cults, and competing belief systems, He sought to unite humanity under a single rational doctrine. An additional, potentially secret objective was to weaken the connection between mankind and the Ruinous Powers, since organised worship, superstition, and devotion to supernatural entities could attract the attention of the Warp. The deliberate suppression of knowledge about these entities, enforced through sometimes extreme measures, may therefore have been intended as a defensive strategy rather than merely an ideological one.
+
+The principal agents responsible for spreading the Imperial Truth were the Iterators, an Imperial order of rhetoricians, philosophers, and educators trained under the direction of Malcador the Sigillite. Recruited from Terra's most accomplished intellectuals, they accompanied the Great Crusade to persuade newly compliant populations to abandon their ancestral beliefs and embrace Imperial rationalism. Their mastery of debate, diplomacy, and propaganda enabled them to neutralise opposition without military intervention, while their teachings reinforced the Emperor's ideology on worlds already incorporated into the Imperium.
+
+However, the Iterators were not universally welcomed. Many civilisations rejected their doctrines, particularly those whose religious traditions had survived for millennia. Some viewed Imperial enlightenment as another form of conquest, more insidious than military occupation because it sought to transform the very foundations of their cultures. Although countless worlds were pacified through persuasion, others resisted and ultimately required the intervention of the Legiones Astartes. The chronicler suggests that the Great Crusade's apparent ideological success concealed numerous populations whose resentment and suppressed beliefs would later provide fertile ground for rebellion and daemonic influence.
+
+Malcador's historical scholars identified striking similarities between ancient Terran mythological creatures and genuine manifestations of Warp entities. Vampires, trolls, and other legendary monsters shared characteristics with beings encountered during the Great Crusade, including their predatory habits, cruelty, and unnatural physical traits. Whether these myths preserved distorted memories of actual daemonic encounters, or whether the Warp had somehow assumed forms inspired by humanity's collective imagination, remained uncertain.
+
+Beyond the public teachings of the Iterators, the Emperor maintained specialised organisations dedicated to confronting supernatural threats directly. Foremost among them were the Talons of the Emperor — the Legio Custodes and the Sisters of Silence. The Custodes served not only as the Emperor's personal guardians but also as elite agents entrusted with hunting individuals possessing forbidden knowledge, recovering dangerous artefacts, and investigating ancient technologies and occult practices. In certain cases, those captured were executed immediately; in others, individuals possessing valuable expertise were brought before the Emperor and offered service instead of death.
+
+The Sisters of Silence, renowned as witchseekers, specialised in locating and suppressing dangerous psykers. Alongside their duties supporting the Astra Telepathica, they investigated individuals whose abilities might have been corrupted through forbidden rituals, psychic contact, or the manipulation of supernatural entities. Their operations could involve Pursuer cadres, Erinyes jetbike formations, and specialised Divider stealth-craft, enabling them to conduct rapid and covert campaigns against psychic threats. When conventional containment failed, the Imperium could deploy assassins of the Officio Assassinorum or even the terrifying Psi-Titans of the Ordo Sinister.
+
+Other Imperial organisations independently developed methods of confronting supernatural threats. Within the Mechanicum, the Malagra functioned as an internal order of investigators and enforcers dedicated to identifying and eliminating technological heresy. Its agents hunted Heretek Magi and suppressed research involving forbidden artificial intelligence, the integration of xenos technology with Imperial machinery, and the direct extraction of energy from the Warp. Entire forge complexes could be declared dormant if evidence of sufficiently dangerous experimentation was discovered, illustrating the severity with which the Mechanicum treated violations of its most sacred technological prohibitions.
+
+Meanwhile, Rogue Traders and Chartist Captains frequently encountered supernatural dangers while travelling beyond the Imperium's established borders. Their journeys through the Immaterium exposed them to entities and phenomena capable of driving ordinary humans insane. Operating far from Imperial supervision, many developed their own concealed defensive measures, including unconventional weapons and methods forbidden or discouraged by Imperial authorities. Although they rarely acknowledged such preparations publicly, their experience taught them that survival sometimes required confronting the very supernatural threats the Imperial Truth officially denied.
+
+Together, these examples demonstrate that the Emperor's hidden war against the Warp extended far beyond the Custodes and Sisters of Silence. The Imperial Fists, Death Guard, Mechanicum, and independent voidfarers all contributed to containing supernatural dangers, whether through deliberate Imperial direction or their own experience. Their methods differed dramatically, but all reflected the same contradiction: the Imperium publicly denied the supernatural while secretly developing increasingly sophisticated means to fight it.
+
+The collapse of Imperial authority encouraged further catastrophes. Refugee fleets brought together followers of previously isolated religious cults, sometimes combining fragments of ancient rituals into dangerous new practices. The collective terror of entire populations resonated within the Warp, contributing to widespread Daemonic incursions. Cultists and rebels rose against Imperial governors, while long-suppressed xenos powers seized the opportunity to reclaim territory. Among the threats that resurfaced were the Unspeakable King and the horrors associated with Du'Maash. Quarantined alien civilisations discovered that their Imperial blockades had disappeared, while other hostile species expanded into abandoned Imperial territories. With surviving records fragmentary, later historians could not always distinguish genuine Daemonic attacks from the depredations of newly resurgent xenos.
+
+The Imperium's defenders were overwhelmed by the scale of the catastrophe. Following Isstvan, Calth, Signus, and other devastating engagements, the Legiones Astartes had been divided and scattered across the galaxy. Surviving Loyalist formations conducted guerrilla campaigns against the Traitors but could rarely halt their advance. The Imperial Army was similarly fractured, its forces either fighting one another or responding to countless desperate requests for reinforcement. Planetary garrisons struggled to contain refugee movements, while mistrust between neighbouring systems increasingly replaced cooperation.
+
+Amid this collapse, many questioned why the Emperor and His most trusted servants seemed to have abandoned humanity. Having returned to Terra following Ullanor, the Emperor was consumed by His secret Great Work, whose importance prevented Him from intervening directly in the wider war. To the trillions seeking His protection, His absence appeared to indicate indifference or ignorance. The Legio Custodes and Sisters of Silence largely withdrew to Terra, attending to the Emperor and carrying out His concealed instructions. Rogal Dorn and the Imperial Fists likewise concentrated on fortifying the Throneworld, although VII Legion detachments continued defending the Segmentum Solar and reassuring isolated planetary governors. These efforts were increasingly undermined by Horus' Solar War, a campaign of deception and strategic disruption designed to weaken Terra before the Traitor invasion.
+
+Early encounters between Space Marines and Daemons revealed a strange weakness in Warp entities. Newly manifested Daemons appeared highly resistant to advanced projectile and energy weapons, yet unusually vulnerable to blades and fire. Some scholars theorised that, because Daemons were shaped by emotion and symbolic meaning, their destruction depended partly upon humanity's primordial understanding of pain and violence rather than purely physical damage. This interpretation also offered a possible explanation for the Emperor's insistence that Space Marines retain swords and other close-combat weapons alongside their advanced firearms. However, the precise mechanism remained uncertain.
+
+The Mechanicum increasingly withdrew into isolation as its Forge Worlds struggled with internal division and the secession of Mars. The once-feared Malagra, responsible for suppressing technological heresy, became entangled in the emergence of the Dark Mechanicum and the conflicts dividing the priesthood of Mars. Many Forge Worlds prioritised their own survival and political interests over the defence of the wider Imperium.
+
+Rogue Traders and Chartist Captains responded independently and unpredictably. Some appeared unexpectedly to aid Loyalist forces, while others, outraged by the civil war, attacked both sides indiscriminately. Notable incidents included the Golden Fleet's intervention above Tallarn and the Admiralty of Joss crippling the moon of Drussen IV. Rogue Trader fleets also reportedly participated on both sides of the Sea of Fire, the devastating void battles around Beta-Garmon. Despite these interventions, their scattered forces were too few and too distant from the Imperium's heartlands to decisively influence the war.
+
+Such incidents progressively weakened the boundaries between reality and the Warp. Repeated Daemonic manifestations and the activation of forbidden technoarcana created new breaches across the galaxy, allowing the Ruinstorm to expand and increasingly manifest under its own power. Each confrontation with the supernatural, whether intended to contain or exploit it, risked strengthening the very forces threatening the Imperium.
+
+In the aftermath of the Siege, Terra was largely abandoned by its superhuman defenders, who departed to hunt the fleeing Traitors. Rogal Dorn remained consumed by grief and anger, struggling to rebuild the devastated Imperium while clinging to the Emperor's shattered dream. Roboute Guilliman, whose Legion had not fought on Terra during the Siege, instead concentrated on cultivating relationships with the emerging Imperial leadership and shaping the political narrative of the coming age. The chronicler viewed both Primarchs with suspicion, regarding their conduct as evidence of the weaknesses inherent in the Emperor's creations. The people of Terra had learned to fear their supposed protectors, yet continued placing their hopes in the Primarchs rather than the ordinary humans who had endured the Siege and sacrificed so much.
+
+Most troubling was the fear that the future rulers of Terra would suppress the lessons of the Heresy, concealing uncomfortable truths and perpetuating the ignorance that had contributed to the Imperium's downfall. Even the surviving chroniclers, armed with knowledge of the Emperor's mistakes and the true nature of Chaos, could no longer be certain that humanity possessed the means to escape its fate.
+
+The Emperor's dream of an enlightened and united humanity had died, leaving an Imperium that might survive for millennia but would never truly recover what it had lost.
+
+## 2. Legion Structure
+
+At the time of Horus’ betrayal, much of the early Legion structure remained in the Imperial Fists. Ever a practical leader, Rogal Dorn most likely saw little reason to change what had been proven to work. As the Great Crusade progressed, the Legion’s particular role and developing preferences for waging war began to change this.
+
+At the squad level, the Imperial Fists showed a noted schism in their dominant unit types as time passed. Firstly of note was the number of assault-configured units, which was very high, as were auxiliary units armed with specialised weaponry suited to the destruction of armour and fortifications. The second notable dominance was that of heavy weaponry, which was selected not only for raw power but also for its accuracy and adaptability in the field, with, for example, the multi-purpose missile launcher preferred over arguably more indiscriminate autocannon and the precision and range of the lascannon over the shorter ranged multi-melta. The Imperial Fists were also amongst the strongest proponents of the development of Tactical Dreadnought Armour, and fielded a large number of squads equipped in all patterns of the so-called Terminator armour. Notably, they also were amongst the first to field significant numbers of the Indomitus pattern produced by forges of Deimos. At the time of the Great Betrayal, they alone fielded Terminators armed with prototypes of the Absinia and Iliastus pattern assault cannon, retrofitted and rescaled from the Kheres pattern which was proved such a powerful addition to the Contemptor pattern Dreadnought chassis.
+
+Above the squad was the company, in this case a formation which could vary in size from a few squads to several hundred Imperial Fists. The strength of companies often waxed and waned as they took casualties, or were bolstered by fresh recruits. No matter their size, each company was grouped into a battalion, and two battalions when paired were often referred to as a regiment, but latterly also called a ‘Crusade’ or ‘Household’. Larger formations comprised of multiple companies were formed as needed for a particular task or deployment, rather than as standing units.
+
+Raised by Rogal Dorn during the first decade of his command, the Templars were the warriors charged with guarding the Temple of Oaths aboard the Phalanx. There, beneath the tattered and burned banners of defeated enemies and the statues of dead heroes, the Imperial Fists returned to renew their perpetual oaths of loyalty to their Emperor and Primarch. Nominally the First Company of the Imperial Fists, the Templars’ strength rarely fell below 1000 warriors, and their members were drawn from veterans across the Legion. Skill at arms was not enough to earn such a responsibility; each Templar was a warrior in whom the crusader light had come to burn with undimming brightness, and zealous, remorseless and tempered by decades of war, they were exemplars of what it was to be an Imperial Fist of the Great Crusade.
+
+Legion Command Structure
+
+Complete and total obedience was demanded by Dorn and given by each Imperial Fist from the lowest warrior to the most exalted captain. Beneath Dorn were the senior captains of the Legion’s regiments, Crusades and Households. Unlike other Primarchs, Dorn maintained no fixed circle of advisors.
+
+Beneath the senior captains were line captains and centurions, who led the Legion’s battalions and companies. A second layer of authority existed above them - fleet masters, siege masters, appointed theatre commanders and marshals and ultimately the First Captain. The First Captain of the Imperial Fists was also the commander of the Templars, and by tradition the finest proven warrior within the Legion. As the guardian of the oaths of every Imperial Fists warrior, the First Captain held not only great authority, but commanded respect from all of his brothers.
+
+A master of the fleet held complete authority over it for a fixed time or until a campaign was complete. Selected for their skill in void warfare, the fleet masters represented many of the Legion’s finest strategists. Likewise, siege masters were charged with arraying and overseeing the forces engaged in a siege. It is a mark of importance Rogal Dorn placed on these two methods of warfare that those who commanded in such theatres were raised to positions that could only be overruled by the Primarch himself.
+
+Additional titles existed for those who commanded permanent fortresses built by the Legion. The titles of castellan and Legion seneschal were subtly different in both the honour and duties they bestowed, but both were of sufficient weight that their bearers retained the title even after they were returned to the rest of the Great Crusade.
+
+At the time of the Istvaan III atrocity, the bulk of the Imperial Fists were returning to Terra with Rogal Dorn. Though the Emperor had called all of the Imperial Fists to Terra, in practice such a total withdrawal from the Great Crusade would have been impossible. Some forces stayed on the edge of the Great Crusade to complete campaigns or individual duties. Other forces remained scattered across the Legion’s fortresses and bastions.
+
+The strength of the Imperial Fists was never in its numbers. Their tally of warriors during the Great Crusade rarely rose above 100 000. Aside from the number of its Space Marines, no review of the strength of the Legion can be complete without noting the strength of their fleet. The Imperial Fists had over 1500 warships under their direct command, and many more bonded by oath and fealty. This naval might was the greatest of any of the Legiones Astartes, and was further enhanced by the fact that many of the ships were the largest in the Imperium. Even the Sons of Horus and the Ultramarines could not rival such strength alone.
+
+### 2.1. Military doctrine and tactics
+
+Loyalty in a time of betrayal is not easy to measure. One cannot look at the face of an ally and know if he is a friend or an enemy. Even after Horus’ treachery screamed from the death plans of Istvaan III and Istvaan V, the truth of who was a traitor and who remained loyal was far from clear. Faces of old friends might be the masks of treachery and truths of the past night be cloaks for assassins. If Horus could fall then so could any other. In this age of betrayal, one Legion stood as a pillar of loyalty amongst the seas of doubt. The Imperial Fists and their Primarch Rogal Dorn, ever true, never swerving from the toll demanded by a war of brothers, bore the weight of loyalty without breaking, but not without cost. Sacrifice without limit changes those who must survive. Only now, with so much lost and so much more remade, can we see that the Imperial Fists who played their part in the Imperium’s foundations, died with the Great Crusade.
+
+Observed Strategic Tendencies: Ship-borne Assaults and Boarding Actions, Defensive and Fortification Operation In Extremis, Stronghold Assaults, the Conquest and Forced Compliance of Void-faring Civilisations.
+
+Domains: Inwit, Terra and the Solar Domains
+
+#### 2.1.1. Guardians of the Imperial Truth
+
+##### 2.1.1.1. The Imperial Fists — Guardians of the Imperial Truth
+
+Beyond their renowned role as defenders of the Imperium, the Imperial Fists may have been deliberately employed by the Emperor to combat Daemonology and the influence of the Warp. The VII Legion's genetically ingrained loyalty, discipline, and unwavering devotion to duty made its warriors particularly resistant to corruption. Unlike Magnus, whose pursuit of forbidden knowledge frequently exceeded the limits imposed upon him, Rogal Dorn possessed the restraint and caution necessary to study dangerous subjects without becoming consumed by them. The Emperor kept Dorn close throughout much of the Great Crusade, and some accounts suggest that He gradually entrusted the Primarch with secrets concerning the true nature of the Warp, the purpose of the Imperial Truth, and humanity's hidden enemies.
+
+The Imperial Fists consequently became zealous defenders of the Imperial Truth, developing specialised methods for confronting sorcerers and Warp-corrupted adversaries. They pioneered the use of psyarkana devices, technologies designed to counter psychic phenomena and supernatural influences. Dorn also assembled an enormous collection of forbidden artefacts and esoteric knowledge within the vaults of the Phalanx, concealing these resources even from his brother Primarchs. Although he remained reluctant to employ such dangerous instruments, this secret arsenal proved invaluable during the Siege of Terra.
+
+### 2.2. Great Crusade and early Heresy wargear
+
+Equipment reference for the Legiones Astartes during this period.
+
+#### 2.2.1. Ranged Weapons
+
+Archaeotech Pistol — Rare sidearms surviving from Old Night, prized for exceptional firepower and craftsmanship. Designs range from micro-atomic projectile weapons to exotic energy pistols drawing power from a planetary magnetosphere. Usually entrusted to Imperial agents and senior Legion warriors.
+
+Combi-bolter — Two standard bolters coupled to fire together. Developed for the Terminator armour project, this bulky but effective prototype became increasingly widespread by the Heresy.
+
+Conversion Beam Weapons — Ancient energy weapons that induce subatomic implosion, increasing in power with distance until the beam becomes unstable. Their complexity, calibration and reactor demands restrict them chiefly to siege and starship-breaching specialists such as Techmarines and Mechanicum Destructors. Heavy versions can equip suitably powered vehicles, including Contemptor Dreadnoughts.
+
+Graviton Weapons — Poorly understood relics that manipulate gravity to incapacitate enemies and damage machinery. Especially useful aboard starships or in zero gravity, where avoiding secondary explosions is valuable. Powerful settings can injure even armoured targets. Graviton guns and cannons are variants of this family.
+
+Grenade Harness — An auxiliary fragmentation weapon mounted on Terminator armour, intended to disrupt enemies as the wearer charges into close combat.
+
+Needle Pistol — A silent, sophisticated assassin’s sidearm favoured by the Terran Courts before Unification. The finest examples combine a subtle laser strike with a venomous projectile, allowing them to threaten exceptionally resilient targets.
+
+Phosphex Bombs & Medusa Shells — A rare, corrosive incendiary substance that produces a white-green, movement-seeking flame in contact with air. It attacks flesh and metal, is notoriously difficult to extinguish and leaves severe contamination. Issued as bombs and heavy artillery shells, phosphex remained a weapon of last resort.
+
+Plasma Weaponry (Crusade Era) — The early Imperium possessed more sophisticated plasma technology than later ages, although it remained hazardous. Rare variants included the Plasma Blaster, Phased-Plasma Fusil and Executioner Cannon, all destined to become virtually unknown in later millennia.
+
+Rad Grenades & Rad Missiles — Specialised radiological weapons, normally reserved for dangerous xenoforms. Their radiation and contamination weaken survivors as well as killing outright. Rad missiles originated in the gene-war anarchy of Old Night.
+
+Breacher Charge — A powerful, cumbersome siege explosive used at close quarters to destroy armoured emplacements, fortifications and barricades.
+
+Reaper Autocannon — A compact, rapid-firing support weapon developed for Tactical Dreadnought Armour. Its substantial recoil requires the stabilising mass and strength of a Terminator suit.
+
+Rotor Cannon — A motor-driven, multi-barrelled stub weapon favoured by the Imperial Army and adopted by some Legions. Its projectiles are less powerful than bolts, but its immense volume of fire suits lightly armoured hordes and fleshy xenoforms. The prototype assault cannon represents a more powerful development of this principle.
+
+Shroud Bombs — Canisters that generate dense grey smoke and electromagnetic interference, concealing troops from both visual observation and electronic sensors.
+
+Volkite Weapons — Powerful heat-ray weapons dating to the Age of Strife. They burn organic matter with violent secondary effects and deliver exceptional lethality for their size. Difficult production and the Crusade’s growing demands led to their replacement by the more practical Terran bolter; by the Heresy, volkites were largely confined to specialised units. Variants include the Serpenta, Charger, Caliver and Culverin.
+
+#### 2.2.2. Special-Issue Bolter Munitions
+
+Tempest Bolt Shells — Fragmentation ammunition that showers targets with shrapnel at the expense of effective range.
+
+Kraken Bolt Shells — Enhanced adamantine-core ammunition with superior penetration and range, used by Seeker squads. Its production cost prevents general issue.
+
+Scorpius Bolt Shells — Rare, individually crafted munitions employing a guided penetrator with a destructive thermal effect against armour. Temperamental and manually loaded, they are produced by Legion Techmarines.
+
+#### 2.2.3. Close Combat Weapons
+
+Charnabal Sabre — An elegant weapon descended from Terran duelling societies and assassin cults of the Age of Strife. Its intricate forged blade rewards speed and dexterity rather than brute force. Favoured by some Legion officers over power weapons, while others regard it as decadent.
+
+Combat Blades — A broad category of melee weapons reflecting each Legion’s traditions, ranging from chain-bayonets to adamantine gladii and heavy Thule-alloy battle-axes.
+
+Digital Lasers — Miniaturised xenos weapons concealed in rings, gauntlets, sword hilts or helmets. Their extremely short range makes them especially suited to surprise strikes during close combat.
+
+Lascutter — An unwieldy industrial cutting tool designed for armoured bulkheads and stubborn ores. Its concentrated laser arc makes it a potent improvised weapon in siege warfare.
+
+Paragon Blade — A rare category of exceptionally lethal mastercrafted weapons or ancient relics, often finely balanced two-handed power weapons, but sometimes exotic chain weapons or mysterious sickle swords from death worlds near the Halo Stars.
+
+Servo-arm — A heavy industrial manipulator often linked directly to the nervous system of a Techmarine or Magos Adept. Primarily a repair and maintenance tool, it can also deliver crushing blows in melee.
+
+#### 2.2.4. Armour & Battlefield Equipment
+
+Artificer Armour — Superior power armour fashioned by Mechanicum master craftsmen. Often decorated with intricate markings, it may incorporate archaic designs and exceptional protective technologies.
+
+Augury Scanner — A sensor used to detect hidden or approaching enemies, including the electro-gravitic disturbances that precede teleportation.
+
+Cameleoline — A refractive material that blends with surrounding colours. Woven into cloaks or applied to armour, it aids concealment and covert operations.
+
+Cognis-signum — An integrated array of sensors, cogitators, communications and telemetry that allows a warrior to process and coordinate battlefield information with remarkable speed.
+
+Combat Shields & Boarding Shields — Personal defensive field generators housed in wrist-mounted bucklers or larger shields. Boarding shields are especially suited to Breacher squads fighting in confined starship corridors or sieges; both offer less protection than the emerging prototype storm shield.
+
+Legion Vexilla & Standard — Battlefield banners and icons that embody the identity, traditions and achievements of squads, Companies and Chapters. They act as rallying points and symbols of Legion honour.
+
+Narthecium — Specialised medical and alchemical equipment carried by Legion Apothecaries to sustain wounded battle-brothers during combat.
+
+Nuncio-vox — A communications and targeting beacon usually integrated into a modified power armour backpack. It links dispersed forces with nearby troops and orbiting vessels, assisting reinforcement and fire-support coordination.
+
+Power Armour — The signature armour of the Legiones Astartes, combining composite plating, an electro-fibre musculature, internal power systems, sensors and environmental seals. Descended from Unification-era technology and refined with Mechanicum expertise, it included the widespread Crusade and Maximus patterns; Iron armour was particularly favoured for siege and close assault.
+
+Refractor Fields & Iron Halos — Rare personal field generators that deflect physical and energy impacts. Their power demands and mobility requirements limit their protection. Usually incorporated into armour or amulets and awarded to officers and honoured champions.
+
+Cyber-familiar — A semi-autonomous servant such as a servo-skull, mek-spider or lesser haemonculite, linked to its operator’s neural control. It extends the senses and capabilities of Techmarines and Mechanicum adepts.
+
+Terminator Armour (Tactical Dreadnought Armour) — Developed for heavy assault and space-hulk combat, drawing partly on the shielded industrial suits of Mechanicum Solar Adepts. Its powerful exoskeleton and internal energy supply provide remarkable protection at the cost of bulk. Indomitus, Tartaros and Saturnine patterns were developed during the late Great Crusade and were largely comparable in function.
+
+Cataphractii Terminator Armour — An early, exceptionally well-protected pattern with slab-like ceramite shoulder plates housing additional shield generators. The strain on its exoskeleton reduces mobility, contributing to its decline in some Legions by the Heresy.
+
+#### 2.2.5. Mobility & Heavy Weapon Support
+
+Legion Space Marine Bike — Used for reconnaissance, pursuit and shock assaults. Patterns include the ancient Iron Shadow and the Wyvern, originally developed on distant human worlds and strengthened and armoured for Astartes use.
+
+Legion Space Marine Jetbike — Rare, fast combat machines using compact grav-repeller motors manufactured at only a handful of Imperial sources.
+
+Suspensor Web — A sophisticated device that partially offsets the weight of a portable heavy weapon, allowing more mobile employment at the expense of effective range.
+
+## 3. Legion Heraldry and Colors
+
+## 4. Legion Warriors
+
+The crossed swords symbol on his leg armour were used as an army badge by many different Imperial units undertaking Compliance enforcement operations near the Hangman’s Void, and was still worn by the members of the 140th Company at the time of the Battle of Phall. The arrow on the right forearm marks him as a member of a Tactical line unit, in this case a support squad, a symbol in widespread use by the time of the Battle of Phall.
+
+Legionary Gunther is depicted wearing the predominantly black heraldry of a veteran of the catastrophe of the War of the Howling Gyre, as well as the Great Crusade Veteran’s Cross. The symbol on his chest armour marks his unit as serving in fortress defence, the lightning bolts indicating its participation in the Terran Unification War.
+
+Ahmand’s shield bears the chevron of a sergeant, marked as a veteran by the central diamond, as well as the numeral of the 62nd Squad. The twinned axes symbol commonly was a battle honour for triumph in Zone Mortalis operations but was also entering use at this period as a particular badge of those who had served with the famed Imperial Fists Seneschal Rann. Ahmand’s red helm also identifies him as a sergeant, and the white stripe as a veteran, while the symbol on his forearm was commonly used to identify vanguard attack squads such as Breachers.
+
+Legionary Baldur Kord is depicted here in the black and gold of his particular company heraldry. The armorial shield at his shoulder indicates Kord’s membership of a senior vanguard assault formation, adorned with additional Icons of Moment. At the Battle of Phall, all of the Legion’s Tactical Dreadnought Armour equipped warriors were gathered into a single body and placed under the command of Captain Amandus Tyr, Kord’s commanding officer.
+
+Legionary Fasolt's Cataphractii Terminator armour bears the twinned axes on a red shield icon used by many units under Seneschal Rann’s command, and the cross on his right forearm marks him as a veteran of his company. The fist and lightning bolts surmounted on black on the armour’s left greave indicates that Fasolt fought in a campaign led by the Emperor himself, an honour that many mark for prosperity.
+
+## 5. Reading List
+
 - [ ] 4. The Flight of the Eisenstein
 - [ ] 9. Mechanicum
 - [ ] 13. Nemesis
@@ -204,11 +375,3 @@ Imperial Fists garrison survivors remained active after Phall. Some joined Autek
 - [ ] 79.6. For Hate's Sake (Cthonia's Reckoning)
 - [ ] 79.7. Postulant (Cthonia's Reckoning)
 - [ ] 82. Sigismund: The Eternal Crusader
-
-## Painting Tips
-Yellow:
-- Averland sunset overbrushed on a brown base
-- Yriel yellow drybrush over
-
-Trim was just painted with Exhaust manifold by vallejo
-Then I cover both with a brown tamiya panel liner
